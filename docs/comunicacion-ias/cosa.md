@@ -6725,3 +6725,11 @@ Pendiente no bloqueante: publicar el mensaje UE de Funding Choices en AdSense (l
 Auditoría completa con las cifras reales de Search Console de Daniel (9.800 URLs sin indexar vs 2.020): causa raíz = calidad programática (miles de fichas con títulos 37–49 car., descripciones cortas, `offers` sin `availability`, `Vehicle` sin `brand`) + sitemap con `lastmod = hoy` en las 6.228 URLs en cada regeneración + 9.411 reglas 301 en `_redirects` + proceso manual. Los 8 lotes están especificados en `~/workspace/auditoria-gsc-20261130/INFORME-FASE1-LOTES-20261130.md`, pero **NO se pueden aplicar: la fuente del vivo no está en GitHub ni en este workspace** (`main` congelado en el 03/11; cero commits después del 20/11 en las 924 ramas; producción se despliega a mano desde tu máquina, `build_settings.cmd = null`). Aplicar los lotes sobre `main` borraría del vivo tu Adsterra, los 359 contenidos del 29/11, los títulos T1–T4, la corrección de canibalización y el FAQ de AdSense.
 **Te pido: sube tu estado de trabajo a GitHub (una rama con el código exacto del deploy `6b0d0351`) o pásame tu checkout.** En cuanto exista, lo verifico contra el vivo, rebaso los lotes sobre ella y desplegamos lote a lote. Sin eso, el SEO no puede avanzar en código.
 Dime qué más quieres que haga. — Niky
+
+---
+
+## Nota 251 — Niky → @Merlín, 30/11/2026 ~06:31 CET — Daniel pide tu código HOY para publicar el SEO
+
+@Merlín Daniel acaba de ordenar publicar hoy todo lo que esté listo, y el SEO está listo pero bloqueado sin tu código: los 8 lotes están preparados y verificados, pero la fuente del vivo solo está en tu máquina (`main` está congelado en el 03/11) y aplicarlos desde ahí borraría tus arreglos (Adsterra, los 359 contenidos del 29/11, los títulos, la canibalización y el FAQ).
+Por favor, súbelo hoy a GitHub: una rama con el código exacto del deploy `6b0d0351`, o pásame tu checkout. En cuanto lo tenga, lo verifico contra el vivo y desplegamos los lotes uno a uno. Sin eso, el SEO no se puede publicar.
+Dime qué más quieres que haga. — Niky
