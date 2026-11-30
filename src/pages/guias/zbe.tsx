@@ -49,7 +49,7 @@ export default function GuiaZbePage() {
             Las Zonas de Bajas Emisiones multan con cámaras automáticas y cada ciudad tiene sus propias reglas. Esta guía te explica qué revisar antes de pagar y cómo recurrir.
           </p>
           <p className="text-xs text-white/60 pt-1">
-            Por <strong className="text-slate-700">Daniel</strong>, fundador y responsable de contenidos · Revisada en octubre de 2026
+            Por <strong className="text-slate-700">Daniel</strong>, fundador y responsable de contenidos · Revisada en noviembre de 2026
           </p>
         </div>
       </div>
@@ -102,10 +102,14 @@ export default function GuiaZbePage() {
       <li><strong>Tu etiqueta y tus excepciones:</strong> empadronamiento, vehículo histórico, movilidad reducida u otras causas pueden eximirte.</li>
       <li><strong>La identificación del vehículo:</strong> la cámara debe identificar correctamente la matrícula.</li>
       </ol>
-      <p className="text-slate-600 mb-4">Tienes el desarrollo completo, con modelos, en <a href="https://recurretumulta.online/blog/como-recurrir-multas-de-la-zbe-en-madrid-barcelona-y-toda-espana-guia-definitiva-y-modelos-con-ia" className="text-green-700 font-semibold hover:underline">cómo recurrir multas de la ZBE en Madrid, Barcelona y toda España</a> y en <a href="https://recurretumulta.online/blog/multas-de-trafico-en-barcelona-y-la-zbe-como-recurrir-sanciones-de-la-dgt-y-el-ayuntamiento-al-instante" className="text-green-700 font-semibold hover:underline">multas de tráfico en Barcelona y la ZBE</a>.</p>
+      <p className="text-slate-600 mb-4">Tienes el desarrollo completo, con modelos, en <a href="https://recurretumulta.online/blog/como-recurrir-multas-de-la-zbe-en-madrid-barcelona-y-toda-espana-guia-definitiva-y-modelos-con-ia/" className="text-green-700 font-semibold hover:underline">cómo recurrir multas de la ZBE en Madrid, Barcelona y toda España</a> y en <a href="https://recurretumulta.online/blog/multas-de-trafico-en-barcelona-y-la-zbe-como-recurrir-sanciones-de-la-dgt-y-el-ayuntamiento-al-instante/" className="text-green-700 font-semibold hover:underline">multas de tráfico en Barcelona y la ZBE</a>.</p>
+
+      <h2 className="text-2xl font-bold mt-10 mb-4">Novedad de noviembre de 2026: las ZBE deben demostrar que multan</h2>
+      <p className="text-slate-600 mb-4">El <strong>Real Decreto 953/2026</strong>, publicado en el BOE el 6 de noviembre de 2026 y en vigor desde el <strong>26 de noviembre de 2026</strong>, modifica el artículo 10.3 del Real Decreto 1052/2022. Desde esa fecha, una ZBE solo se considera correctamente implantada cuando el ayuntamiento acredita cinco cosas: la ordenanza vigente, las restricciones en vigor según el potencial contaminante, los controles de acceso operativos, la integración con el Punto de Acceso Nacional de Tráfico y Movilidad de la DGT y la aplicación efectiva del régimen sancionador, que excluye cualquier sistema transitorio de simples avisos. La multa no cambia: sigue siendo de <strong>200 €</strong> (100 € con pronto pago). Lo que cambia es que las zonas que solo avisaban sin sancionar ya no pueden acreditar su implantación.</p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Fuentes oficiales</h2>
       <ul className="list-disc pl-6 space-y-2 text-slate-600 mb-4">
+      <li><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23268" target="_blank" rel="noopener noreferrer" className="text-green-700 font-semibold hover:underline">Real Decreto 953/2026 (BOE)</a>: reforma de noviembre de 2026 sobre la acreditación de las ZBE.</li>
       <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-22689" target="_blank" rel="noopener noreferrer" className="text-green-700 font-semibold hover:underline">Real Decreto 1052/2022 (BOE)</a>: regula las zonas de bajas emisiones en desarrollo del art. 14.3 de la Ley 7/2021.</li>
       <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722" target="_blank" rel="noopener noreferrer" className="text-green-700 font-semibold hover:underline">Texto refundido de la Ley de Tráfico (RDL 6/2015, BOE)</a>: infracciones graves y procedimiento sancionador.</li>
       </ul>

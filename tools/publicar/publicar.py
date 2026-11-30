@@ -372,6 +372,7 @@ def f_build(c):
                 ["python3", "-W", "ignore", "scripts/fix-fotos-pendientes-dist.py", "dist"],  # 2/11: sin «Foto pendiente», sin placeholders, sin foto de otro coche; fotos con fuente (Commons) en las páginas que la tienen
                 ["python3", "scripts/postfix-foto-pendiente.py", "dist"],
                 ["python3", "scripts/fix-contenido-final.py", "dist"],  # 31/10: texto interno, Merlín, viabilidad, enlaces del comparador (sin 301 nuevos)
+                ["python3", "scripts/fix-enlaces-ficha-blog.py", "dist"],  # 26/11: enlace visible ficha<->blog en ambos sentidos + 0 blogs huérfanos
                 ["python3", "scripts/politica-noindex.py", "dist"],  # 31/10: regla de Daniel, sin noindex salvo scripts/noindex-permitidos.txt
                 ["python3", "scripts/sitemap-final.py", "dist"]]:
         cwd = os.path.join(c.repo, "dist") if cmd[1] == "../scripts/fix-chains.py" else c.repo

@@ -3,14 +3,17 @@ import SharedFooter from "@/components/shared-footer.tsx";
 
 const FAQ_SCHEMA = {"@context":"https://schema.org","@graph":[
 {"@type":"FAQPage","@id":"https://recurretumulta.online/guias/zbe-etiquetas#faq","mainEntity":[
-{"@type":"Question","name":"¿Qué etiqueta DGT tiene mi coche?","acceptedAnswer":{"@type":"Answer","text":"Depende del combustible y de la norma Euro: gasolina Euro 3 es B, gasolina Euro 4, 5 y 6 es C, diésel Euro 4 y 5 es B y diésel Euro 6 es C. Los híbridos y eléctricos son ECO o Cero según el caso. Compruébalo con la calculadora de etiqueta DGT."}},
-{"@type":"Question","name":"¿Un coche con etiqueta Cero puede entrar siempre en una ZBE?","acceptedAnswer":{"@type":"Answer","text":"En general sí, sin restricciones: la etiqueta Cero es la más favorable. Solo en episodios de alta contaminación o en zonas de especial protección con reglas propias podrían aplicar matices; la ordenanza de cada ciudad manda."}},
-{"@type":"Question","name":"¿Puedo entrar en el centro de Madrid con etiqueta B?","acceptedAnswer":{"@type":"Answer","text":"No, salvo excepciones: la Zona de Bajas Emisiones de Especial Protección de Distrito Centro restringe el acceso a los vehículos sin distintivo y con etiqueta B, salvo residentes, vehículos históricos y otros supuestos de la ordenanza."}},
-{"@type":"Question","name":"¿Quién multa por entrar en una ZBE sin autorización?","acceptedAnswer":{"@type":"Answer","text":"El ayuntamiento titular de la vía, con cámaras de lectura de matrículas. La sanción es de 200 euros (100 con pronto pago) y el recurso se presenta ante el propio ayuntamiento."}}]},
+{"@type":"Question","name":"¿Qué etiqueta DGT tiene mi coche?","acceptedAnswer":{"@type":"Answer","text":"Depende del combustible y de la norma Euro: gasolina Euro 3 es B, gasolina Euro 4, 5 y 6 es C, diésel Euro 4 y 5 es B y diésel Euro 6 es C. Los híbridos y eléctricos son ECO o Cero según el caso."}},
+{"@type":"Question","name":"¿Un coche con etiqueta Cero puede entrar siempre en una ZBE?","acceptedAnswer":{"@type":"Answer","text":"En general sí, sin restricciones. Solo en episodios de alta contaminación o en zonas de especial protección con reglas propias podrían aplicar matices; la ordenanza de cada ciudad manda."}},
+{"@type":"Question","name":"¿Puedo entrar en el centro de Madrid con etiqueta B?","acceptedAnswer":{"@type":"Answer","text":"No, salvo excepciones: la ZBE de Especial Protección de Distrito Centro restringe el acceso a los vehículos sin distintivo y con etiqueta B, salvo residentes, vehículos históricos y otros supuestos de la ordenanza."}},
+{"@type":"Question","name":"¿Quién multa por entrar en una ZBE sin autorización?","acceptedAnswer":{"@type":"Answer","text":"El ayuntamiento titular de la vía, con cámaras de lectura de matrículas. La sanción es de 200 € (100 € con pronto pago) y el recurso se presenta ante el propio ayuntamiento."}}]},
 {"@type":"BreadcrumbList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"Inicio","item":"https://recurretumulta.online/"},
 {"@type":"ListItem","position":2,"name":"Guías","item":"https://recurretumulta.online/guias"},
 {"@type":"ListItem","position":3,"name":"ZBE y etiquetas DGT","item":"https://recurretumulta.online/guias/zbe-etiquetas"}]}]};
+
+type ZbeFaqEntry = { name: string; acceptedAnswer: { text: string } };
+const FAQ_ENTRIES = (FAQ_SCHEMA["@graph"][0] as { mainEntity: ZbeFaqEntry[] }).mainEntity;
 
 export default function GuiaZbeEtiquetasPage() {
   useSeo({
@@ -57,10 +60,9 @@ export default function GuiaZbeEtiquetasPage() {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Preguntas frecuentes</h2>
       <div className="space-y-5 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 mb-10">
-      <div><h3 className="font-bold mb-1">¿Qué etiqueta DGT tiene mi coche?</h3><p className="text-slate-600">Depende del combustible y de la norma Euro: gasolina Euro 3 es B, gasolina Euro 4, 5 y 6 es C, diésel Euro 4 y 5 es B y diésel Euro 6 es C. Los híbridos y eléctricos son ECO o Cero según el caso.</p></div>
-      <div><h3 className="font-bold mb-1">¿Un coche con etiqueta Cero puede entrar siempre en una ZBE?</h3><p className="text-slate-600">En general sí, sin restricciones. Solo en episodios de alta contaminación o en zonas de especial protección con reglas propias podrían aplicar matices; la ordenanza de cada ciudad manda.</p></div>
-      <div><h3 className="font-bold mb-1">¿Puedo entrar en el centro de Madrid con etiqueta B?</h3><p className="text-slate-600">No, salvo excepciones: la ZBE de Especial Protección de Distrito Centro restringe el acceso a los vehículos sin distintivo y con etiqueta B, salvo residentes, vehículos históricos y otros supuestos de la ordenanza.</p></div>
-      <div><h3 className="font-bold mb-1">¿Quién multa por entrar en una ZBE sin autorización?</h3><p className="text-slate-600">El ayuntamiento titular de la vía, con cámaras de lectura de matrículas. La sanción es de 200 € (100 € con pronto pago) y el recurso se presenta ante el propio ayuntamiento.</p></div>
+      {FAQ_ENTRIES.map((item) => (
+        <div key={item.name}><h3 className="font-bold mb-1">{item.name}</h3><p className="text-slate-600">{item.acceptedAnswer.text}</p></div>
+      ))}
       </div>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Fuentes oficiales</h2>

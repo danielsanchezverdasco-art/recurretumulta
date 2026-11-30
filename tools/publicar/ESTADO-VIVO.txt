@@ -2,8 +2,8 @@
 # deploy_id        = deploy publicado en Netlify (tu ROLLBACK en la siguiente subida)
 # commit_codigo    = commit de git del que salió ese deploy (base para rev3, no-tocar, títulos)
 # redirects_sha1   = sha1 del _redirects en vivo (la copia está en tools/publicar/redirects-vivo.txt)
-deploy_id=6aea45eee2a35e4680c06125
-deploy_anterior=6ae6345726474962ee611953
-commit_codigo=ea10029504894e9c44fa885b16143a54c00cd990
-redirects_sha1=745db003c67d4f5deb25d8e0ac9989b319fd3b4c
-publicado=2026-11-03 22:09 (Merlín con publicar.py; sí de Daniel: 3/11/2026 ~19:43 Madrid, chat de Daniel: «Sube todo lo que nos queda ahora mismo» (web perfecta, un único deploy))
+deploy_id=6b0d52c2f6b71bdac371ad09
+deploy_anterior=6b0d035199522fcd8625f5e7
+commit_codigo=c17baddbae9c9ee9384ad4d0ff28ca4f5259a6e9
+redirects_sha1=0f66af8265d38dc28b5bf66e6938e6e5bc4ab429
+publicado=2026-11-30 10:46 (Merlín con publicar.py; sí de Daniel: 29/11/2026: Retira también las ya publicadas; la verificación automática posterior falló por lecturas transitorias tras la purga (76 URLs sin 200 y sitemap 0) y el vivo se reverificó a mano: home y muestras 200, sitemap 6108 sin caravanas, /caravanas/ y blogs de caravana 410, autocaravanas y campers 200, ads.txt intacto)

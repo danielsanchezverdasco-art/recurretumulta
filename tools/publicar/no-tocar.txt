@@ -84,10 +84,6 @@ src/lib/comparador-motos-exp-m8.ts
 src/lib/comparador-patinetes-exp-p12.ts
 src/lib/cosa.ts
 src/lib/geo-ficha.ts
-src/pages/AutocaravanasFicha.tsx
-src/pages/CampersFicha.tsx
-src/pages/CaravanasFicha.tsx
 src/pages/MejorCochePresupuesto.tsx
-src/pages/MotosFicha.tsx
 src/pages/PatinetesFicha.tsx
 src/pages/RadarPage.tsx
