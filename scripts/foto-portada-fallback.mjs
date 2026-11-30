@@ -27,15 +27,23 @@ export function fotosMalas() {
   _malas = new Set(m ? JSON.parse('"' + m[1] + '"').split("\n") : []);
   return _malas;
 }
-function ficheros() { return (_ficheros ??= readdirSync(MEDIA)); }
+function ficheros() {
+  if (_ficheros) return _ficheros;
+  // 26/11/2026: las fotos de patinetes viven en public/media/patinetes/ y el
+  // fallback nunca las veía (tarjetas sin foto pese a existir la foto oficial).
+  _ficheros = readdirSync(MEDIA).concat(
+    readdirSync(join(MEDIA, "patinetes")).map((f) => "patinetes/" + f)
+  );
+  return _ficheros;
+}
 const VARIANTE = /-(480w|828w|1200w|card)\.webp$/;
 const PREF = (f) => (/-hunt1\.webp$|-1\.webp$/.test(f) ? 0 : /-oficial\.webp$/.test(f) ? 1 : /-hero\.webp$/.test(f) ? 2 : 3);
 // slug del post = id de la ficha (convención de los radar/ficha). Devuelve { src, alt } o null.
 export function fotoRealPorSlug(slug, titulo) {
   const c = creditos(), malas = fotosMalas();
   const cand = ficheros()
-    .filter((f) => f.startsWith(slug + "-") && f.endsWith(".webp") && !VARIANTE.test(f) && !f.slice(slug.length + 1).includes("/"))
-    .filter((f) => /^-?(hunt\d+|oficial|hero|interior|\d+)\.webp$/.test(f.slice(slug.length)) )
+    .filter((f) => (f.startsWith(slug + "-") || f.startsWith("patinetes/" + slug + "-")) && f.endsWith(".webp") && !VARIANTE.test(f))
+    .filter((f) => /^-?(hunt\d+|oficial|hero|interior|\d+)\.webp$/.test(f.replace(/^patinetes\//, "").slice(slug.length)) )
     .filter((f) => c.has("/media/" + f) && !malas.has("/media/" + f))
     .sort((a, b) => PREF(a) - PREF(b) || a.localeCompare(b));
   if (!cand.length) return null;
@@ -44,4 +52,17 @@ export function fotoRealPorSlug(slug, titulo) {
   return { src, alt: `${modelo} (foto: ${cr.autor || "ver créditos"})` };
 }
 // ¿la foto del post es utilizable como portada? (no placeholder / no 404 conocido)
-export function fotoValida(src) { return !!src && !fotosMalas().has(src); }
+// 26/11/2026: una ruta /media/ cuyo fichero no existe ni en public/media ni
+// en dist/media (rellenado desde vivo) tampoco vale: antes pasaba y la
+// tarjeta caía al logo (10 artículos de multas con file_*.jpg inexistentes).
+export function fotoValida(src) {
+  if (!src || fotosMalas().has(src)) return false;
+  if (src.startsWith("/media/")) {
+    // La tarjeta pinta la variante -card si existe: vale base o -card.
+    const card = src.replace(/\.webp$/, "-card.webp");
+    return [src, card].some(
+      (s) => existsSync(join(RAIZ, "public", s)) || existsSync(join(RAIZ, "dist", s))
+    );
+  }
+  return true;
+}

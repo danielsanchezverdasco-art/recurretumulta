@@ -28,7 +28,8 @@ def titulo(f):
 _R301=set()
 for _l in open(f"{D}/_redirects",encoding="utf8"):
   _p=_l.split()
-  if len(_p)>=3 and _p[2].startswith("301") and _p[0].count("/")>=2: _R301.add(_p[0].strip("/"))
+  # 26/11/2026: una regla sin-barra -> con-barra de la MISMA página no excluye la ficha del hub.
+  if len(_p)>=3 and _p[2].startswith("301") and _p[0].count("/")>=2 and _p[1].strip("/")!=_p[0].strip("/"): _R301.add(_p[0].strip("/"))
 def fichas(cat,pref,todas):
   # 18/10/2026: fuera las fichas con 301 a otra (p. ej. honda-eny1 -> honda-e-ny1)
   otras=[m for m in todas if m!=pref and m.startswith(pref+"-")]
@@ -201,10 +202,13 @@ def tabla(c,items):
 def itemlist(c,url,d,filas):
   el=[]
   for k,(s,n,pr,_) in enumerate(filas):
-    it={"@type":"Product","name":n,"url":f"{O}/{c}/{s}/"}
     p=prod(c,s); of=p.get("offers") or {}
-    if of.get("price"): it["offers"]={"@type":"Offer","price":of["price"],"priceCurrency":of.get("priceCurrency","EUR"),"url":f"{O}/{c}/{s}/"}
-    el.append({"@type":"ListItem","position":k+1,"item":it})
+    # 26/11/2026: sin precio real no se emite Product (Google marca Product sin offers); ListItem con url+name.
+    if of.get("price"):
+      it={"@type":"Product","name":n,"url":f"{O}/{c}/{s}/","offers":{"@type":"Offer","price":of["price"],"priceCurrency":of.get("priceCurrency","EUR"),"url":f"{O}/{c}/{s}/"}}
+      el.append({"@type":"ListItem","position":k+1,"item":it})
+    else:
+      el.append({"@type":"ListItem","position":k+1,"name":n,"url":f"{O}/{c}/{s}/"})
   return {"@context":"https://schema.org","@type":"ItemList","name":d["h1"],"url":O+url,"numberOfItems":len(el),"itemListElement":el}
 # Normas reales aplicadas a los modelos concretos (frases con nombres intercalados, sin 8-gramas comunes):
 # VMP: velocidad máxima 25 km/h (Reglamento General de Circulación, art. 38 / Manual de características VMP de la DGT).
