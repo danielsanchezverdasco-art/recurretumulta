@@ -24,6 +24,7 @@ const ReaccionesPostLazy = lazy(() => import("@/components/audiencia/ReaccionesP
 import { Diferido } from "@/components/audiencia/Diferido.tsx";
 import { useSeo } from "@/hooks/use-seo.ts";
 import AdBanner, { AD_SLOTS } from "@/components/ads/AdBanner.tsx";
+import AdsterraNativeBanner from "@/components/ads/AdsterraNativeBanner.tsx";
 import { useQuery } from "convex/react";
 import { api } from "@/convex/_generated/api.js";
 import { LazyConvexProvider } from "@/components/providers/convex-lazy.tsx";
@@ -36,7 +37,7 @@ import SharedFooter from "@/components/shared-footer.tsx";
 import NewsletterSignup from "@/components/NewsletterSignup.tsx";
 import CarruselFotos from "@/components/CarruselFotos.tsx";
 import { ReadingProgress, DriveInImage } from "@/components/motion.tsx";
-import { postHeroImage } from "@/lib/blog-image.ts";
+import { postHeroImage, HERO_POR_SLUG, HERO_MASCOTA } from "@/lib/blog-image.ts";
 import FichaDestacada from "@/components/FichaDestacada.tsx";
 import {
   elegirFicha,
@@ -67,6 +68,8 @@ import { hrefDesdeBlog } from "@/lib/blog-redir.generated";
 
 // Extrae parejas pregunta/respuesta de la sección "Preguntas frecuentes" del markdown
 // para generar el schema FAQPage (rich snippets en Google).
+// Regex compartido: el CTA final «¿Te han puesto / ha llegado una multa...» que cierra las FAQ.
+const RE_MI_MULTA = /^\*\*¿Te (han puesto|ha llegado) una multa/;
 function extractFaqs(content: string): { question: string; answer: string }[] {
   const faqs: { question: string; answer: string }[] = [];
   const normalized = content.replace(/\\n/g, "\n");
@@ -83,10 +86,35 @@ function extractFaqs(content: string): { question: string; answer: string }[] {
     for (let i = 1; i < lines.length; i++) {
       const line = lines[i];
       if (/^#{1,3}\s+/.test(line)) break; // siguiente encabezado
+      const t = line.trim();
+      // Fin de la FAQ (09/11/2026, AdSense): el bloque de fuentes y el CTA
+      // final van DESPUES de la ultima respuesta y sin encabezado entre medias,
+      // asi que sin este corte acababan dentro de acceptedAnswer (3.955 blogs).
+      if (/^\*+\s*Fuentes\s*:/.test(t)) break;
+      if (RE_MI_MULTA.test(t)) break;
+      if (/^---+\s*$/.test(t)) break;
       answerLines.push(line);
     }
+    // Recortar parrafos finales promocionales: el CTA al analizador va tejido
+    // como ultimo parrafo ANTES de *Fuentes:*, asi que el corte anterior no lo
+    // alcanza. Solo se recortan parrafos finales; nunca texto en mitad de la
+    // respuesta. Medido 09/11 sobre 4.607 posts: 4.033 respuestas contaminadas
+    // -> 76 restantes (citas de fuente legitimas dentro de la respuesta).
+    let answerText = answerLines.join("\n").trim();
+    const paras = answerText.split(/\n\s*\n/);
+    const isPromoPara = (p: string): boolean => {
+      const s = p.trim();
+      if (/^\*+\s*Fuentes\s*:/.test(s)) return true;
+      if (/anal[ií]zala gratis/i.test(s) && /#analizador|recurretumulta\.online/.test(s)) return true;
+      if (RE_MI_MULTA.test(s)) return true;
+      if (/^¿Te (han puesto|ha llegado) una multa/i.test(s)) return true;
+      if (/^(\*\*)?También te puede interesar/.test(s)) return true;
+      return false;
+    };
+    while (paras.length > 1 && isPromoPara(paras[paras.length - 1])) paras.pop();
+    answerText = paras.join("\n\n").trim();
     // Limpiar markdown básico para el texto del schema
-    const answer = answerLines.join("\n").trim()
+    const answer = answerText
       .replace(/\*\*([^*]+)\*\*/g, "$1")
       .replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1")
       .replace(/<a[^>]*>([^<]*)<\/a>/g, "$1")
@@ -621,6 +649,12 @@ function BlogPostPage() {
   const contentWithoutHero = heroTag
     ? post.content.replace(heroTag[0], "").replace(/^\s*\n/, "")
     : post.content;
+  // Sin foto en el contenido: foto exacta del modelo o la mascota, nunca el logo.
+  if (!heroSrc) {
+    const fb = HERO_POR_SLUG[post.slug] ?? HERO_MASCOTA;
+    heroSrc = fb.src;
+    heroAlt = fb.alt;
+  }
 
   // ── Ficha destacada (03/10/2026, orden Daniel): se carga en paralelo con el
   // artículo (estado cocheDestacado) y se muestra ANTES de la historia. ──
@@ -941,6 +975,8 @@ function BlogPostPage() {
               </div>
             </div>
           )}
+
+          <AdsterraNativeBanner className="rounded-xl overflow-hidden" />
 
           {/* Footer */}
           <SharedFooter editorial={false} />

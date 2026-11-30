@@ -28,7 +28,6 @@ import { COCHES_COMPARADOR, type CocheComparador } from "./comparador-coches-dat
 import { MOTOS_PUBLICADAS } from "./comparador-motos-data.ts";
 import { PATINETES_PUBLICADOS } from "./comparador-patinetes-data.ts";
 import { AUTOCARAVANAS } from "./autocaravanas/index.ts";
-import { CARAVANAS } from "./caravanas/index.ts";
 import type { Autocaravana } from "./autocaravanas-tipos.ts";
 
 export type TabFichas =
@@ -36,8 +35,7 @@ export type TabFichas =
   | "moto"
   | "patinete"
   | "camper"
-  | "autocaravana"
-  | "caravana";
+  | "autocaravana";
 
 const unicosPorId = <T extends { id: string }>(arr: readonly T[]): T[] => {
   const vistos = new Set<string>();
@@ -87,8 +85,6 @@ export const AUTOCARAVANAS_FICHAS: FichaRv[] = [
   ...rvDeVertical((a) => a.tipo !== "camper"),
   ...rvDeCoches(esAutocaravanaEnCoches),
 ];
-export const CARAVANAS_FICHAS = unicosPorId(CARAVANAS);
-
 /** Contadores calculados de los arrays de datos: NUNCA literales. */
 export const CONTEOS_FICHAS: Record<TabFichas, number> = {
   coche: COCHES_FICHAS.length,
@@ -96,5 +92,4 @@ export const CONTEOS_FICHAS: Record<TabFichas, number> = {
   patinete: PATINETES_FICHAS.length,
   camper: CAMPERS_FICHAS.length,
   autocaravana: AUTOCARAVANAS_FICHAS.length,
-  caravana: CARAVANAS_FICHAS.length,
 };

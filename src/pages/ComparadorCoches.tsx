@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { fmtMiles } from "@/lib/formato.ts";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useSearchParams } from "react-router-dom";
+import { idsComparadorDesdeUrl } from "@/lib/comparador-url.ts";
 import { useSeo, canonicalComparador } from "@/hooks/use-seo.ts";
 import SharedNavbar from "@/components/shared-navbar.tsx";
 import SharedFooter from "@/components/shared-footer.tsx";
@@ -354,25 +355,37 @@ export default function ComparadorCochesPage() {
   const [visibleCount, setVisibleCount] = useState(24);
   const PAGE_SIZE = 24;
   const [searchParams] = useSearchParams();
-  // Preselección desde la URL: ?a=<id>&b=<id>&c=<id> (la ficha destacada del
-  // blog, /coches/<id> y los artículos de duelos ya enlazan así). Ids
-  // inexistentes o repetidos se ignoran; sin params, comportamiento normal.
-  const idsDesdeUrl = () => {
-    const validos = new Set(COCHES_COMPARADOR.map((c) => c.id));
-    const ids: string[] = [];
-    for (const k of ["a", "b", "c"]) {
+  // 13/11/2026 (tanda 1 rebase, soft 404): ?a=/?b=/?c= con un id que no
+  // existe en el comparador es una URL sin contenido propio (Google marcó
+  // 9 como soft 404 en octubre): aviso visible. El noindex de las URLs
+  // con query ya lo emite use-seo.ts (rama -final, en vivo desde el 9/11).
+  const hayParamsInvalidos = useMemo(() => {
+    const validos = new Set(
+      COCHES_COMPARADOR.map((c) => c.id)
+    );
+    return ["a", "b", "c"].some((k) => {
       const id = searchParams.get(k);
-      if (id && validos.has(id) && !ids.includes(id)) ids.push(id);
-    }
-    return ids.slice(0, 3);
-  };
+      return id != null && !validos.has(id);
+    });
+  }, [searchParams]);
+  // Preselección desde la URL: #a=<id>&b=<id>&c=<id> en fragmento (los
+  // enlaces internos ya no usan query para no crear variantes rastreables);
+  // la query legacy ?a= se sigue aceptando. Ids inexistentes o repetidos se
+  // ignoran; sin params, comportamiento normal.
+  const location = useLocation();
+  const idsDesdeUrl = () =>
+    idsComparadorDesdeUrl(
+      new Set(COCHES_COMPARADOR.map((c) => c.id)),
+      location.search,
+      location.hash
+    );
   const [sel, setSel] = useState<string[]>(idsDesdeUrl);
   // Si se navega a la misma ruta con otros params (p. ej. otro "comparar"
   // desde un blog sin recargar), resincroniza la selección con la URL.
   useEffect(() => {
     setSel(idsDesdeUrl());
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [searchParams]);
+  }, [location.search, location.hash]);
   const [dueloAbierto, setDueloAbierto] = useState(false);
   const dueloRef = useRef<HTMLDivElement>(null);
 
@@ -518,6 +531,15 @@ export default function ComparadorCochesPage() {
   return (
     <div className="min-h-screen bg-white">
       <SharedNavbar />
+
+      {hayParamsInvalidos && (
+        <div className="mx-auto max-w-6xl px-4 pt-6" role="alert">
+          <p className="rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+            Ese modelo ya no está en el comparador o el enlace es antiguo.
+            Elige dos modelos de la lista para comparar.
+          </p>
+        </div>
+      )}
 
       <HeroVS
         imagen1="/media/byd-dolphin-surf-2027-hero.webp"

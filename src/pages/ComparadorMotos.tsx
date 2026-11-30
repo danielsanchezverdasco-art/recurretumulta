@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from "react";
 import { fmtMiles } from "@/lib/formato.ts";
 import { Link } from "react-router-dom";
+import { useComparadorPreseleccion } from "@/hooks/use-comparador-preseleccion.ts";
 import { Bike, Info } from "lucide-react";
 import { useSeo, canonicalComparador } from "@/hooks/use-seo.ts";
 import SharedNavbar from "@/components/shared-navbar.tsx";
@@ -212,7 +213,8 @@ export default function ComparadorMotosPage() {
   // Paginación (07/10/2026, velocidad): no renderizar las 674 fichas de golpe.
   const [visibleCount, setVisibleCount] = useState(24);
   const PAGE_SIZE = 24;
-  const [sel, setSel] = useState<string[]>([]);
+  // Los enlaces «Comparar» de cada moto preseleccionan su duelo aquí.
+  const [sel, setSel] = useComparadorPreseleccion(MOTOS_COMPARADOR.map((m) => m.id));
   const [giradas, setGiradas] = useState<Record<string, boolean>>({});
   const [dueloVisible, setDueloVisible] = useState(false);
   const dueloRef = useRef<HTMLDivElement>(null);

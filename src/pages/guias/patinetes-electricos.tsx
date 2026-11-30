@@ -71,6 +71,9 @@ const FAQ_SCHEMA = {
   ],
 };
 
+type FaqItem = { name: string; acceptedAnswer: { text: string } };
+const FAQ_ITEMS = (FAQ_SCHEMA["@graph"][0] as { mainEntity: FaqItem[] }).mainEntity;
+
 export default function GuiaPatinetesPage() {
   useSeo({
     title: "Patinete eléctrico 2026: normativa y multas",
@@ -190,30 +193,12 @@ export default function GuiaPatinetesPage() {
 
         <h2 className="text-2xl font-bold mt-10 mb-6">Preguntas frecuentes</h2>
         <div className="space-y-5 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 mb-10">
-          <div>
-            <h3 className="font-bold mb-1">¿Necesito carnet de conducir para llevar un patinete eléctrico?</h3>
-            <p className="text-slate-600">No se exige permiso de conducción para los VMP, pero sí tener al menos 15 años y cumplir la ordenanza municipal.</p>
-          </div>
-          <div>
-            <h3 className="font-bold mb-1">¿Es obligatorio el casco en patinete eléctrico?</h3>
-            <p className="text-slate-600">Sí, desde el 1 de octubre de 2026 en toda España.</p>
-          </div>
-          <div>
-            <h3 className="font-bold mb-1">¿Puedo circular por la acera con el patinete?</h3>
-            <p className="text-slate-600">No: aceras, zonas peatonales y vías interurbanas están prohibidas para los VMP.</p>
-          </div>
-          <div>
-            <h3 className="font-bold mb-1">¿Qué pasa si mi patinete no tiene certificado de la DGT?</h3>
-            <p className="text-slate-600">La multa es de 200 €, y desde el 22 de enero de 2027 solo podrán circular los patinetes certificados.</p>
-          </div>
-          <div>
-            <h3 className="font-bold mb-1">¿El seguro del patinete es obligatorio?</h3>
-            <p className="text-slate-600">Sí, desde el 2 de enero de 2026. Sin seguro, multas de hasta 1.000 €.</p>
-          </div>
-          <div>
-            <h3 className="font-bold mb-1">¿Me pueden multar por llevar a otra persona en el patinete?</h3>
-            <p className="text-slate-600">Sí: los VMP son de una sola plaza.</p>
-          </div>
+          {FAQ_ITEMS.map((item) => (
+            <div key={item.name}>
+              <h3 className="font-bold mb-1">{item.name}</h3>
+              <p className="text-slate-600">{item.acceptedAnswer.text}</p>
+            </div>
+          ))}
         </div>
 
         <div className="bg-slate-900 text-white rounded-3xl p-8 text-center">

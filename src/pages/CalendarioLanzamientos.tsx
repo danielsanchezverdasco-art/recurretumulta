@@ -37,7 +37,7 @@ const FAQ_SCHEMA_ITEMS = [
     "name": "¿Cada cuánto se actualiza el calendario de lanzamientos?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Se revisa cada mes: se añaden los nuevos anuncios de los fabricantes, se confirman fechas y se eliminan los modelos que ya están a la venta en España.",
+      "text": "Se revisa cada mes: se añaden los nuevos anuncios, se confirman fechas y se eliminan los modelos que ya están a la venta.",
     },
   },
   {
@@ -45,7 +45,7 @@ const FAQ_SCHEMA_ITEMS = [
     "name": "¿Qué significa que una fecha esté «por confirmar»?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Que la fecha no es oficial del fabricante: es una estimación basada en anuncios, salones del automóvil o prensa especializada. Solo marcamos como confirmada la fecha comunicada oficialmente por la marca.",
+      "text": "Que no es oficial del fabricante: es una estimación basada en anuncios o prensa especializada. Solo marcamos como confirmada la fecha comunicada por la marca.",
     },
   },
   {
@@ -53,7 +53,7 @@ const FAQ_SCHEMA_ITEMS = [
     "name": "¿Dónde puedo comparar los modelos que ya están disponibles?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "En nuestro comparador de coches, con autonomía, batería, carga rápida y precio lado a lado.",
+      "text": "En nuestro comparador de coches: autonomía, batería, carga rápida y precio, lado a lado.",
     },
   },
 ];
@@ -237,18 +237,12 @@ function CalendarioLanzamientosPage() {
 
         <h2 className="text-2xl font-bold mt-10 mb-6">Preguntas frecuentes</h2>
         <div className="space-y-5 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 mb-10">
-          <div>
-            <h3 className="font-bold mb-1">¿Cada cuánto se actualiza el calendario de lanzamientos?</h3>
-            <p className="text-slate-600">Se revisa cada mes: se añaden los nuevos anuncios, se confirman fechas y se eliminan los modelos que ya están a la venta.</p>
-          </div>
-          <div>
-            <h3 className="font-bold mb-1">¿Qué significa que una fecha esté «por confirmar»?</h3>
-            <p className="text-slate-600">Que no es oficial del fabricante: es una estimación basada en anuncios o prensa especializada. Solo marcamos como confirmada la fecha comunicada por la marca.</p>
-          </div>
-          <div>
-            <h3 className="font-bold mb-1">¿Dónde puedo comparar los modelos que ya están disponibles?</h3>
-            <p className="text-slate-600">En nuestro <a href="https://recurretumulta.online/comparador-coches/" className="text-red-700 font-semibold hover:underline">comparador de coches</a>: autonomía, batería, carga rápida y precio, lado a lado.</p>
-          </div>
+          {FAQ_SCHEMA_ITEMS.map((item) => (
+            <div key={item.name}>
+              <h3 className="font-bold mb-1">{item.name}</h3>
+              <p className="text-slate-600">{item.acceptedAnswer.text}</p>
+            </div>
+          ))}
         </div>
 
         <div className="bg-slate-900 text-white rounded-3xl p-8 text-center">
