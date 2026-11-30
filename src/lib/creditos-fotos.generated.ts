@@ -4219,5 +4219,115 @@ export const CREDITOS_FOTOS: Record<string, { autor: string; licencia: string; u
 "autor": "Segway-Ninebot (foto de producto de la tienda oficial de España)",
 "licencia": "prensa",
 "url": "https://shop.segway.com/media/catalog/product/u/n/untitled_design_5_.png"
+},
+"/media/li-auto-i6-2026-precio-ficha-tecnica-hero.webp": {
+"autor": "Li Auto (foto de prensa) · CnEVPost",
+"licencia": "prensa",
+"url": "https://cnevpost.com/wp-content/uploads/2026/10/2026102813160047.jpg"
+},
+"/media/li-auto-i6-2026-precio-ficha-tecnica-oficial.webp": {
+"autor": "Li Auto (foto de prensa) · CarNewsChina",
+"licencia": "prensa",
+"url": "https://carnewschina.com/wp-content/uploads/2026/10/e59bbee78987-114.png"
+},
+"/media/li-auto-i6-2026-precio-ficha-tecnica-interior.webp": {
+"autor": "Li Auto (foto de prensa) · vía CarNewsChina",
+"licencia": "prensa",
+"url": "https://q0.itc.cn/images01/20261009/d0f8eb76b036406a86f9765bef9b36a2.jpeg"
+},
+"/media/byd-qin-plus-dm-i-2026-precio-ficha-tecnica-hero.webp": {
+"autor": "BYD (foto de prensa) · CnEVPost",
+"licencia": "prensa",
+"url": "https://cnevpost.com/wp-content/uploads/2026/10/2026102706370769.jpg"
+},
+"/media/byd-qin-plus-dm-i-2026-precio-ficha-tecnica-oficial.webp": {
+"autor": "BYD (foto de prensa) · CarNewsChina",
+"licencia": "prensa",
+"url": "https://carnewschina.com/wp-content/uploads/2026/10/byd_qin_plus_dm-i_new-3.jpg"
+},
+"/media/byd-qin-plus-dm-i-2026-precio-ficha-tecnica-interior.webp": {
+"autor": "BYD (foto de prensa) · CnEVPost",
+"licencia": "prensa",
+"url": "https://cnevpost.com/wp-content/uploads/2026/10/2026102706371216.jpg"
+},
+"/media/coches-autonomos-nivel-3-4-hero.webp": {
+"autor": "Daniel Lu (Dilu), Wikimedia Commons",
+"licencia": "CC BY 4.0",
+"url": "https://cdn.road.cc/wp-content/uploads/2024/02/waymo-jaguar-i-pace-san-francisco-licensed-cc-40-dilu-wikimedia-commons-1024x768.jpg"
+},
+"/media/livan-maple-60s-2024-precio-ficha-tecnica-hunt1.webp": {
+"autor": "Quzhouliulian, Wikimedia Commons",
+"licencia": "CC BY-SA 4.0",
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Maple_60S_IMG01.jpg"
+},
+"/media/renault-e-space-concept-paris-2026-hero.webp": {
+"autor": "Y.Leclercq, Wikimedia Commons",
+"licencia": "CC BY-SA 4.0",
+"url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Renault_E-Space_concept_01.jpg"
+},
+"/media/jaguar-type-01-electrico-1030-cv-hero.webp": {
+"autor": "Lcaa9, Wikimedia Commons",
+"licencia": "CC BY-SA 4.0",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jaguar_Type_01_Front_at_London_Showroom.jpg"
+},
+"/media/ue-bruselas-cuotas-hibridos-chinos-hero.webp": {
+"autor": "EmDee, Wikimedia Commons",
+"licencia": "CC BY-SA 4.0",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+},
+"/media/moto-guzzi-v9-bobber-2024-ficha-tecnica-precio-commons.webp": {
+"autor": "Corvettec6r",
+"licencia": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_V9_Bobber.jpg"
+},
+"/media/vespa-gts-310-2025-ficha-tecnica-precio-commons.webp": {
+"autor": "AVMOTO",
+"licencia": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Vespa_GTS_310_2025.jpg"
+},
+"/media/ducati-desertx-2025-ficha-tecnica-precio-commons.webp": {
+"autor": "Artem Lepesin",
+"licencia": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Ducati_DesertX_in_Barcelona.jpg"
+},
+"/media/bmw-r-1300-gs-2024-ficha-tecnica-precio-commons.webp": {
+"autor": "Corvettec6r",
+"licencia": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:BMW_R1300_GS_Option_719_Tramuntana.jpg"
+},
+"/media/suzuki-v-strom-800de-2024-ficha-tecnica-precio-commons.webp": {
+"autor": "GIM - Giri in Moto",
+"licencia": "CC BY 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Suzuki_V-Strom_800DE_(3).jpg"
+},
+"/media/suzuki-burgman-400-2025-ficha-tecnica-precio-commons.webp": {
+"autor": "AVMOTO",
+"licencia": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Suzuki_Burgman_400_2025.jpg"
+},
+"/media/bimota-tesi-h2-2024-ficha-tecnica-precio-commons.webp": {
+"autor": "Matthb1395",
+"licencia": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Bimota_Tesi_H2_(2020).jpg"
+},
+"/media/triumph-scrambler-400-x-2025-ficha-tecnica-precio-commons.webp": {
+"autor": "Rouv1505",
+"licencia": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Triumph-Scrambler-400X.jpg"
+},
+"/media/triumph-scrambler-400-x-2024-ficha-tecnica-precio-commons.webp": {
+"autor": "Rouv1505",
+"licencia": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Triumph-Scrambler-400X.jpg"
+},
+"/media/royal-enfield-himalayan-450-2025-ficha-tecnica-precio-commons.webp": {
+"autor": "Rouv1505",
+"licencia": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Royal-Enfield-Himalayan-450.jpg"
+},
+"/media/bmw-ce-04-2025-ficha-tecnica-precio-commons.webp": {
+"autor": "Wikisympathisant",
+"licencia": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:2024-06_BMW_CE_04.jpg"
 }
 };

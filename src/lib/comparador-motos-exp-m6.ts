@@ -1982,10 +1982,10 @@ export const MOTOS_EXP_M6: MotoComparador[] = [
       "Su carburador Keihin PWK 28 es un clásico del trial",
       "Jordi Tarrés sigue involucrado en el desarrollo de la gama"
     ],
-    imagen: "/media/motos/trs-one-r-250-2025-ficha-tecnica-precio-1.webp",
+    imagen: "/media/trs-one-r-250-2025-ficha-tecnica-precio-1.webp",
     galeria: [
-      { src: "/media/motos/trs-one-r-250-2025-ficha-tecnica-precio-2.webp", alt: "Detalle de la TRS One R 250 2025", ancho: 1200, alto: 800 },
-      { src: "/media/motos/trs-one-r-250-2025-ficha-tecnica-precio-3.webp", alt: "TRS One R 250 2025 en una trialera", ancho: 1200, alto: 800 }
+      { src: "/media/trs-one-r-250-2025-ficha-tecnica-precio-2.webp", alt: "Detalle de la TRS One R 250 2025", ancho: 1200, alto: 800 },
+      { src: "/media/trs-one-r-250-2025-ficha-tecnica-precio-3.webp", alt: "TRS One R 250 2025 en una trialera", ancho: 1200, alto: 800 }
     ],
     videoId: "3AtI5p2PEAM",
     videoCanal: "TrialTube",
@@ -2097,10 +2097,10 @@ export const MOTOS_EXP_M6: MotoComparador[] = [
       "Comparte la base mecánica con la One R 250",
       "TRS la presenta como la moto del 'trial de excursión'"
     ],
-    imagen: "/media/motos/trs-xtrack-250-2025-ficha-tecnica-precio-1.webp",
+    imagen: "/media/trs-xtrack-250-2025-ficha-tecnica-precio-1.webp",
     galeria: [
-      { src: "/media/motos/trs-xtrack-250-2025-ficha-tecnica-precio-2.webp", alt: "Detalle de la TRS Xtrack 250 2025", ancho: 1200, alto: 800 },
-      { src: "/media/motos/trs-xtrack-250-2025-ficha-tecnica-precio-3.webp", alt: "TRS Xtrack 250 2025 de excursión por pistas", ancho: 1200, alto: 800 }
+      { src: "/media/trs-xtrack-250-2025-ficha-tecnica-precio-2.webp", alt: "Detalle de la TRS Xtrack 250 2025", ancho: 1200, alto: 800 },
+      { src: "/media/trs-xtrack-250-2025-ficha-tecnica-precio-3.webp", alt: "TRS Xtrack 250 2025 de excursión por pistas", ancho: 1200, alto: 800 }
     ],
     videoId: null,
     videoCanal: null,
@@ -2154,10 +2154,10 @@ export const MOTOS_EXP_M6: MotoComparador[] = [
       "El sistema suma solo 2,5 kg al conjunto",
       "En zonas embarradas, el botón vale su peso en oro"
     ],
-    imagen: "/media/motos/trs-one-r-electric-start-300-2025-ficha-tecnica-precio-1.webp",
+    imagen: "/media/trs-one-r-electric-start-300-2025-ficha-tecnica-precio-1.webp",
     galeria: [
-      { src: "/media/motos/trs-one-r-electric-start-300-2025-ficha-tecnica-precio-2.webp", alt: "Detalle del arranque eléctrico de la TRS One R 300 2025", ancho: 1200, alto: 800 },
-      { src: "/media/motos/trs-one-r-electric-start-300-2025-ficha-tecnica-precio-3.webp", alt: "TRS One R Electric Start 300 2025 en zona de trial", ancho: 1200, alto: 800 }
+      { src: "/media/trs-one-r-electric-start-300-2025-ficha-tecnica-precio-2.webp", alt: "Detalle del arranque eléctrico de la TRS One R 300 2025", ancho: 1200, alto: 800 },
+      { src: "/media/trs-one-r-electric-start-300-2025-ficha-tecnica-precio-3.webp", alt: "TRS One R Electric Start 300 2025 en zona de trial", ancho: 1200, alto: 800 }
     ],
     videoId: null,
     videoCanal: null,
@@ -2211,10 +2211,10 @@ export const MOTOS_EXP_M6: MotoComparador[] = [
       "Su motor 2T con inyección fue pionero en el trial moderno",
       "La marca compite en el Mundial con pilotos de primer nivel"
     ],
-    imagen: "/media/motos/vertigo-nitro-rs3-300-2026-ficha-tecnica-precio-1.webp",
+    imagen: "/media/vertigo-nitro-rs3-300-2026-ficha-tecnica-precio-1.webp",
     galeria: [
-      { src: "/media/motos/vertigo-nitro-rs3-300-2026-ficha-tecnica-precio-2.webp", alt: "Motor de la Vertigo Nitro RS3 300 2026", ancho: 1200, alto: 800 },
-      { src: "/media/motos/vertigo-nitro-rs3-300-2026-ficha-tecnica-precio-3.webp", alt: "Vertigo Nitro RS3 300 2026 en una zona técnica", ancho: 1200, alto: 800 }
+      { src: "/media/vertigo-nitro-rs3-300-2026-ficha-tecnica-precio-2.webp", alt: "Motor de la Vertigo Nitro RS3 300 2026", ancho: 1200, alto: 800 },
+      { src: "/media/vertigo-nitro-rs3-300-2026-ficha-tecnica-precio-3.webp", alt: "Vertigo Nitro RS3 300 2026 en una zona técnica", ancho: 1200, alto: 800 }
     ],
     videoId: null,
     videoCanal: null,
@@ -2265,10 +2265,10 @@ export const MOTOS_EXP_M6: MotoComparador[] = [
       "Vertigo fabrica sus motos en Santa Maria de Palautordera",
       "Su inyección electrónica elimina el carburador del trial clásico"
     ],
-    imagen: "/media/motos/vertigo-nitro-rs3-250-2026-ficha-tecnica-precio-1.webp",
+    imagen: "/media/vertigo-nitro-rs3-250-2026-ficha-tecnica-precio-1.webp",
     galeria: [
-      { src: "/media/motos/vertigo-nitro-rs3-250-2026-ficha-tecnica-precio-2.webp", alt: "Detalle de la Vertigo Nitro RS3 250 2026", ancho: 1200, alto: 800 },
-      { src: "/media/motos/vertigo-nitro-rs3-250-2026-ficha-tecnica-precio-3.webp", alt: "Vertigo Nitro RS3 250 2026 en trial", ancho: 1200, alto: 800 }
+      { src: "/media/vertigo-nitro-rs3-250-2026-ficha-tecnica-precio-2.webp", alt: "Detalle de la Vertigo Nitro RS3 250 2026", ancho: 1200, alto: 800 },
+      { src: "/media/vertigo-nitro-rs3-250-2026-ficha-tecnica-precio-3.webp", alt: "Vertigo Nitro RS3 250 2026 en trial", ancho: 1200, alto: 800 }
     ],
     videoId: null,
     videoCanal: null,
@@ -2320,10 +2320,10 @@ export const MOTOS_EXP_M6: MotoComparador[] = [
       "Comparte la filosofía de inyección 2T de sus hermanas mayores",
       "Es la Vertigo favorita de los aficionados por su relación precio-tecnología"
     ],
-    imagen: "/media/motos/vertigo-combat-camo-300-2025-ficha-tecnica-precio-1.webp",
+    imagen: "/media/vertigo-combat-camo-300-2025-ficha-tecnica-precio-1.webp",
     galeria: [
-      { src: "/media/motos/vertigo-combat-camo-300-2025-ficha-tecnica-precio-2.webp", alt: "Decoración Camo de la Vertigo Combat 300 2025", ancho: 1200, alto: 800 },
-      { src: "/media/motos/vertigo-combat-camo-300-2025-ficha-tecnica-precio-3.webp", alt: "Vertigo Combat Camo 300 2025 en acción", ancho: 1200, alto: 800 }
+      { src: "/media/vertigo-combat-camo-300-2025-ficha-tecnica-precio-2.webp", alt: "Decoración Camo de la Vertigo Combat 300 2025", ancho: 1200, alto: 800 },
+      { src: "/media/vertigo-combat-camo-300-2025-ficha-tecnica-precio-3.webp", alt: "Vertigo Combat Camo 300 2025 en acción", ancho: 1200, alto: 800 }
     ],
     videoId: null,
     videoCanal: null,
@@ -2377,10 +2377,10 @@ export const MOTOS_EXP_M6: MotoComparador[] = [
       "Es embajador de Vertigo y participa en el desarrollo de sus motos",
       "Las ediciones de pilotos campeones son tradición en el trial"
     ],
-    imagen: "/media/motos/vertigo-nitro-dl12-300-2026-ficha-tecnica-precio-1.webp",
+    imagen: "/media/vertigo-nitro-dl12-300-2026-ficha-tecnica-precio-1.webp",
     galeria: [
-      { src: "/media/motos/vertigo-nitro-dl12-300-2026-ficha-tecnica-precio-2.webp", alt: "Detalles DL12 de la Vertigo Nitro 300 2026", ancho: 1200, alto: 800 },
-      { src: "/media/motos/vertigo-nitro-dl12-300-2026-ficha-tecnica-precio-3.webp", alt: "Vertigo Nitro DL12 300 2026 en zona extrema", ancho: 1200, alto: 800 }
+      { src: "/media/vertigo-nitro-dl12-300-2026-ficha-tecnica-precio-2.webp", alt: "Detalles DL12 de la Vertigo Nitro 300 2026", ancho: 1200, alto: 800 },
+      { src: "/media/vertigo-nitro-dl12-300-2026-ficha-tecnica-precio-3.webp", alt: "Vertigo Nitro DL12 300 2026 en zona extrema", ancho: 1200, alto: 800 }
     ],
     videoId: "1hTXMyuI-XY",
     videoCanal: "TrialTube",

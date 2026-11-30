@@ -448,21 +448,8 @@ export const MOTOS_EXP_M4: MotoComparador[] = [
       "Su mini carenado es un guiño a las motos de los clubs de Los Ángeles",
       "Es la favorita de quienes quieren una Harley para curvas, no solo para pasear",
     ],
-    imagen: null,
-    galeria: [
-      {
-        src: "/media/motos/harley-davidson-low-rider-s-2025-ficha-tecnica-precio-2.webp",
-        alt: "Harley-Davidson Low Rider S negra, vista lateral",
-        ancho: 1200,
-        alto: 800,
-      },
-      {
-        src: "/media/motos/harley-davidson-low-rider-s-2025-ficha-tecnica-precio-3.webp",
-        alt: "Harley-Davidson Low Rider S en carretera de montaña",
-        ancho: 1200,
-        alto: 800,
-      },
-    ],
+    imagen: "/media/motos/harley-davidson-low-rider-s-2025-ficha-tecnica-precio-1.webp",
+    galeria: [],
     videoId: "0XaS11Wpt7Q",
     videoCanal: "Oto's vids",
     fuenteNombre: "Harley-Davidson España",

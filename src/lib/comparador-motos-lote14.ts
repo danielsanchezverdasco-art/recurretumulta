@@ -1118,21 +1118,8 @@ export const MOTOS_LOTE14: MotoComparador[] = [
       "Su motor líquida de 4 válvulas es de lo más avanzado entre las 125 chinas.",
       "El mantenimiento oficial es cada 3.000 km o un año.",
     ],
-    imagen: "/media/cyclone-battlo-1.webp",
-    galeria: [
-      {
-        src: "/media/cyclone-battlo-2.webp",
-        alt: "Cyclone Battlo 125, vista lateral de la naked",
-        ancho: 900,
-        alto: 800,
-      },
-      {
-        src: "/media/cyclone-battlo-3.webp",
-        alt: "Cyclone Battlo 125, detalle del depósito",
-        ancho: 1200,
-        alto: 800,
-      },
-    ],
+    imagen: "/media/cyclone-battlo-hunt1.webp",
+    galeria: [],
     videoId: null,
     videoCanal: null,
     fuenteNombre: "Cyclone España (ficha oficial PDF)",

@@ -797,7 +797,7 @@ export const COCHES_MG: CocheComparador[] = [
     garantiaBateriaAnos: 7,
     garantiaBateriaKm: 150000,
     garantiaBateriaDegradacionPct: null,
-    imagenOficial: "/media/mg5-electric-2025-precio-ficha-tecnica-hero-card.webp",
+    imagenOficial: "/media/mg5-electric-2025-precio-ficha-tecnica-hunt1.webp",
     imagenInteriorOficial: "",
     videoId: null,
     videoCanal: null,

@@ -1432,7 +1432,7 @@ export const MOTOS_NUEVOS_M2: MotoComparador[] = [
       "La Makka tuvo una edición especial con Polestar por 5.300 €",
       "Su filosofía: vehículos ligeros inspirados en los deportes extremos",
     ],
-    imagen: "/media/cake-makka-flex-2025-ficha-tecnica-precio-oficial.webp",
+    imagen: "/media/cake-makka-flex-2025-ficha-tecnica-precio-hunt1.webp",
     galeria: [
       {
         src: "/media/cake-makka-flex-2025-ficha-tecnica-precio-oficial-2.webp",

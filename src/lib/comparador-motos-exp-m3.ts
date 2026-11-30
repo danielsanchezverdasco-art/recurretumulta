@@ -1856,16 +1856,16 @@ export const MOTOS_EXP_M3: MotoComparador[] = [
       "Su motor de 278 cc rinde 25,8 CV",
       "Compite con el Honda ADV350 a mitad de precio",
     ],
-    imagen: "/media/motos/keeway-vieste-300-xdv-2024-ficha-tecnica-precio-1.webp",
+    imagen: "/media/keeway-vieste-300-xdv-2024-ficha-tecnica-precio-1.webp",
     galeria: [
       {
-        src: "/media/motos/keeway-vieste-300-xdv-2024-ficha-tecnica-precio-2.webp",
+        src: "/media/keeway-vieste-300-xdv-2024-ficha-tecnica-precio-2.webp",
         alt: "Keeway Vieste 300 XDV 2024, vista lateral scooter adventure",
         ancho: 1200,
         alto: 800,
       },
       {
-        src: "/media/motos/keeway-vieste-300-xdv-2024-ficha-tecnica-precio-3.webp",
+        src: "/media/keeway-vieste-300-xdv-2024-ficha-tecnica-precio-3.webp",
         alt: "Keeway Vieste 300 XDV 2024 en carretera",
         ancho: 1200,
         alto: 800,
