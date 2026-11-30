@@ -82,7 +82,7 @@ Fichas técnicas: <a href=/coches/renault-5-e-tech-2026-precio-autonomia/>ver fi
 
 **Compra el Dacia Spring 2026 si** tu uso es 100 % urbano, tienes otro coche para viajar (o no viajas) y el presupuesto manda por encima de todo: nada cuesta menos con etiqueta Cero. **Compra el Renault 5 E-Tech si** es tu único coche: por unos 7.000 € más (con ayudas) ganas 40 CV extra, 65-180 km más de autonomía, una quinta plaza, carga rápida de serie y un coche con el que sí puedes salir de la ciudad. No hay trampa: aquí el dinero extra se nota en todo.
 
-Puedes afinar la decisión en nuestro <a href=/comparador-coches/?a=renault-5-e-tech-2026-precio-autonomia&b=dacia-spring-2026-nueva-generacion-precio>comparador del Renault 5 E-Tech y el Dacia Spring</a>, y leer el <a href=/blog/renault-5-e-tech-2026-precio-autonomia/>análisis completo del Renault 5 E-Tech</a> y el <a href=/blog/dacia-spring-2026-nueva-generacion-precio/>análisis completo del Dacia Spring 2026</a>. Tienes las fichas detalladas en <a href=/coches/renault-5-e-tech-2026-precio-autonomia/>ficha del Renault 5 E-Tech</a> y <a href=/coches/dacia-spring-2026-nueva-generacion-precio/>ficha del Dacia Spring</a>. Y recuerda: los dos llevan etiqueta Cero, así que entran en todas las ZBE; repasa nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a> si tienes dudas.
+Puedes afinar la decisión en nuestro <a href=/comparador-coches/#a=renault-5-e-tech-2026-precio-autonomia&b=dacia-spring-2026-nueva-generacion-precio>comparador del Renault 5 E-Tech y el Dacia Spring</a>, y leer el <a href=/blog/renault-5-e-tech-2026-precio-autonomia/>análisis completo del Renault 5 E-Tech</a> y el <a href=/blog/dacia-spring-2026-nueva-generacion-precio/>análisis completo del Dacia Spring 2026</a>. Tienes las fichas detalladas en <a href=/coches/renault-5-e-tech-2026-precio-autonomia/>ficha del Renault 5 E-Tech</a> y <a href=/coches/dacia-spring-2026-nueva-generacion-precio/>ficha del Dacia Spring</a>. Y recuerda: los dos llevan etiqueta Cero, así que entran en todas las ZBE; repasa nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a> si tienes dudas.
 
 Fuentes: <a href=https://www.renault.es>Renault España</a> y <a href=https://www.dacia.es>Dacia España</a>.
 
@@ -187,7 +187,7 @@ Fichas técnicas: <a href=/coches/renault-4-e-tech-precio-autonomia/>ver ficha t
 
 Depende de para qué lo quieras, y aquí no hay empate técnico que valga: **si buscas el coche emocional, el R5** —más barato con ayudas, más autonomía, más encanto—. **Si buscas el coche práctico, el R4** —maletero de 375 L, posibilidad de techo de lona, remolque de 750 kg y mejor visibilidad—. Eso sí: el R4 es más caro de partida y sus plazas traseras son justas, así que si viajas a menudo con cuatro adultos, ni uno ni otro son la mejor idea.
 
-Míralos cara a cara en nuestro <a href=/comparador-coches/?a=renault-4-e-tech-precio-autonomia&b=renault-5-e-tech-2026-precio-autonomia>comparador del Renault 4 E-Tech y el Renault 5 E-Tech</a>, y lee el <a href=/blog/renault-4-e-tech-precio-autonomia/>análisis completo del Renault 4 E-Tech</a> y el <a href=/blog/renault-5-e-tech-2026-precio-autonomia/>análisis completo del Renault 5 E-Tech</a>. Fichas detalladas en <a href=/coches/renault-4-e-tech-precio-autonomia/>ficha del Renault 4 E-Tech</a> y <a href=/coches/renault-5-e-tech-2026-precio-autonomia/>ficha del Renault 5 E-Tech</a>. Si la autonomía te preocupa, pásate por nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>.
+Míralos cara a cara en nuestro <a href=/comparador-coches/#a=renault-4-e-tech-precio-autonomia&b=renault-5-e-tech-2026-precio-autonomia>comparador del Renault 4 E-Tech y el Renault 5 E-Tech</a>, y lee el <a href=/blog/renault-4-e-tech-precio-autonomia/>análisis completo del Renault 4 E-Tech</a> y el <a href=/blog/renault-5-e-tech-2026-precio-autonomia/>análisis completo del Renault 5 E-Tech</a>. Fichas detalladas en <a href=/coches/renault-4-e-tech-precio-autonomia/>ficha del Renault 4 E-Tech</a> y <a href=/coches/renault-5-e-tech-2026-precio-autonomia/>ficha del Renault 5 E-Tech</a>. Si la autonomía te preocupa, pásate por nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>.
 
 Fuentes: <a href=https://www.renault.es>Renault España</a>.
 
@@ -220,7 +220,7 @@ Si te ha llegado una multa y crees que puede tener un defecto, <a href=https://r
   {
     title: "BYD Atto 2 vs Jaecoo 5 2026",
     slug: "byd-atto-2-vs-jaecoo-5-cual-comprar",
-    excerpt: "Dos SUV chinos por menos de 23.000 €: el BYD Atto 2 eléctrico desde 18.739 € financiado y el Jaecoo 5 con tres motorizaciones a elegir. Comparamos",
+    excerpt: "El BYD Atto 2 eléctrico desde 29.990 € contra el Jaecoo 5 desde 26.871 €: precio, autonomía y maletero comparados.",
     category: "Novedades Motor",
     date: "2026-10-02",
     readTime: 8,
@@ -237,7 +237,23 @@ Si te ha llegado una multa y crees que puede tener un defecto, <a href=https://r
     ],
     content: `<img src=/media/byd-atto-2-vs-jaecoo-5-cual-comprar-hero.webp alt=Comparativa entre el BYD Atto 2 y el Jaecoo 5, dos SUV chinos baratos>
 
-El duelo chino del año en el segmento B-SUV: el **BYD Atto 2** eléctrico, desde **18.739 € financiando** con el Plan Auto+, contra el **Jaecoo 5**, que parte de **19.990 € financiado** en gasolina y ofrece tres etiquetas distintas (C, ECO y CERO) según motorización. Los dos rondan los 4,3-4,4 metros, los dos vienen cargados de equipamiento y los dos cuestan lo que un utilitario europeo. Pero juegan en ligas distintas.
+**Veredicto rápido:** Atto 2 Active, 29.990 € y 312 km; Jaecoo 5 EV, 34.895 € y 402 km. El eléctrico de BYD es más barato, el de Jaecoo llega más lejos y carga más (480 L frente a 400 L).
+
+El duelo chino del año en el segmento B-SUV: el **BYD Atto 2** eléctrico, que sale desde **29.990 € de tarifa**, contra el **Jaecoo 5**, que parte de **26.871 € de tarifa** en gasolina y ofrece tres etiquetas distintas (C, ECO y CERO) según motorización. Los dos rondan los 4,3-4,4 metros, los dos vienen cargados de equipamiento y los dos cuestan lo que un utilitario europeo. Pero juegan en ligas distintas.
+
+## Tabla comparativa verificada (05/11/2026)
+
+| Dato | BYD Atto 2 | Jaecoo 5 |
+|---|---|---|
+| **Precio de tarifa desde** | 29.990 € (Active) | 26.871 € (gasolina Pure) |
+| **Eléctrico de tarifa desde** | 29.990 € (Active) | 34.895 € (EV Pure) |
+| **Autonomía WLTP (eléctrico base)** | 312 km (45,1 kWh) | 402 km (61 kWh, 211 CV) |
+| **Autonomía WLTP (tope eléctrico)** | 430 km (Comfort, 64,8 kWh) | 402 km |
+| **Maletero** | 400 L (Active/Boost); 450 L (Comfort) | 480 L (1.284 L abatido) |
+| **Híbrido** | No existe (solo eléctrico) | SHS Pure desde 29.395 €, 5,3 l/100 km, más de 800 km |
+| **Fuentes** | BYD España, tarifa oficial (PDF en media.byd.com) | Autonoción y Híbridos y Eléctricos (prensa); sin web oficial del modelo localizada |
+
+*La promoción con ayudas que dejaba el Atto 2 desde 15.040 € venció el 30/11/2025 según el propio documento de BYD: no es un precio vigente.*
 
 Fichas técnicas: <a href=/coches/byd-atto-2-precio-ficha-tecnica/>ver ficha técnica completa del BYD Atto 2</a> · <a href=/coches/jaecoo-5-precio-ficha-tecnica/>ver ficha técnica completa del Jaecoo 5</a>.
 
@@ -245,12 +261,12 @@ Fichas técnicas: <a href=/coches/byd-atto-2-precio-ficha-tecnica/>ver ficha té
 
 | Ficha | BYD Atto 2 (eléctrico) | Jaecoo 5 (gasolina base) |
 |---|---|---|
-| **Precio desde** | 18.739 € (financiado) | 19.990 € (financiado) |
+| **Precio desde (tarifa)** | 29.990 € | 26.871 € |
 | **Potencia** | 177 CV | 147 CV |
 | **Autonomía WLTP** | 312 km | No publicada |
 | **Batería** | 45,1 kWh (Blade LFP) | No aplica |
 | **Carga rápida DC** | 65 kW | No aplica |
-| **Maletero** | 400 L | 442 L |
+| **Maletero** | 400 L | 480 L |
 | **0-100 km/h** | 7,9 s | 10,2 s |
 | **Velocidad máxima** | 160 km/h | No publicada |
 | **Consumo** | 16 kWh/100 km | 7,0 l/100 km |
@@ -266,23 +282,23 @@ Fichas técnicas: <a href=/coches/byd-atto-2-precio-ficha-tecnica/>ver ficha té
 
 ## Análisis: qué ofrece cada uno
 
-**BYD Atto 2.** Eléctrico puro sobre la plataforma e-Platform 3.0, con la famosa **batería Blade LFP**, bomba de calor de serie y V2L. La gama eléctrica: Active 25.790 €, Boost 27.047 € y Comfort 31.740 €, aunque con la oferta oficial de BYD el Active se queda en **18.739 € financiando** con Plan Auto+. El Comfort carga a 155 kW y llega a 430 km. También existe el **DM-i** (híbrido enchufable): Active 28.200 €, o 20.940 € financiando con Auto+, y fue el PHEV más vendido de España en su primer mes en concesionarios. Garantía de 6 años para el coche y 8 para la batería. Sus pegas: consumo real alto en autopista (20,1 kWh/100 km en prueba), software mejorable y ADAS con avisos muy intrusivos.
+**BYD Atto 2.** Eléctrico puro sobre la plataforma e-Platform 3.0, con la famosa **batería Blade LFP**, bomba de calor de serie y V2L. La gama eléctrica de tarifa: Active 29.990 €, Boost 31.990 € y Comfort 36.200 € (fuente oficial BYD). El Comfort carga a 155 kW y llega a 430 km. También existe el **DM-i** (híbrido enchufable): Active 28.200 €, o 20.940 € financiando con Auto+, y fue el PHEV más vendido de España en su primer mes en concesionarios. Garantía de 6 años para el coche y 8 para la batería. Sus pegas: consumo real alto en autopista (20,1 kWh/100 km en prueba), software mejorable y ADAS con avisos muy intrusivos.
 
-**Jaecoo 5.** La baza es la elección: gasolina 1.6 TGDI (27.500-30.500 € de tarifa, **desde 19.990 € financiado**), **HEV de 224 CV** (30.000-33.000 € de tarifa, **desde 22.500 €**) y EV de 211 CV (35.500-38.500 €). El salto del gasolina al híbrido cuesta solo 2.500 € de tarifa y a cambio obtienes 224 CV, etiqueta ECO y más de 900 km de autonomía total: es la versión con más sentido de la gama. Detalles curiosos: primera "cabina pet-friendly" certificada por TÜV Rheinland, linterna extraíble en el maletero y modo karaoke. Sus pegas: el gasolina gasta 7,0 l/100 km con etiqueta C, las prestaciones son justas (10,2 s) y los datos de maletero varían según la fuente (410/442/480 L).
+**Jaecoo 5.** La baza es la elección: gasolina 1.6 TGDI (Pure 26.871 € de tarifa), **híbrido SHS de 224 CV** (Pure 29.395 €) y EV de 211 CV (Pure 34.895 €). Pasar del gasolina al híbrido cuesta solo 2.500 € de tarifa y a cambio obtienes 224 CV, etiqueta ECO y más de 900 km de autonomía total: es la versión con más sentido de la gama. Detalles curiosos: primera "cabina pet-friendly" certificada por TÜV Rheinland, linterna extraíble en el maletero y modo karaoke. Sus pegas: el gasolina gasta 7,0 l/100 km con etiqueta C, las prestaciones son justas (10,2 s) y los datos de maletero varían según la fuente (410/442/480 L).
 
 ## Pros y contras
 
 **BYD Atto 2:**
 - ✅ Equipamiento de serie muy completo: pantalla giratoria, cámara 360°, techo panorámico
 - ✅ Batería Blade LFP con bomba de calor y V2L de serie
-- ✅ Precios agresivos: desde 18.739 € financiado el Active
+- ✅ Precios agresivos: desde 29.990 € de tarifa en el Active
 - ✅ Éxito probado: más de 14.000 unidades en 2026
 - ❌ Consumo real alto en autopista: 20,1 kWh/100 km en prueba
 - ❌ Software mejorable: navegación y traducciones por debajo del hardware
 - ❌ Asistentes ADAS con avisos muy intrusivos
 
 **Jaecoo 5:**
-- ✅ Precio rompedor: desde 19.990 € financiado (gasolina) o 22.500 € (híbrido)
+- ✅ Precio rompedor: desde 26.871 € de tarifa en gasolina o 29.395 € en híbrido
 - ✅ Tres motorizaciones (C, ECO y CERO): hay un Jaecoo 5 para cada comprador
 - ✅ El salto a híbrido cuesta solo 2.500 € y aporta 224 CV y etiqueta ECO
 - ✅ Equipamiento generoso: 19 ADAS y 7 airbags desde el acabado base
@@ -292,9 +308,9 @@ Fichas técnicas: <a href=/coches/byd-atto-2-precio-ficha-tecnica/>ver ficha té
 
 ## Veredicto: ¿cuál comprar?
 
-**Compra el BYD Atto 2 si** quieres etiqueta Cero, coste por kilómetro mínimo y no te importa planificar las cargas: es el más barato de los dos en su versión de acceso y el eléctrico más redondo por este precio. **Compra el Jaecoo 5 híbrido si** haces kilómetros variados y no quieres depender de enchufes: por 22.500 € tienes 224 CV, etiqueta ECO y más de 900 km de autonomía total. El Jaecoo 5 gasolina solo tiene sentido si el presupuesto es innegociable y aceptas la etiqueta C.
+**Compra el BYD Atto 2 si** quieres etiqueta Cero, coste por kilómetro mínimo y no te importa planificar las cargas: es el eléctrico más barato de los dos en su versión de acceso y el eléctrico más redondo por este precio. **Compra el Jaecoo 5 híbrido si** haces kilómetros variados y no quieres depender de enchufes: por 29.395 € tienes 224 CV, etiqueta ECO y más de 900 km de autonomía total. El Jaecoo 5 gasolina solo tiene sentido si el presupuesto es innegociable y aceptas la etiqueta C.
 
-Enfréntalos en nuestro <a href=/comparador-coches/?a=byd-atto-2-precio-ficha-tecnica&b=jaecoo-5-precio-ficha-tecnica>comparador del BYD Atto 2 y el Jaecoo 5</a>, y lee el <a href=/coches/byd-atto-2-precio-ficha-tecnica/>análisis completo del BYD Atto 2</a> y el <a href=/coches/jaecoo-5-precio-ficha-tecnica/>análisis completo del Jaecoo 5</a>. Fichas en <a href=/coches/byd-atto-2-precio-ficha-tecnica/>ficha del BYD Atto 2</a> y <a href=/coches/jaecoo-5-precio-ficha-tecnica/>ficha del Jaecoo 5</a>. Si dudas entre etiquetas, consulta nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a>.
+Enfréntalos en nuestro <a href=/comparador-coches/#a=byd-atto-2-precio-ficha-tecnica&b=jaecoo-5-precio-ficha-tecnica>comparador del BYD Atto 2 y el Jaecoo 5</a>, y lee el <a href=/coches/byd-atto-2-precio-ficha-tecnica/>análisis completo del BYD Atto 2</a> y el <a href=/coches/jaecoo-5-precio-ficha-tecnica/>análisis completo del Jaecoo 5</a>. Fichas en <a href=/coches/byd-atto-2-precio-ficha-tecnica/>ficha del BYD Atto 2</a> y <a href=/coches/jaecoo-5-precio-ficha-tecnica/>ficha del Jaecoo 5</a>. Si dudas entre etiquetas, consulta nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a>.
 
 Fuentes: <a href=https://www.byd.com/es>BYD España</a> y <a href=https://www.jaecoo.es>Jaecoo España</a>.
 
@@ -307,7 +323,7 @@ Vídeo: <a href=https://www.youtube.com/watch?v=PGysqWUSeDE>SoyMotor</a> en YouT
 ## Preguntas frecuentes
 
 ### ¿Cuál es más barato, el BYD Atto 2 o el Jaecoo 5?
-El BYD Atto 2 eléctrico: desde 18.739 € financiando con Plan Auto+, frente a los 19.990 € financiado del Jaecoo 5 gasolina y los 22.500 € del híbrido.
+El BYD Atto 2 eléctrico: desde 29.990 € de tarifa, frente a los 26.871 € del Jaecoo 5 gasolina y los 29.395 € del híbrido.
 
 ### ¿Cuál tiene etiqueta Cero?
 El BYD Atto 2 (eléctrico) y el Jaecoo 5 EV. El Jaecoo 5 gasolina lleva etiqueta C y el híbrido, etiqueta ECO.
@@ -402,7 +418,7 @@ Fichas técnicas: <a href=/coches/xpeng-g6-2026-restyling-precio-espana/>ver fic
 
 Aquí el veredicto honesto es un **"depende de cómo viajes"**: si haces mucha autovía y odias esperar en los cargadores, el G6 te cambia la vida con sus 12 minutos. Si priorizas precio de compra, eficiencia, autonomía homologada y una red de carga que funciona sin apps ni sustos, el Model Y sigue siendo la compra racional. Ninguno de los dos es una mala compra; son dos filosofías distintas del mismo segmento.
 
-Tienes el duelo técnico en nuestro <a href=/comparador-coches/?a=xpeng-g6-2026-restyling-precio-espana>comparador (ficha del XPeng G6)</a> y el <a href=/blog/xpeng-g6-2026-restyling-precio-espana/>análisis completo del XPeng G6 2026</a>, además de su <a href=/coches/xpeng-g6-2026-restyling-precio-espana/>ficha detallada</a>. Si la autonomía te preocupa, prueba nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>. Como referencia externa, puedes consultar las fichas técnicas de <a href=https://www.km77.com>km77</a>.
+Tienes el duelo técnico en nuestro <a href=/comparador-coches/#a=xpeng-g6-2026-restyling-precio-espana>comparador (ficha del XPeng G6)</a> y el <a href=/blog/xpeng-g6-2026-restyling-precio-espana/>análisis completo del XPeng G6 2026</a>, además de su <a href=/coches/xpeng-g6-2026-restyling-precio-espana/>ficha detallada</a>. Si la autonomía te preocupa, prueba nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>. Como referencia externa, puedes consultar las fichas técnicas de <a href=https://www.km77.com>km77</a>.
 
 ## Míralo en vídeo
 
@@ -496,7 +512,7 @@ Fichas técnicas: <a href=/coches/leapmotor-b10-electrico-precio-espana/>ver fic
 **BYD Atto 2:**
 - ✅ Equipamiento de serie muy completo: pantalla giratoria, cámara 360°, techo panorámico
 - ✅ Batería Blade LFP con bomba de calor y V2L de serie
-- ✅ Precios agresivos: desde 18.739 € financiado el Active
+- ✅ Precios agresivos: desde 29.990 € de tarifa el Active
 - ✅ Éxito probado: más de 14.000 unidades en 2026
 - ❌ Consumo real alto en autopista: 20,1 kWh/100 km en prueba
 - ❌ Software mejorable: navegación y traducciones por debajo del hardware
@@ -506,7 +522,7 @@ Fichas técnicas: <a href=/coches/leapmotor-b10-electrico-precio-espana/>ver fic
 
 **Compra el BYD Atto 2 si** el presupuesto es lo primero: por unos 8.000 € menos tienes un eléctrico honesto, bien equipado y con etiqueta Cero, perfecto como segundo coche o para uso urbano. **Compra el Leapmotor B10 si** puedes estirarte: ganas 41 CV, 49 km de autonomía, carga el doble de rápida (140 kW frente a 65 kW), tracción trasera y un coche 20 cm más largo. El B10 es más coche; el Atto 2 es mejor chollo.
 
-Compáralos en nuestro <a href=/comparador-coches/?a=leapmotor-b10-electrico-precio-espana&b=byd-atto-2-precio-ficha-tecnica>comparador del Leapmotor B10 y el BYD Atto 2</a>, y lee el <a href=/blog/leapmotor-b10-electrico-precio-espana/>análisis completo del Leapmotor B10</a> y el <a href=/coches/byd-atto-2-precio-ficha-tecnica/>análisis completo del BYD Atto 2</a>. Fichas en <a href=/coches/leapmotor-b10-electrico-precio-espana/>ficha del Leapmotor B10</a> y <a href=/coches/byd-atto-2-precio-ficha-tecnica/>ficha del BYD Atto 2</a>. Si te preocupa la autonomía en viaje, usa nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>.
+Compáralos en nuestro <a href=/comparador-coches/#a=leapmotor-b10-electrico-precio-espana&b=byd-atto-2-precio-ficha-tecnica>comparador del Leapmotor B10 y el BYD Atto 2</a>, y lee el <a href=/blog/leapmotor-b10-electrico-precio-espana/>análisis completo del Leapmotor B10</a> y el <a href=/coches/byd-atto-2-precio-ficha-tecnica/>análisis completo del BYD Atto 2</a>. Fichas en <a href=/coches/leapmotor-b10-electrico-precio-espana/>ficha del Leapmotor B10</a> y <a href=/coches/byd-atto-2-precio-ficha-tecnica/>ficha del BYD Atto 2</a>. Si te preocupa la autonomía en viaje, usa nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>.
 
 Fuentes: <a href=https://www.leapmotor.net>Leapmotor</a> y <a href=https://www.byd.com/es>BYD España</a>.
 
@@ -614,7 +630,7 @@ Fichas técnicas: <a href=/coches/alpine-a390-precio-ficha-tecnica/>ver ficha t�
 
 Seamos honestos: **si necesitas 7 plazas, no hay duelo: el Peaq**. Y si buscas emociones al volante, el Peaq no te las va a dar: ahí el A390 juega en otra liga. El matiz interesante es el precio: el Peaq tope de gama (62.450 €) cuesta casi lo mismo que el A390 de acceso (67.500 €). Así que la pregunta real es: ¿quieres el mejor coche familiar eléctrico por ese dinero, o el deportivo eléctrico más emocionante? No hay respuesta incorrecta; solo hay que ser honesto con uno mismo sobre el uso que le vas a dar.
 
-Míralos en nuestro <a href=/comparador-coches/?a=alpine-a390-precio-ficha-tecnica&b=skoda-peaq-suv-electrico-7-plazas-precio>comparador del Alpine A390 y el Skoda Peaq</a>, y lee el <a href=/coches/alpine-a390-precio-ficha-tecnica/>análisis completo del Alpine A390</a> y el <a href=/blog/skoda-peaq-suv-electrico-7-plazas-precio/>análisis completo del Skoda Peaq</a>. Fichas en <a href=/coches/alpine-a390-precio-ficha-tecnica/>ficha del Alpine A390</a> y <a href=/coches/skoda-peaq-suv-electrico-7-plazas-precio/>ficha del Skoda Peaq</a>. Para dudas de autonomía en viaje, nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>.
+Míralos en nuestro <a href=/comparador-coches/#a=alpine-a390-precio-ficha-tecnica&b=skoda-peaq-suv-electrico-7-plazas-precio>comparador del Alpine A390 y el Skoda Peaq</a>, y lee el <a href=/coches/alpine-a390-precio-ficha-tecnica/>análisis completo del Alpine A390</a> y el <a href=/blog/skoda-peaq-suv-electrico-7-plazas-precio/>análisis completo del Skoda Peaq</a>. Fichas en <a href=/coches/alpine-a390-precio-ficha-tecnica/>ficha del Alpine A390</a> y <a href=/coches/skoda-peaq-suv-electrico-7-plazas-precio/>ficha del Skoda Peaq</a>. Para dudas de autonomía en viaje, nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>.
 
 Fuentes: <a href=https://www.alpinecars.com>Alpine</a> y <a href=https://www.skoda.es>Skoda España</a>.
 
@@ -723,7 +739,7 @@ Fichas técnicas: <a href=/coches/peugeot-e-5008-electrico-7-plazas-precio/>ver 
 
 **Compra el Peugeot E-5008 si** buscas la mejor relación precio/plazas: es 10.000 € más barato, su tercera fila admite adultos de verdad y la versión Long Range (49.010 €) homologa 668 km, más que el Peaq. **Compra el Skoda Peaq si** priorizas la autonomía de la versión base (646 km frente a 499 km), el maletero más grande (935 L frente a 748 L), la carga más rápida (200 kW frente a 160 kW) y mejores prestaciones. Dicho sin rodeos: el Peugeot es la compra racional; el Skoda, el mejor producto si el presupuesto lo permite.
 
-Enfréntalos en nuestro <a href=/comparador-coches/?a=peugeot-e-5008-electrico-7-plazas-precio&b=skoda-peaq-suv-electrico-7-plazas-precio>comparador del Peugeot E-5008 y el Skoda Peaq</a>, y lee el <a href=/blog/peugeot-e-5008-electrico-7-plazas-precio/>análisis completo del Peugeot E-5008</a> y el <a href=/blog/skoda-peaq-suv-electrico-7-plazas-precio/>análisis completo del Skoda Peaq</a>. Fichas en <a href=/coches/peugeot-e-5008-electrico-7-plazas-precio/>ficha del Peugeot E-5008</a> y <a href=/coches/skoda-peaq-suv-electrico-7-plazas-precio/>ficha del Skoda Peaq</a>. Y si viajas mucho en familia, calcula con nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>.
+Enfréntalos en nuestro <a href=/comparador-coches/#a=peugeot-e-5008-electrico-7-plazas-precio&b=skoda-peaq-suv-electrico-7-plazas-precio>comparador del Peugeot E-5008 y el Skoda Peaq</a>, y lee el <a href=/blog/peugeot-e-5008-electrico-7-plazas-precio/>análisis completo del Peugeot E-5008</a> y el <a href=/blog/skoda-peaq-suv-electrico-7-plazas-precio/>análisis completo del Skoda Peaq</a>. Fichas en <a href=/coches/peugeot-e-5008-electrico-7-plazas-precio/>ficha del Peugeot E-5008</a> y <a href=/coches/skoda-peaq-suv-electrico-7-plazas-precio/>ficha del Skoda Peaq</a>. Y si viajas mucho en familia, calcula con nuestra <a href=/calculadora-autonomia-real/>calculadora de autonomía real</a>.
 
 Fuentes: <a href=https://www.peugeot.es>Peugeot España</a> y <a href=https://www.skoda.es>Skoda España</a>.
 
@@ -756,7 +772,7 @@ Si te ha llegado una multa y crees que puede tener un defecto, <a href=https://r
   {
     title: "Dacia Bigster Hybrid vs Jaecoo 5 2026",
     slug: "dacia-bigster-hybrid-vs-jaecoo-5-cual-comprar",
-    excerpt: "El Dacia Bigster Hybrid 155 (desde 29.390 €, etiqueta ECO) contra el Jaecoo 5 (desde 19.990 € financiado, con versiones C, ECO y CERO). El duelo de los",
+    excerpt: "El Dacia Bigster Hybrid 155 (desde 29.390 €, etiqueta ECO) contra el Jaecoo 5 (desde 26.871 € de tarifa, con versiones C, ECO y CERO). El duelo de los",
     category: "Novedades Motor",
     date: "2026-10-02",
     readTime: 8,
@@ -773,7 +789,21 @@ Si te ha llegado una multa y crees que puede tener un defecto, <a href=https://r
     ],
     content: `<img src=/media/dacia-bigster-hybrid-vs-jaecoo-5-cual-comprar-hero.webp alt=Comparativa entre el Dacia Bigster Hybrid y el Jaecoo 5, los SUV asequibles del momento>
 
-El duelo de los superventas asequibles: el **Dacia Bigster Hybrid 155**, desde **29.390 €** con etiqueta ECO y 4,6 l/100 km, contra el **Jaecoo 5**, desde **19.990 € financiado** con tres motorizaciones a elegir (gasolina, híbrido y eléctrico). Uno es el C-SUV híbrido más barato del mercado; el otro, el chino que quiere comérselo por precio. Los dos venden como churros. Solo uno puede ganar tu garaje.
+**Veredicto rápido:** Bigster Hybrid 155 y Jaecoo 5 SHS empatan en tarifa (29.390 € frente a 29.395 €), pero el Dacia gasta menos (4,6 l/100 frente a 5,3) y carga mucho más (667 L frente a 480 L).
+
+El duelo de los superventas asequibles: el **Dacia Bigster Hybrid 155**, desde **29.390 €** con etiqueta ECO y 4,6 l/100 km, contra el **Jaecoo 5**, que arranca en **26.871 € de tarifa** con tres motorizaciones a elegir (gasolina, híbrido y eléctrico). Uno es el C-SUV híbrido más barato del mercado; el otro, el chino que quiere comérselo por precio. Los dos venden como churros. Solo uno puede ganar tu garaje.
+
+## Tabla comparativa verificada (05/11/2026)
+
+| Dato | Dacia Bigster Hybrid 155 | Jaecoo 5 |
+|---|---|---|
+| **Precio de tarifa desde** | 29.390 € (Hybrid 155, según tarifa citada por prensa; gama desde 23.051 €) | 29.395 € (SHS Pure) |
+| **Consumo homologado** | 4,6 l/100 km | 5,3 l/100 km (SHS) |
+| **Autonomía** | — | Más de 800 km (SHS) |
+| **Maletero** | 667 L VDA | 480 L (1.284 L abatido) |
+| **Potencia** | 155 CV | SHS (híbrido); EV de 211 CV |
+| **Versión eléctrica** | No existe | EV Pure por 34.895 €, con 402 km WLTP |
+| **Fuentes** | Dacia España (dacia.es, tarifa oficial); consumo según prensa | Prensa especializada (Autonoción, Híbridos y Eléctricos); no se localizó web oficial del modelo |
 
 Fichas técnicas: <a href=/coches/dacia-bigster-hybrid-precio-espana/>ver ficha técnica completa del Dacia Bigster Hybrid</a> · <a href=/coches/jaecoo-5-precio-ficha-tecnica/>ver ficha técnica completa del Jaecoo 5</a>.
 
@@ -781,10 +811,10 @@ Fichas técnicas: <a href=/coches/dacia-bigster-hybrid-precio-espana/>ver ficha 
 
 | Ficha | Dacia Bigster Hybrid 155 | Jaecoo 5 (gasolina base) |
 |---|---|---|
-| **Precio desde** | 29.390 € | 19.990 € (financiado) |
+| **Precio desde (tarifa)** | 29.390 € | 26.871 € |
 | **Potencia** | 156 CV | 147 CV |
 | **Batería** | 1,4 kWh | No aplica |
-| **Maletero** | 546 L | 442 L |
+| **Maletero** | 667 L VDA | 480 L |
 | **0-100 km/h** | 9,7 s | 10,2 s |
 | **Velocidad máxima** | 180 km/h | No publicada |
 | **Consumo** | 4,6 l/100 km | 7,0 l/100 km |
@@ -801,15 +831,15 @@ Fichas técnicas: <a href=/coches/dacia-bigster-hybrid-precio-espana/>ver ficha 
 
 ## Análisis: qué ofrece cada uno
 
-**Dacia Bigster Hybrid 155.** El Dacia más grande de la historia (4,57 m, 23 cm más que el Duster) sobre la plataforma CMF-B del Grupo Renault. El Hybrid 155: 156 CV, **4,6 l/100 km**, etiqueta ECO y maletero de 546 L (1.851 L abatidos), con 220 mm de altura libre. La gama: Hybrid 155 Expression desde 29.390 €, Journey y Extreme desde 31.390 €, TCe 140 y ECO-G 140 desde 24.990 €, y **Tribrid 150 4x4** desde 30.890 € (gasolina + electricidad + GLP, el 4x4 "triple energía" más barato). Para ponerlo en contexto: un Hyundai Tucson o un Toyota RAV4 híbridos equivalentes cuestan entre 12.000 y 20.000 € más. Dato con orgullo español: los componentes del sistema híbrido se fabrican en la planta del Grupo Renault en **Valladolid**. Y funciona: 67.573 matriculaciones en Europa en 2025, candidato a Coche del Año en Europa 2026. Sus pegas: prestaciones justas (9,7 s), interior espartano en acabados de acceso y etiqueta ECO (no Cero).
+**Dacia Bigster Hybrid 155.** El Dacia más grande de la historia (4,57 m, 23 cm más que el Duster) sobre la plataforma CMF-B del Grupo Renault. El Hybrid 155: 156 CV, **4,6 l/100 km**, etiqueta ECO y maletero de 667 L VDA (1.851 L abatidos), con 220 mm de altura libre. La gama: Hybrid 155 Expression desde 29.390 €, Journey y Extreme desde 31.390 €, TCe 140 y ECO-G 140 desde 24.990 €, y **Tribrid 150 4x4** desde 30.890 € (gasolina + electricidad + GLP, el 4x4 "triple energía" más barato). Para ponerlo en contexto: un Hyundai Tucson o un Toyota RAV4 híbridos equivalentes cuestan entre 12.000 y 20.000 € más. Dato con orgullo español: los componentes del sistema híbrido se fabrican en la planta del Grupo Renault en **Valladolid**. Y funciona: 67.573 matriculaciones en Europa en 2025, candidato a Coche del Año en Europa 2026. Sus pegas: prestaciones justas (9,7 s), interior espartano en acabados de acceso y etiqueta ECO (no Cero).
 
-**Jaecoo 5.** Precio de derribo: gasolina 1.6 TGDI desde **19.990 € financiado**, **HEV de 224 CV desde 22.500 €** (etiqueta ECO, más de 900 km de autonomía total) y EV de 211 CV desde 35.500 €. El salto del gasolina al híbrido cuesta solo 2.500 € de tarifa: es la versión con más sentido. Equipamiento generoso (19 ADAS y 7 airbags de serie), cabina pet-friendly certificada por TÜV Rheinland y linterna extraíble en el maletero. Sus pegas: el gasolina gasta 7,0 l/100 km con etiqueta C, las prestaciones son justas y la red de posventa está en despliegue.
+**Jaecoo 5.** Precio de derribo: gasolina 1.6 TGDI desde **26.871 € de tarifa**, **SHS híbrido de 224 CV desde 29.395 €** (etiqueta ECO, más de 900 km de autonomía total) y EV de 211 CV desde 34.895 €. El paso del gasolina al híbrido cuesta solo 2.500 € de tarifa: es la versión con más sentido. Equipamiento generoso (19 ADAS y 7 airbags de serie), cabina pet-friendly certificada por TÜV Rheinland y linterna extraíble en el maletero. Sus pegas: el gasolina gasta 7,0 l/100 km con etiqueta C, las prestaciones son justas y la red de posventa está en despliegue.
 
 ## Pros y contras
 
 **Dacia Bigster Hybrid 155:**
 - ✅ 29.390 €: el C-SUV híbrido más barato del mercado
-- ✅ 546 L de maletero (1.851 L abatidos) y 220 mm de altura libre
+- ✅ 667 L VDA de maletero (1.851 L abatidos) y 220 mm de altura libre
 - ✅ Consumo de 4,6 l/100 km con etiqueta ECO
 - ✅ Componentes del sistema híbrido fabricados en Valladolid
 - ✅ Gama completa: gasolina, GLP, híbrido y 4x4 Tribrid
@@ -819,7 +849,7 @@ Fichas técnicas: <a href=/coches/dacia-bigster-hybrid-precio-espana/>ver ficha 
 - ❌ Alta demanda: puede haber lista de espera en algunas versiones
 
 **Jaecoo 5:**
-- ✅ Precio rompedor: desde 19.990 € financiado (gasolina) o 22.500 € (híbrido)
+- ✅ Precio rompedor: gasolina desde 26.871 € de tarifa; híbrido desde 29.395 €
 - ✅ Tres motorizaciones (C, ECO y CERO): hay un Jaecoo 5 para cada comprador
 - ✅ El salto a híbrido cuesta solo 2.500 € y aporta 224 CV y etiqueta ECO
 - ✅ Equipamiento generoso: 19 ADAS y 7 airbags desde el acabado base
@@ -829,9 +859,9 @@ Fichas técnicas: <a href=/coches/dacia-bigster-hybrid-precio-espana/>ver ficha 
 
 ## Veredicto: ¿cuál comprar?
 
-**Compra el Jaecoo 5 si** el precio es innegociable: nada baja de 20.000 € financiado con este equipamiento, y el híbrido de 224 CV por 22.500 € es una ganga con etiqueta ECO. **Compra el Dacia Bigster Hybrid si** valoras la eficiencia real (4,6 l/100 km frente a 7,0 l/100 km del gasolina chino), el maletero más grande (546 L), una marca con red de talleres consolidada y un sistema híbrido con componentes fabricados en España. El Bigster cuesta unos 7.000 € más que el Jaecoo 5 híbrido, pero es más coche familiar y gasta menos. Aquí el veredicto honesto: el chino gana por precio; el Dacia, por coste total y tranquilidad.
+**Compra el Jaecoo 5 si** el precio es innegociable: el gasolina parte de 26.871 € de tarifa, por debajo de los 29.390 € del Bigster, y el híbrido de 224 CV por 29.395 € es una ganga con etiqueta ECO. **Compra el Dacia Bigster Hybrid si** valoras la eficiencia real (4,6 l/100 km frente a 7,0 l/100 km del gasolina chino), el maletero más grande (667 L VDA), una marca con red de talleres consolidada y un sistema híbrido con componentes fabricados en España. El Bigster cuesta prácticamente lo mismo que el Jaecoo 5 híbrido (29.390 € frente a 29.395 €), pero es más coche familiar y gasta menos. Aquí el veredicto honesto: el chino gana por precio; el Dacia, por coste total y tranquilidad.
 
-Compáralos en nuestro <a href=/comparador-coches/?a=dacia-bigster-hybrid-precio-espana&b=jaecoo-5-precio-ficha-tecnica>comparador del Dacia Bigster y el Jaecoo 5</a>, y lee el <a href=/blog/dacia-bigster-hybrid-precio-espana/>análisis completo del Dacia Bigster</a> y el <a href=/coches/jaecoo-5-precio-ficha-tecnica/>análisis completo del Jaecoo 5</a>. Fichas en <a href=/coches/dacia-bigster-hybrid-precio-espana/>ficha del Dacia Bigster</a> y <a href=/coches/jaecoo-5-precio-ficha-tecnica/>ficha del Jaecoo 5</a>. Si dudas entre etiquetas, mira nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a>.
+Compáralos en nuestro <a href=/comparador-coches/#a=dacia-bigster-hybrid-precio-espana&b=jaecoo-5-precio-ficha-tecnica>comparador del Dacia Bigster y el Jaecoo 5</a>, y lee el <a href=/blog/dacia-bigster-hybrid-precio-espana/>análisis completo del Dacia Bigster</a> y el <a href=/coches/jaecoo-5-precio-ficha-tecnica/>análisis completo del Jaecoo 5</a>. Fichas en <a href=/coches/dacia-bigster-hybrid-precio-espana/>ficha del Dacia Bigster</a> y <a href=/coches/jaecoo-5-precio-ficha-tecnica/>ficha del Jaecoo 5</a>. Si dudas entre etiquetas, mira nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a>.
 
 Fuentes: <a href=https://www.dacia.es>Dacia España</a> y <a href=https://www.jaecoo.es>Jaecoo España</a>.
 
@@ -844,7 +874,7 @@ Vídeo: <a href=https://www.youtube.com/watch?v=zD5IWqPdgIY>Diariomotor</a> en Y
 ## Preguntas frecuentes
 
 ### ¿Cuál es más barato, el Dacia Bigster o el Jaecoo 5?
-El Jaecoo 5: desde 19.990 € financiado (gasolina) o 22.500 € (híbrido), frente a los 29.390 € del Dacia Bigster Hybrid 155.
+El Jaecoo 5: desde 26.871 € de tarifa (gasolina) o 29.395 € (híbrido), frente a los 29.390 € del Dacia Bigster Hybrid 155.
 
 ### ¿Cuál gasta menos?
 El Dacia Bigster Hybrid: 4,6 l/100 km homologados, frente a los 7,0 l/100 km del Jaecoo 5 gasolina. El Jaecoo 5 híbrido declara 5,3 l/100 km.
@@ -942,7 +972,7 @@ Fichas técnicas: <a href=/coches/mg4-electric-standard-2025-precio-ficha-tecnic
 
 **Compra el MG4 Electric si** el presupuesto manda por encima de todo y te gusta conducir: es 6.000 € más barato, carga mucho más rápido en DC (117 frente a 88 kW), es tracción trasera y es el más divertido del par. Es el eléctrico racional por excelencia. **Compra el BYD Dolphin si** la autonomía es tu prioridad: 427 km frente a 350 km es una diferencia que se nota en el día a día y en los viajes, además de más potencia (204 frente a 170 CV) y mejor garantía de batería (8 años/200.000 km frente a 7 años/150.000 km). Veredicto honesto: el MG4 gana por precio y carga; el Dolphin, por autonomía y potencia. Los 6.000 € de diferencia se pagan en kilómetros.
 
-Compáralos en nuestro <a href=/comparador-coches/?a=mg4-electric-standard-2025-precio-ficha-tecnica&b=byd-dolphin-2025-precio-ficha-tecnica>comparador del MG4 Electric y el BYD Dolphin</a>, y lee el <a href=/coches/mg4-electric-standard-2025-precio-ficha-tecnica/>análisis completo del MG4 Electric</a> y el <a href=/coches/byd-dolphin-2025-precio-ficha-tecnica/>análisis completo del BYD Dolphin</a>. Fichas en <a href=/coches/mg4-electric-standard-2025-precio-ficha-tecnica/>ficha del MG4 Electric</a> y <a href=/coches/byd-dolphin-2025-precio-ficha-tecnica/>ficha del BYD Dolphin</a>. Los dos llevan etiqueta Cero y entran en todas las ZBE: repasa nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a> si tienes dudas.
+Compáralos en nuestro <a href=/comparador-coches/#a=mg4-electric-standard-2025-precio-ficha-tecnica&b=byd-dolphin-2025-precio-ficha-tecnica>comparador del MG4 Electric y el BYD Dolphin</a>, y lee el <a href=/coches/mg4-electric-standard-2025-precio-ficha-tecnica/>análisis completo del MG4 Electric</a> y el <a href=/coches/byd-dolphin-2025-precio-ficha-tecnica/>análisis completo del BYD Dolphin</a>. Fichas en <a href=/coches/mg4-electric-standard-2025-precio-ficha-tecnica/>ficha del MG4 Electric</a> y <a href=/coches/byd-dolphin-2025-precio-ficha-tecnica/>ficha del BYD Dolphin</a>. Los dos llevan etiqueta Cero y entran en todas las ZBE: repasa nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a> si tienes dudas.
 
 Fuentes: <a href=https://www.mgmotor.eu>MG Europa</a> y <a href=https://www.byd.com>BYD</a>.
 
@@ -1056,7 +1086,7 @@ La respuesta corta: **el Dolphin Surf gana por precio, el R5 por equilibrio y re
 
 **Compra el Hyundai Ioniq 3 si** haces viajes largos a menudo y puedes esperar: la Long Range de 497 km es la única que te deja hacer Madrid-Valencia sin parar a cargar. Pero no compres el N Line de 39.390 € por impulso: espera a la Standard Range de 29.995 € o negocia fuerte.
 
-Puedes afinar la decisión en nuestro <a href=/comparador-coches/?a=hyundai-ioniq-3-2026-precio-autonomia&b=renault-5-e-tech-2026-precio-autonomia>comparador del Ioniq 3 y el Renault 5 E-Tech</a>, y leer los <a href=/blog/hyundai-ioniq-3-precio-espana-2026/>análisis completos del Hyundai Ioniq 3</a>, el <a href=/blog/renault-5-e-tech-2026-precio-autonomia/>Renault 5 E-Tech</a> y el <a href=/blog/byd-dolphin-surf-my26-5-plazas-precio-espana/>BYD Dolphin Surf MY26</a>. Tienes las fichas detalladas en <a href=/coches/hyundai-ioniq-3-2026-precio-autonomia/>ficha del Hyundai Ioniq 3</a>, <a href=/coches/renault-5-e-tech-2026-precio-autonomia/>ficha del Renault 5 E-Tech</a> y <a href=/coches/byd-dolphin-surf-precio-ficha-tecnica/>ficha del BYD Dolphin Surf</a>. Los tres llevan etiqueta Cero: repasa nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a> si tienes dudas.
+Puedes afinar la decisión en nuestro <a href=/comparador-coches/#a=hyundai-ioniq-3-2026-precio-autonomia&b=renault-5-e-tech-2026-precio-autonomia>comparador del Ioniq 3 y el Renault 5 E-Tech</a>, y leer los <a href=/blog/hyundai-ioniq-3-precio-espana-2026/>análisis completos del Hyundai Ioniq 3</a>, el <a href=/blog/renault-5-e-tech-2026-precio-autonomia/>Renault 5 E-Tech</a> y el <a href=/blog/byd-dolphin-surf-my26-5-plazas-precio-espana/>BYD Dolphin Surf MY26</a>. Tienes las fichas detalladas en <a href=/coches/hyundai-ioniq-3-2026-precio-autonomia/>ficha del Hyundai Ioniq 3</a>, <a href=/coches/renault-5-e-tech-2026-precio-autonomia/>ficha del Renault 5 E-Tech</a> y <a href=/coches/byd-dolphin-surf-precio-ficha-tecnica/>ficha del BYD Dolphin Surf</a>. Los tres llevan etiqueta Cero: repasa nuestra <a href=/guias/zbe/>guía de etiquetas y ZBE</a> si tienes dudas.
 
 Fuentes: <a href=https://www.hyundai.es>Hyundai España</a>, <a href=https://www.renault.es>Renault España</a> y <a href=https://www.byd.com/es>BYD España</a>.
 
@@ -1194,7 +1224,7 @@ El AION UT se ensambla en **Graz, Austria (Magna Steyr)**; el B05 se fabrica en 
     ],
     content: `<img src=/media/aion-v-vs-deepal-s05-cual-comprar-hero.webp alt=GAC Aion V y Deepal S05 lado a lado, comparativa de los dos SUV eléctricos chinos>
 
-**¿Buscas solo los datos?** <a href=/coches/aion-v-2025-precio-ficha-tecnica/>Ver ficha del GAC Aion V</a> · <a href=/coches/deepal-s05-2026-precio-ficha-tecnica/>Ver ficha del Deepal S05</a> · <a href=/comparador-coches/?a=aion-v-2025-precio-ficha-tecnica&b=deepal-s05-2026-precio-ficha-tecnica>Compararlos cara a cara</a>.
+**¿Buscas solo los datos?** <a href=/coches/aion-v-2025-precio-ficha-tecnica/>Ver ficha del GAC Aion V</a> · <a href=/coches/deepal-s05-2026-precio-ficha-tecnica/>Ver ficha del Deepal S05</a> · <a href=/comparador-coches/#a=aion-v-2025-precio-ficha-tecnica&b=deepal-s05-2026-precio-ficha-tecnica>Compararlos cara a cara</a>.
 
 Dos chinos, dos SUV eléctricos del segmento C, y solo 605 € de diferencia en tarifa. El **GAC Aion V** (37.995 €) juega la carta de la autonomía y la fabricación europea: 510 km WLTP y ensamblaje en la planta de Magna Steyr en Graz (Austria). El **Deepal S05** (37.390 €), la submarca eléctrica de Changan, contraataca con más potencia, más maletero y la carga más rápida de su precio.
 
@@ -1242,7 +1272,7 @@ Si haces **mucha autopista y quieres el mejor coche por el dinero**, el Deepal S
 
 Si priorizas **llegar más lejos con cada carga y dormir tranquilo con la garantía**, el Aion V: 510 km WLTP, batería LFP de 75 kWh que puedes cargar al 100 % sin miedo, ensamblado en Austria y 8 años de garantía del coche. Pagas un poco más y corres un poco menos, pero compras la opción conservadora.
 
-El matiz que decide: ninguno de los dos es un error. Los dos tienen 5 estrellas Euro NCAP, etiqueta Cero y baterías LFP de larga vida. Elige el S05 si el precio y las prestaciones mandan; el Aion V si la autonomía y la fabricación europea mandan. Puedes afinar la decisión en nuestro <a href=/comparador-coches/?a=aion-v-2025-precio-ficha-tecnica&b=deepal-s05-2026-precio-ficha-tecnica>comparador del Aion V y el Deepal S05</a>, y leer el <a href=/coches/aion-v-2025-precio-ficha-tecnica/>análisis completo del GAC Aion V</a> y el <a href=/coches/deepal-s05-2026-precio-ficha-tecnica/>análisis completo del Deepal S05</a>.
+El matiz que decide: ninguno de los dos es un error. Los dos tienen 5 estrellas Euro NCAP, etiqueta Cero y baterías LFP de larga vida. Elige el S05 si el precio y las prestaciones mandan; el Aion V si la autonomía y la fabricación europea mandan. Puedes afinar la decisión en nuestro <a href=/comparador-coches/#a=aion-v-2025-precio-ficha-tecnica&b=deepal-s05-2026-precio-ficha-tecnica>comparador del Aion V y el Deepal S05</a>, y leer el <a href=/coches/aion-v-2025-precio-ficha-tecnica/>análisis completo del GAC Aion V</a> y el <a href=/coches/deepal-s05-2026-precio-ficha-tecnica/>análisis completo del Deepal S05</a>.
 
 
 Y un recordatorio de la casa: estrenar coche no te libra de los radares. Si te llega una multa, <a href=/#analizador>analízala gratis con nuestra IA</a> antes de pagarla.

@@ -21,6 +21,10 @@ export default function CosaEnBanner({
       typeof window.matchMedia !== "undefined" &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches
   );
+  // 28/11/2026: si la imagen del monito falla, se oculta el adorno; nunca
+  // debe aparecer un rectángulo blanco ni el logo en su lugar.
+  const [hidden, setHidden] = useState(false);
+  if (hidden) return null;
   return (
     <span
       aria-hidden="true"
@@ -41,6 +45,7 @@ export default function CosaEnBanner({
         loading="lazy"
         decoding="async"
         draggable={false}
+        onError={() => setHidden(true)}
         className={`select-none ${imgClassName}`}
       />
     </span>

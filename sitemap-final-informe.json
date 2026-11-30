@@ -1,15 +1,15 @@
 {
- "total": 6209,
+ "total": 6108,
  "por_tipo": {
-  "paginas": 431,
-  "coches": 2465,
+  "paginas": 356,
+  "coches": 2466,
   "motos": 1301,
   "patinetes": 683,
-  "blog": 1329
+  "blog": 1302
  },
  "excluidas": {
-  "noindex": 5,
-  "redirigida (301!)": 1447
+  "noindex": 7,
+  "redirigida (301!)": 3
  },
  "indice": false
 }

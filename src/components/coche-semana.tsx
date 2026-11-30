@@ -76,7 +76,7 @@ export default function CocheSemana() {
             </Link>
             <div className="grid grid-cols-2 gap-2">
               <Link
-                to={`/comparador-coches/?a=${coche.id}`}
+                to={`/comparador-coches/#a=${coche.id}`}
                 className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-700 transition hover:border-red-300 hover:text-red-600"
               >
                 <GitCompareArrows className="h-4 w-4" />

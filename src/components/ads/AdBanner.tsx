@@ -1,12 +1,10 @@
-// Componente AdSense — inyecta el script y los slots de Google AdSense
-// Pasos para activar:
-//  1. Cuando AdSense apruebe tu cuenta, ve a Ajustes > Secretos en el App Builder
-//  2. Añade VITE_ADSENSE_PUBLISHER_ID = ca-pub-XXXXXXXXXXXXXXXX
-//  3. Añade VITE_ADSENSE_SLOT_HORIZONTAL, VITE_ADSENSE_SLOT_RECTANGLE, VITE_ADSENSE_SLOT_AUTO
-//     con los IDs de cada unidad de anuncio que crees en tu panel de AdSense
-//  4. Republica la app
+// Componente de anuncios display: AdSense como red principal y banners de
+// Adsterra como respaldo mientras AdSense no esté configurado/aprobado.
+// AdSense: VITE_ADSENSE_PUBLISHER_ID + VITE_ADSENSE_SLOT_* en Secretos.
+// Adsterra: claves en adsterra-config.ts; sin claves no pinta nada ni carga scripts.
 
 import { useEffect, useRef } from "react";
+import AdsterraBanner from "@/components/ads/AdsterraBanner.tsx";
 
 // Publisher ID de AdSense — añadir en Secretos como VITE_ADSENSE_PUBLISHER_ID
 const ADSENSE_PUBLISHER_ID = import.meta.env.VITE_ADSENSE_PUBLISHER_ID ?? "";
@@ -60,9 +58,9 @@ type AdBannerProps = {
 };
 
 /**
- * Slot de anuncio de display AdSense.
+ * Slot de anuncio display.
  * Uso: <AdBanner slotId="1234567890" format="auto" />
- * Reemplaza slotId con el ID de tu unidad de anuncio en AdSense.
+ * Con AdSense configurado usa slotId; sin AdSense, cae a los banners de Adsterra.
  */
 export default function AdBanner({ slotId, format = "auto", className = "", style }: AdBannerProps) {
   const adRef = useRef<HTMLModElement>(null);
@@ -85,10 +83,10 @@ export default function AdBanner({ slotId, format = "auto", className = "", styl
     return () => clearTimeout(timer);
   }, []);
 
-  // Sin Publisher ID configurado (AdSense no está listo), no renderizar nada
-  // en lugar de mostrar un hueco vacío de placeholder
+  // Sin Publisher ID configurado (AdSense no está listo), usa los banners de
+  // Adsterra como respaldo. Sin claves tampoco pinta hueco vacío.
   if (!ADSENSE_PUBLISHER_ID) {
-    return null;
+    return <AdsterraBanner format={format} className={className} style={style} />;
   }
 
   // Reserva de altura mínima: evita CLS cuando el anuncio carga (el <ins>
