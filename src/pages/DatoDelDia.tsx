@@ -208,6 +208,17 @@ export default function DatoDelDiaPage() {
           </div>
         )}
 
+        {/* Cómo elegimos el dato */}
+        <section className="mt-10 max-w-3xl space-y-3 text-sm text-slate-700" aria-labelledby="dato-metodo">
+          <h2 id="dato-metodo" className="text-xl font-extrabold text-slate-900">Cómo elegimos el dato del día</h2>
+          <p>
+            Cada dato sale de una fuente oficial o de un fabricante: la DGT, el BOE, ANFAC, el IDAE o las webs oficiales de las marcas. Sin fuente oficial no hay dato: preferimos dejar un día sin publicar antes que redondear una cifra o copiarla de un titular sin comprobar. Junto a cada cifra mostramos su contexto (qué significa y por qué importa) y el enlace directo a la fuente para que puedas verificarla en un clic.
+          </p>
+          <p>
+            Los temas rotan entre seguridad vial, matriculaciones, precios, normativa y técnica de los modelos que analizamos en nuestras fichas. Cuando una cifra oficial se corrige o se actualiza, el dato nuevo sustituye al anterior en el archivo con su fecha, sin reescribir el pasado.
+          </p>
+        </section>
+
         {/* Enlace cruzado */}
         <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-5 flex flex-col sm:flex-row sm:items-center gap-3 justify-between">
           <div>

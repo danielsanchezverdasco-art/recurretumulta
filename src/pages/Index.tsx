@@ -843,14 +843,6 @@ function $() {
           },
           {
             "@type": `Question`,
-            name: `¿Cuánto tiempo tengo para recurrir una multa?`,
-            acceptedAnswer: {
-              "@type": `Answer`,
-              text: `Tienes 20 días naturales desde la notificación para presentar el recurso de reposición. Si pagas con el descuento del 50% (pronto pago), renuncias al derecho a recurrir. Actúa rápido.`,
-            },
-          },
-          {
-            "@type": `Question`,
             name: `¿Es gratis analizar mi multa en RecurreTuMulta?`,
             acceptedAnswer: {
               "@type": `Answer`,

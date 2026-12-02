@@ -3,6 +3,7 @@ import { useSeo } from "@/hooks/use-seo.ts";
 import { Cookie } from "lucide-react";
 import SharedNavbar from "@/components/shared-navbar.tsx";
 import SharedFooter from "@/components/shared-footer.tsx";
+import { openCookieSettings } from "@/components/ads/adsterra-consent.ts";
 
 
 export default function CookiesPage() {
@@ -10,6 +11,7 @@ export default function CookiesPage() {
     title: "Política de Cookies",
     description: "Política de cookies de RecurreTuMulta.online. Qué cookies usamos, para qué y cómo puedes gestionarlas.",
     canonical: "/cookies",
+    noindex: true,
     keywords: ["política cookies RecurreTuMulta", "cookies web multas DGT"],
   });
 
@@ -32,7 +34,7 @@ export default function CookiesPage() {
             <h1 className="text-3xl font-black text-gray-900">{"Política de Cookies"}</h1>
             <button
               type="button"
-              onClick={() => { const w = window as unknown as { googlefc?: { callbackQueue: unknown[]; showRevocationMessage: () => void } }; w.googlefc = w.googlefc || ({ callbackQueue: [] } as never); w.googlefc!.callbackQueue.push(() => w.googlefc!.showRevocationMessage()); }}
+              onClick={openCookieSettings}
               className="mt-3 rounded-lg border border-gray-300 px-3 py-1.5 text-sm font-semibold text-gray-800 hover:bg-gray-100"
             >
               Configurar cookies
@@ -63,12 +65,12 @@ export default function CookiesPage() {
                 </thead>
                 <tbody>
                   {[
-                    { name: "rtm_consent_v1 (localStorage)", provider: "RecurreTuMulta.online", type: "Técnica", purpose: "Guarda tu elección sobre cookies para no volver a preguntarte", duration: "Hasta que la borres" },
                     { name: "FCCDCF, FCNEC", provider: "Google (Funding Choices, gestor de consentimiento)", type: "Técnica", purpose: "Guardan tu elección de consentimiento y que el aviso ya se mostró", duration: "Hasta 13 meses" },
                     { name: "_ga, _ga_NQD5QTRJPH", provider: "Google Analytics 4", type: "Analítica", purpose: "Estadísticas de uso (solo si aceptas analítica)", duration: "2 años" },
                     { name: "__gads, __gpi", provider: "Google AdSense", type: "Publicitaria", purpose: "Mostrar y medir anuncios, limitar su frecuencia y prevenir fraude (solo si aceptas publicidad)", duration: "13 meses" },
                     { name: "IDE, DSID", provider: "Google (DoubleClick)", type: "Publicitaria", purpose: "Anuncios personalizados y medición de su eficacia (solo si aceptas publicidad)", duration: "IDE: 13 meses en el EEE; DSID: 2 semanas" },
                     { name: "__stripe_mid, __stripe_sid", provider: "Stripe", type: "Técnica/pago", purpose: "Prevención de fraude y gestión segura de pagos (solo en el pago)", duration: "1 año / 30 minutos" },
+                    { name: "Varias, según el formato", provider: "Adsterra", type: "Publicitaria", purpose: "Rellenar los huecos de anuncios, contar impresiones y espaciar repeticiones", duration: "Variable según cada cookie" },
                   ].map((c) => (
                     <tr key={c.name} className="even:bg-gray-50">
                       <td className="border border-gray-200 px-4 py-2 font-mono text-xs">{c.name}</td>
@@ -100,7 +102,9 @@ export default function CookiesPage() {
               <li><strong>Edge:</strong> Configuración → Privacidad → Cookies y permisos del sitio</li>
             </ul>
             <p>Si aceptas, <strong>Google</strong> y sus socios publicitarios pueden usar cookies para mostrarte anuncios. Más información: <a href="https://policies.google.com/technologies/partner-sites" className="text-red-600 underline" target="_blank" rel="noopener noreferrer">guía de Google sobre datos en webs de socios publicitarios</a> · <a href="https://adssettings.google.com" className="text-red-600 underline" target="_blank" rel="noopener noreferrer">adssettings.google.com</a> · <a href="https://www.aboutads.info/choices/" className="text-red-600 underline" target="_blank" rel="noopener noreferrer">aboutads.info</a> · <a href="https://www.youronlinechoices.eu/" className="text-red-600 underline" target="_blank" rel="noopener noreferrer">youronlinechoices.eu</a>. Tu decisión es reversible con el botón «Configurar cookies» de esta página o del pie. Más datos sobre el tratamiento en la <Link to="/privacidad/" className="text-red-600 underline">Política de Privacidad</Link>.</p>
+            <p>Google usa la cookie DART (DoubleClick) para mostrarte anuncios según tus visitas a esta y a otras webs; puedes desactivar la publicidad personalizada en cualquier momento desde la <a href="https://adssettings.google.com" className="text-red-600 underline" target="_blank" rel="noopener noreferrer">configuración de anuncios de Google</a>.</p>
             <p>Para desactivar las cookies de Google Analytics: <a href="https://tools.google.com/dlpage/gaoptout" className="text-red-600 underline" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a></p>
+            <p>Con tu permiso también carga Adsterra, otra red que coloca anuncios en espacios señalados de la página. Retirar el consentimiento desde el botón de configuración detiene su actividad en tus próximas visitas.</p>
           </section>
         </div>
       </main>

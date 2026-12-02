@@ -372,6 +372,7 @@ def f_build(c):
                 ["python3", "-W", "ignore", "scripts/fix-fotos-pendientes-dist.py", "dist"],  # 2/11: sin «Foto pendiente», sin placeholders, sin foto de otro coche; fotos con fuente (Commons) en las páginas que la tienen
                 ["python3", "scripts/postfix-foto-pendiente.py", "dist"],
                 ["python3", "scripts/fix-contenido-final.py", "dist"],  # 31/10: texto interno, Merlín, viabilidad, enlaces del comparador (sin 301 nuevos)
+                ["python3", "scripts/fix-enlaces-ficha-blog.py", "dist"],  # 26/11: enlace visible ficha<->blog en ambos sentidos + 0 blogs huérfanos
                 ["python3", "scripts/politica-noindex.py", "dist"],  # 31/10: regla de Daniel, sin noindex salvo scripts/noindex-permitidos.txt
                 ["python3", "scripts/sitemap-final.py", "dist"]]:
         cwd = os.path.join(c.repo, "dist") if cmd[1] == "../scripts/fix-chains.py" else c.repo
@@ -495,10 +496,26 @@ def f_dist(c):
     if len(rd.splitlines()) < len(open(c.redirects_vivo, encoding="utf8").read().splitlines()) - 0 and not c.a.permitir_menos_reglas:
         c.abort("dist/_redirects tiene MENOS líneas que el de vivo.")
     def _reglas(t): return {" ".join(l.split()) for l in t.splitlines() if l.strip() and not l.lstrip().startswith("#")}
-    perdidas = _reglas(open(c.redirects_vivo, encoding="utf8").read()) - _reglas(rd)
+    # 2/12/2026: una regla se pierde solo si su ORIGEN desaparece (mismo criterio que mkdraft).
+    # Cambiar el destino conservando el origen (p. ej. Lucid Air Pure: comparador -> ficha Gravity)
+    # es una sustitución deliberada: se avisa y el destino nuevo debe tener página en dist.
+    def _por_origen(t):
+        d = {}
+        for l in t.splitlines():
+            p = l.split()
+            if len(p) >= 2 and p[0].startswith("/") and not l.lstrip().startswith("#"): d[p[0]] = " ".join(p)
+        return d
+    vivo_o = _por_origen(open(c.redirects_vivo, encoding="utf8").read()); dist_o = _por_origen(rd)
+    perdidas = sorted(set(vivo_o) - set(dist_o))
     if perdidas:
-        c.abort("dist/_redirects PIERDE %d reglas del _redirects en vivo (p.ej. %s). Causa típica: construyes desde main, que no tiene los 301 de lexus-tz-2026, audi-q9-2026, bmw-ix7-2027 y bentley-torcal-first-edition-2026; usa la rama del kit." % (len(perdidas), sorted(perdidas)[:3]))
-    c.ok("_redirects completo (%d líneas): 0 reglas del vivo perdidas (comparadas una a una)" % len(rd.splitlines()))
+        c.abort("dist/_redirects PIERDE %d orígenes del _redirects en vivo (p.ej. %s). Causa típica: construyes desde main, que no tiene los 301 de lexus-tz-2026, audi-q9-2026, bmw-ix7-2027 y bentley-torcal-first-edition-2026; usa la rama del kit." % (len(perdidas), perdidas[:3]))
+    cambiadas = [(o, vivo_o[o], dist_o[o]) for o in sorted(set(vivo_o) & set(dist_o)) if vivo_o[o] != dist_o[o]]
+    for o, antes, ahora in cambiadas:
+        destino = ahora.split()[1]
+        if destino.startswith("/") and not os.path.exists(os.path.join(c.dist, destino.strip("/"), "index.html")):
+            c.abort("Regla %s cambia a %s, que no tiene página en dist." % (o, destino))
+        c.warn("regla sustituida a propósito: %s -> %s (antes %s)" % (o, destino, antes.split()[1]))
+    c.ok("_redirects completo (%d líneas): 0 orígenes del vivo perdidos; %d destinos sustituidos con página en dist" % (len(rd.splitlines()), len(cambiadas)))
     c.say("\nRESUMEN DRY-RUN: nuevos %d | cambiados %d | eliminaciones 0 | avisos %d" % (c.n_new, c.n_chg, len(c.avisos)))
 
 

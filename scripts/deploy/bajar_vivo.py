@@ -33,8 +33,11 @@ def dl(p):
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     for i in range(4):
         try:
-            b = urllib.request.urlopen(urllib.request.Request(base + urllib.parse.quote(p), headers={"User-Agent": "Mozilla/5.0 deploy-guia"}), timeout=120).read()
-            b = limpiar(b, p)
+            # 26/11/2026: urllib trunca descargas del preview (IncompleteRead masivo); curl baja completo.
+            import subprocess
+            r = subprocess.run(["curl", "-sS", "--retry", "5", "--retry-all-errors", "-A", "Mozilla/5.0 deploy-guia", base + urllib.parse.quote(p)], capture_output=True, timeout=180)
+            if r.returncode != 0 or not r.stdout: raise RuntimeError("curl")
+            b = limpiar(r.stdout, p)
             if hashlib.sha1(b).hexdigest() == fl[p]:
                 open(dst, "wb").write(b); return
             # Netlify también reescribe las páginas con formularios (Netlify Forms): no se puede

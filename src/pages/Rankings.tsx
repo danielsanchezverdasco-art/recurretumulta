@@ -453,7 +453,7 @@ export function RankingsIndex() {
             imageAlt="Coches eléctricos en un ranking del motor"
             badge="🏆 Rankings · Novedades Motor"
             title="Rankings de coches"
-            subtitle="Ordenados de forma automática desde nuestra base de datos de modelos: si añadimos un coche o corregimos una cifra, los puestos cambian solos. Sin patrocinios ni enlaces de compra."
+            subtitle="Ordenados con la ficha almacenada de cada modelo: al incorporar una ficha nueva o modelo o corregimos alguna cifra, los puestos cambian solos. Sin patrocinios ni enlaces de compra."
           />
         </div>
 
@@ -489,8 +489,26 @@ export function RankingsIndex() {
             Cada lista aplica un único criterio y lo dice en su ficha: precio de partida, autonomía homologada o consumo. Eso la hace fácil de comprobar, pero también limitada: un coche puede ganar en autonomía y perder en maletero, garantía o red de talleres, así que el ranking sirve para hacer una primera criba, no para decidir solo con él.
           </p>
           <p>
-            Las autonomías son cifras WLTP, que en uso real suelen quedarse por debajo, sobre todo en autopista y con frío. Los precios son los «desde» que publica cada marca en España y no restan ayudas como el Plan Auto+ o las de tu comunidad autónoma. Los consumos que no son oficiales llevan delante el signo «≈».
+            Las autonomías son cifras WLTP, que en uso real suelen quedarse por debajo de la cifra oficial cuando aprieta el frío. Los precios son los «desde» que publica cada marca en España y no restan ayudas como el Plan Auto+ o las de tu comunidad autónoma. Los consumos que no son oficiales llevan delante el signo «≈».
           </p>
+          <p>
+            Todos los rankings se calculan desde la misma base de datos que alimenta nuestras fichas técnicas, sin patrocinios ni puestos pagados: si corregimos un precio o añadimos un modelo, la lista se reordena sola. Cada ranking explica en su página cómo se ordena, qué mide y qué no mide, para que puedas comprobar el criterio antes de fiarte del orden.
+          </p>
+        </section>
+        <section className="mt-10 max-w-3xl space-y-3 text-sm text-gray-700">
+          <h2 className="text-lg font-extrabold text-gray-900">Preguntas frecuentes</h2>
+          <div className="space-y-1">
+            <h3 className="font-bold text-gray-900">¿Los rankings están patrocinados?</h3>
+            <p>No: se ordenan con la ficha almacenada de cada modelo, sin patrocinios ni enlaces de compra.</p>
+          </div>
+          <div className="space-y-1">
+            <h3 className="font-bold text-gray-900">¿Cada cuánto se actualizan?</h3>
+            <p>Cada vez que cambia la base de datos: cuando entra una ficha nueva o se retoca un dato, los puestos se recalculan solos.</p>
+          </div>
+          <div className="space-y-1">
+            <h3 className="font-bold text-gray-900">¿La autonomía del ranking es la real?</h3>
+            <p>Es la homologada WLTP de cada ficha. Con frío y calefacción, la autonomía práctica baja respecto a ese valor.</p>
+          </div>
         </section>
 
         <div className="mt-10 max-w-3xl">

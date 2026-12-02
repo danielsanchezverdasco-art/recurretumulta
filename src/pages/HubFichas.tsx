@@ -39,6 +39,7 @@ export default function HubFichas({ categoria }: { categoria: Categoria }) {
         <nav aria-label="Migas de pan" className="text-xs text-gray-500"><Link to="/">Inicio</Link> / <span>{meta.nombre}</span></nav>
         <h1 className="text-3xl font-black text-gray-900">{meta.h1}</h1>
         <p className="text-sm text-gray-600 max-w-2xl">{meta.description}</p>
+        <p className="text-sm text-gray-600 max-w-2xl">Si aún no sabes qué marca mirar, <Link to="/explorar-por-marca/" className="text-red-600 hover:underline font-medium">explora las fichas por marca</Link>, consulta <Link to="/comparador/mas-vendidos/" className="text-red-600 hover:underline font-medium">los modelos más vendidos</Link> o revisa <Link to="/favoritos-del-mes/" className="text-red-600 hover:underline font-medium">nuestros favoritos del mes</Link> antes de bajar al listado completo.</p>
         {lista && <p className="text-xs text-gray-500">{lista.length} fichas · {grupos.length} marcas</p>}
         {(MARCAS as unknown as Record<string, [string, string][]>)[categoria]?.length > 0 && (
           <section className="space-y-2"><h2 className="text-lg font-black text-gray-900">Marcas</h2>

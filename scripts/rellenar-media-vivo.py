@@ -9,6 +9,14 @@ from concurrent.futures import ThreadPoolExecutor
 D = sys.argv[1] if len(sys.argv) > 1 else "dist"
 L = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "media-vivo-referenciada.txt")
 B = "https://recurretumulta.online"
+# 26/11/2026: la vía pública corta conexiones en descargas masivas (IncompleteRead); se baja del
+# deploy directo de Netlify (misma fuente que bajar_vivo.py) y la pública queda de respaldo.
+try:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "deploy"))
+    from comun import live_id, site_name
+    B = f"https://{live_id()}--{site_name()}.netlify.app"
+except Exception:
+    pass
 rutas = [l.strip() for l in open(L, encoding="utf-8") if l.strip().startswith("/media/")]
 def bajar(r):
     dst = os.path.join(D, r.lstrip("/"))
@@ -16,11 +24,15 @@ def bajar(r):
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     for _ in range(3):
         try:
-            req = urllib.request.Request(B + r, headers={"User-Agent": "Mozilla/5.0 rtm-kit"})
-            with urllib.request.urlopen(req, timeout=40) as f:
-                ct = f.headers.get("content-type", ""); data = f.read()
-            if not ct.startswith("image/") or not data: return "no-imagen"
-            open(dst + ".tmp", "wb").write(data); os.replace(dst + ".tmp", dst); return "ok"
+            # 26/11/2026: urllib trunca descargas masivas; curl baja completo (mismo arreglo que bajar_vivo).
+            import subprocess
+            p = subprocess.run(["curl", "-sS", "--retry", "5", "--retry-all-errors", "-A", "Mozilla/5.0 rtm-kit", "-o", dst + ".tmp", "-w", "%{content_type}", B + r], capture_output=True, timeout=180)
+            ct = p.stdout.decode("utf-8", "replace")
+            if p.returncode != 0: raise RuntimeError("curl")
+            if not ct.startswith("image/") or not os.path.exists(dst + ".tmp") or os.path.getsize(dst + ".tmp") == 0:
+                if os.path.exists(dst + ".tmp"): os.remove(dst + ".tmp")
+                return "no-imagen"
+            os.replace(dst + ".tmp", dst); return "ok"
         except Exception:
             pass
     return "error"
@@ -40,7 +52,9 @@ VAR = re.compile(r"-(?:480w|828w|card)\.webp$")
 bases = set(r for r in rutas if r.endswith(".webp") and not VAR.search(r))
 for sub in ("", "motos/", "patinetes/"):
     for f in os.listdir(os.path.join(D, "media", sub)) if os.path.isdir(os.path.join(D, "media", sub)) else []:
-        if f.endswith(".webp") and not VAR.search(f) and (sub or f.endswith(("-oficial.webp", "-hero.webp"))): bases.add("/media/" + sub + f)
+        # 26/11/2026: TODA foto base en dist necesita variantes (GaleriaFicha las referencia en el srcset de
+        # cualquier foto principal, no solo -oficial/-hero): sin variante, fix-media-rotas quita el <img> entero.
+        if f.endswith(".webp") and not VAR.search(f): bases.add("/media/" + sub + f)
 vivas = set()
 lst = sorted(glob.glob(os.path.join(WORK, "ficheros-*.json")), key=os.path.getmtime)
 if lst:

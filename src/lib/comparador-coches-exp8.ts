@@ -735,7 +735,7 @@ export const COCHES_EXP8: CocheComparador[] = [
       "No apto para vías rápidas ni interurbano",
     ],
     imagen: "",
-    imagenOficial: "/media/citroen-ami-cargo-2026-precio-ficha-tecnica-hero-card.webp",
+    imagenOficial: "/media/citroen-ami-cargo-2026-precio-ficha-tecnica-hunt-exterior.webp",
     imagenInteriorOficial: "",
     galeria: [
       { src: "/media/citroen-ami-cargo-2026-precio-ficha-tecnica-hunt1.webp", alt: "Ami Cargo (foto: Van Reviewer / Citroën UK (foto de prensa en prueba), licencia desconocida)", ancho: 1752, alto: 1168 },

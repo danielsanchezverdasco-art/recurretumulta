@@ -318,7 +318,7 @@ function Ficha({ coche, extra, hermanas = [] }: { coche: CocheComparador; extra:
   ].filter(Boolean) as DatoClave[];
   const cambio = cambioDesdeHistorial(historial);
   const precioAprox = coche.aprox.includes("precioDesde");
-  const compararHref = `/comparador-coches/?a=${coche.id}`;
+  const compararHref = `/comparador-coches/#a=${coche.id}`;
   const versiones = coche.versiones;
 
   const FAQS = [
@@ -841,7 +841,7 @@ function Ficha({ coche, extra, hermanas = [] }: { coche: CocheComparador; extra:
                 >
                   <img
                     src={f.src}
-                    alt={f.alt}
+                    alt={f.alt || `Foto del ${nombre}`}
                     width={f.ancho}
                     height={f.alto}
                     loading="lazy"
@@ -1090,7 +1090,7 @@ function Ficha({ coche, extra, hermanas = [] }: { coche: CocheComparador; extra:
 
         <section className="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Comparar modelo">
           <Link
-            to={`/comparador-coches/?a=${coche.id}`}
+            to={`/comparador-coches/#a=${coche.id}`}
             className="inline-flex items-center justify-center gap-2 rounded-2xl border-2 border-red-600 bg-white px-4 py-3 text-sm font-bold text-red-600 transition hover:bg-red-50"
           >
             <ArrowLeftRight className="h-4 w-4" /> Comparar

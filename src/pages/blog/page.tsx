@@ -10,7 +10,7 @@ import { Badge } from "@/components/ui/badge.tsx";
 import { Input } from "@/components/ui/input.tsx";
 import type { BlogLitePost } from "@/lib/blog-lite.generated.ts";
 import { BLOG_CATEGORIES } from "@/lib/blog-meta.ts";
-import { postHeroImage, cardThumb } from "@/lib/blog-image.ts";
+import { postHeroImage, cardThumb, HERO_POR_SLUG, HERO_MASCOTA } from "@/lib/blog-image.ts";
 import { useSeo } from "@/hooks/use-seo.ts";
 import AdBanner, { AD_SLOTS } from "@/components/ads/AdBanner.tsx";
 import CocheSemana from "@/components/coche-semana.tsx";
@@ -259,8 +259,9 @@ function BlogPage() {
               {visiblePosts.map((post, i) => {
                 // hero: los posts lite ya traen heroSrc/heroAlt; los de BD se extraen del contenido
                 const dbHero = "content" in post && typeof post.content === "string" ? postHeroImage(post.content) : null;
-                const heroSrc = dbHero?.src || (post as BlogLitePost).heroSrc || "";
-                const heroAlt = dbHero?.alt || (post as BlogLitePost).heroAlt || post.title;
+                const heroFb = HERO_POR_SLUG[post.slug] ?? HERO_MASCOTA;
+                const heroSrc = dbHero?.src || (post as BlogLitePost).heroSrc || heroFb.src;
+                const heroAlt = dbHero?.alt || (post as BlogLitePost).heroAlt || heroFb.alt;
                 return (
                 <motion.div
                   key={post.slug}
@@ -413,6 +414,7 @@ function BlogPage() {
           {/* Newsletter semanal de motor */}
           <div className="max-w-3xl mx-auto px-4 pb-12">
             <NewsletterSignup origen="blog-index" />
+            <p className="text-sm text-gray-600 mt-3">¿Prefieres ver antes qué incluye? En la <Link to="/newsletter/" className="text-red-600 hover:underline font-medium">página de la newsletter</Link> contamos qué enviamos cada semana y cómo darte de baja cuando quieras.</p>
           </div>
 
           {/* Footer */}

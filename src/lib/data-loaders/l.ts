@@ -7,6 +7,7 @@ export const LOADERS: Record<string, Record<string, () => Promise<unknown>>> = {
     "laika-ecovip-h-4109-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-lote4.ts"),
     "laika-kosmo-509-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-lote4.ts"),
     "laika-kosmo-h-1319-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-lote3.ts"),
+    "laika-kosmo-h-1409-2026-precio-ficha-tecnica": () => import("../blog-posts-retenidos-cd.ts"),
     "laika-kosmo-h-1409-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-lote125-g08.ts"),
     "laika-kosmo-l-319-2026-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-merlin5.ts"),
     "laika-kosmo-l-319-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-lote125-g09.ts"),
@@ -448,13 +449,6 @@ export const LOADERS: Record<string, Record<string, () => Promise<unknown>>> = {
   },
   autocaravana: {
     "laika-ecovip-600-2026-precio-ficha-tecnica": () => import("../comparador-autocaravanas-laika-m1.ts"),
-  },
-  caravana: {
-    "lmc-sassino-430-d-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-lmc.ts"),
-    "lmc-sassino-470-k-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-lmc.ts"),
-    "lmc-style-450-d-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-lmc.ts"),
-    "lmc-style-lift-500-k-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-lmc.ts"),
-    "lmc-videro-580-d-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-lmc.ts"),
   },
   historia: {
     "lamborghini-countach-lpi-800-4-2024-precio-ficha-tecnica": () => import("../historia-modelos.ts"),

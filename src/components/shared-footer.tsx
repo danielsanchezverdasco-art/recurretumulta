@@ -6,6 +6,7 @@ import { useTranslation } from "react-i18next";
 import MonoEscondido from "@/components/caza-monos/MonoEscondido.tsx";
 import { fijoId } from "@/components/caza-monos/CazaMonosContext.tsx";
 import FirmaEditorial, { type EditorialProps } from "@/components/eeat/FirmaEditorial.tsx";
+import { openCookieSettings } from "@/components/ads/adsterra-consent.ts";
 
 const LOGO_URL = "/media/logo-recurretumulta-sm.webp";
 const L = "hover:text-red-600 underline decoration-gray-300 underline-offset-2 transition-colors";
@@ -43,7 +44,7 @@ export default function SharedFooter({ editorial }: { editorial?: EditorialProps
     <Link to="/terminos/" className={L}>{t("footer.terms")}</Link>,
     <Link to="/aviso-legal/" className={L}>Aviso Legal</Link>,
     <Link to="/cookies/" className={L}>{t("footer.cookies")}</Link>,
-    <button key="cmp" type="button" className={L} onClick={() => { const w = window as unknown as { googlefc?: { callbackQueue: unknown[]; showRevocationMessage: () => void } }; w.googlefc = w.googlefc || ({ callbackQueue: [] } as never); w.googlefc!.callbackQueue.push(() => w.googlefc!.showRevocationMessage()); }}>Configurar cookies</button>,
+    <button key="cmp" type="button" className={L} onClick={openCookieSettings}>Configurar cookies</button>,
   ];
   return (
     <>

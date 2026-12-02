@@ -91,6 +91,21 @@ export default function ProvinciasIndexPage() {
           </Link>
           .
         </p>
+        <p className="mt-3 text-base leading-relaxed text-gray-700">
+          No todos los radares miden igual. Los <strong>fijos</strong> controlan la velocidad en un
+          punto concreto de la vía; los <strong>de tramo</strong> calculan la velocidad media entre
+          dos cámaras separadas por varios kilómetros, así que frenar solo ante la primera no evita
+          la sanción si la media supera el límite; y los de <strong>cabina</strong> son los clásicos
+          postes o cajas junto a la calzada. En cada ficha indicamos el tipo, porque el tipo de
+          radar cambia lo que debes comprobar en tu boletín: en un tramo, por ejemplo, la distancia
+          y los tiempos entre ambas fotos forman parte de la prueba.
+        </p>
+        <p className="mt-3 text-base leading-relaxed text-gray-700">
+          El listado procede de las publicaciones oficiales de la DGT y de los organismos autonómicos
+          de tráfico, y lo actualizamos cuando esas fuentes publican cambios. Si tu provincia aparece
+          sin radares fichados, no significa que no haya controles: los radares móviles no se
+          publican con ubicación fija y por eso no figuran en este índice.
+        </p>
 
         {porCcaa.map(({ comunidad, provincias }) => (
           <section key={comunidad.slug} className="mt-10">

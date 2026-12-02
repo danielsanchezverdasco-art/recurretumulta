@@ -20,7 +20,8 @@ function esc(s) {
 // ── 1. Blog: slug -> módulo ──────────────────────────────────────────────
 const BLOG_LOADERS = new Map();
 const BLOG_DUP_WARNED = new Set();
-const blogFiles = [...files(/^blog-posts-.*\.ts$/), "blog-data.ts"];
+// 30/11/2026: caravanas remolcables retiradas; sus blogs no se agregan.
+const blogFiles = [...files(/^blog-posts-(?!caravanas-).*\.ts$/), "blog-data.ts"];
 for (const f of blogFiles) {
   const text = readFileSync(join(LIB, f), "utf-8");
   const slugRe = /"?(slug)"?:\s*"([^"]+)"/g;
@@ -116,15 +117,19 @@ function desescaparComillas(s) {
 }
 
 function postHeroImage(content) {
-  const heroTag = content.match(/<img[^>]*>/i);
-  if (!heroTag) return null;
-  const tag = desescaparComillas(heroTag[0]);
-  const srcM = tag.match(/src=("[^"]*"|'[^']*'|[^\s>]+)/i);
-  if (!srcM) return null;
-  const src = srcM[1].replace(/^["']|["']$/g, "");
-  const altM = tag.match(/alt=("[^"]*"|'[^']*'|[^>]+)/i);
-  const alt = altM ? altM[1].replace(/^["']|["']$/g, "").replace(/\s*\/?$/, "").trim() : "";
-  return { src, alt };
+  // 26/11/2026: primera <img> VÁLIDA (como gen-blog-lite), no la primera a
+  // secas: si la primera foto es placeholder/404, la portada es la siguiente.
+  for (const heroTag of content.match(/<img[^>]*>/gi) ?? []) {
+    const tag = desescaparComillas(heroTag);
+    const srcM = tag.match(/src=("[^"]*"|'[^']*'|[^\s>]+)/i);
+    if (!srcM) continue;
+    const src = srcM[1].replace(/^["']|["']$/g, "");
+    if (!fotoValida(src)) continue;
+    const altM = tag.match(/alt=("[^"]*"|'[^']*'|[^>]+)/i);
+    const alt = altM ? altM[1].replace(/^["']|["']$/g, "").replace(/\s*\/?$/, "").trim() : "";
+    return { src, alt };
+  }
+  return null;
 }
 const byCategory = new Map();
 for (const f of blogFiles) {

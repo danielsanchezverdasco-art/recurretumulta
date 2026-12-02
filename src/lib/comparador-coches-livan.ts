@@ -480,7 +480,7 @@ export const COCHES_LIVAN: CocheComparador[] = [
     garantiaBateriaAnos: null,
     garantiaBateriaKm: null,
     garantiaBateriaDegradacionPct: null,
-    imagenOficial: "/media/livan-maple-60s-2024-precio-ficha-tecnica-hero-card.webp",
+    imagenOficial: "/media/livan-maple-60s-2024-precio-ficha-tecnica-hunt1.webp",
     imagenInteriorOficial: "",
     videoId: null,
     videoCanal: null,

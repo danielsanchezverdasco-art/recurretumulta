@@ -28,7 +28,6 @@ export const LOADERS: Record<string, Record<string, () => Promise<unknown>>> = {
     "fb-mondial-imola-125-2026-precio-ficha-tecnica": () => import("../blog-posts-lote10.ts"),
     "fb-mondial-piega-125-precio": () => import("../blog-posts-lote14.ts"),
     "felo-fw-06-2025-ficha-tecnica-precio": () => import("../blog-posts-lote9.ts"),
-    "fendt-bianco-activ-550-sd-2026-precio-ficha-tecnica": () => import("../blog-posts-caravanas-lote1.ts"),
     "ferrari-12cilindri-2025-precio-ficha-tecnica": () => import("../blog-posts-ferrari-a.ts"),
     "ferrari-12cilindri-manuale-2026-precio-ficha-tecnica": () => import("../blog-posts-ferrari-a.ts"),
     "ferrari-12cilindri-spider-2025-precio-ficha-tecnica": () => import("../blog-posts-ferrari-a.ts"),
@@ -329,14 +328,6 @@ export const LOADERS: Record<string, Record<string, () => Promise<unknown>>> = {
   },
   autocaravana: {
     "frankia-neo-i-7-gdk-2026-precio-ficha-tecnica": () => import("../comparador-autocaravanas-frankia-m1.ts"),
-  },
-  caravana: {
-    "fendt-bianco-activ-465-sge-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-fendt.ts"),
-    "fendt-bianco-activ-550-sd-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-fendt.ts"),
-    "fendt-bianco-activ-560-skm-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-fendt.ts"),
-    "fendt-bianco-selection-515-sg-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-fendt.ts"),
-    "fendt-diamant-650-gdw-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-fendt.ts"),
-    "fendt-tendenza-560-sfdw-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-fendt.ts"),
   },
   historia: {
     "fangchengbao-tai-3-2025-precio-ficha-tecnica": () => import("../historia-lote2.ts"),

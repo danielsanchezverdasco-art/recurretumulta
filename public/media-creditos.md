@@ -5094,3 +5094,79 @@ Licencia desconocida; fotos reales del modelo exacto.
 | /media/byd-qin-plus-dm-i-2026-precio-ficha-tecnica-interior.webp | https://cnevpost.com/wp-content/uploads/2026/10/2026102706371216.jpg | BYD (foto de prensa) · CnEVPost | prensa |
 | /media/cosa-jungla-apoyado-300w.webp | https://recurretumulta.online/media/cosa-jungla-apoyado.webp | Cosa (mascota de recurretumulta.online, ilustración propia) | propia |
 | /media/cosa-jungla-manos-300w.webp | https://recurretumulta.online/media/cosa-jungla-manos.webp | Cosa (mascota de recurretumulta.online, ilustración propia) | propia |
+
+## Accesorios de caravana — fotos de producto realojadas (04/11/2026)
+Fotos del post `/blog/accesorios-caravana-autocaravana-virales-gadgets-chinos-2026/`, antes hotlinks externos, realojadas en `/media/` (WebP <300 KB). Son las mismas imágenes que ya publicaba el post; la columna Fuente es la URL de origen.
+
+| Archivo | Fuente | Autor | Licencia |
+|---|---|---|---|
+| /media/accesorios-caravana-02.webp | https://whatsupdownunder.com.au/wp-content/uploads/2026/02/starlink-mini-caravan-outback-australia-hero.webp | WhatsUpDownUnder | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-03.webp | https://cdn-shopkit.com/usercontent/ftshopping/media/images/cace7a8-164032-51gz-ftdjbl_ac_sx679_.jpg | ShopKit | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-04.webp | https://cdn11.bigcommerce.com/s-rbtuebnwu6/products/1890/images/9374/Mark_3_AC-1__38668.1762291165.386.513.jpg?c=1 | BigCommerce | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-05.webp | https://i5.walmartimages.com/seo/WACACO-Nanopresso-Portable-Espresso-Maker-Upgrade-Version-Minipresso-18-Bar-Pressure-Mini-Travel-Coffee-Machine-Manually-Operated-Perfect-Camping-Hik_0e4f5232-bb0c-4874-8e91-2108fd5bcab5.a6ac63563b8cded8a8005975817bdb13.jpeg | Walmart | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-06.webp | https://cdn.4camping.at/files/photos/780/7/78990c59-campingofen-omnia-stovetop-oven.webp | 4camping | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-07.webp | https://m.media-amazon.com/images/I/71caf7Q5R4L._AC_SL1500_.jpg | Amazon | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-08.webp | https://m.media-amazon.com/images/I/51-fGDPuZJL.jpg | Amazon | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-09.webp | https://www.best-batteries.com/img/blog/avis-bluetti-ac180.jpg | Best Batteries | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-10.webp | https://audioshop.com.ua/images2/redodo_45156(1)bigoriginal.png | Audioshop | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-11.webp | https://cdn.which.one/productimages/F/K/6/B0CL9JR6KF.jpg | Which.one | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-12.webp | https://www.picclickimg.com/M10AAOSwi21mdYGy/EPEVER-Tracer-AN-Series-4210AN-40A-MPPT-Solar.webp | PicClick | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-13.webp | https://media.cdn.kaufland.de/product-images/original/837ac10da4947b645e3e4195e036ee00.jpg | Kaufland | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-14.webp | https://images.thdstatic.com/productImages/7d28f2072e0149718d6fb59ca2fc95c1/svn/greens-alpicool-chest-coolers-sz-zgw51-gn-thdus-64_1000.jpg | Home Depot | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-15.webp | https://m.media-amazon.com/images/I/71at0Uxrg6L._SR600%2c315.jpg | Amazon | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-16.webp | https://img.michollo.com/r/600/app/deal/37079-1791891930305.webp | Michollo | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-17.webp | https://m.media-amazon.com/images/I/313gAhvgwlL._SL160_.jpg | Amazon | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-18.webp | https://alpinist.pk/wp-content/uploads/2021/08/naturehike-outdoor-upgrade-yl04-m-ultralight-folding-camping-chair.webp | Alpinist | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-19.webp | https://m.media-amazon.com/images/I/51m7edu29EL.jpg | Amazon | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-20.webp | https://m.media-amazon.com/images/I/51eFpCS4IoL._SL500_.jpg | Amazon | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-21.webp | https://cdn.treehouse.co/xiaomi-mi-vacuum-cleaner-mini-bhr4562gl.jpg | Treehouse | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-22.webp | https://m.media-amazon.com/images/I/71lMeXWtN6L.jpg | Amazon | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-23.webp | https://ae01.alicdn.com/kf/H83391eda689c4b29b1b9582b6ba51b0aG.jpg | AliExpress | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-24.webp | http://www.prolinemax.com/cdn/shop/files/z_226605_0_0.jpg?v=1715927695 | ProlineMax | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-25.webp | https://ae01.alicdn.com/kf/HTB10FX8aotWMKJjy0Faq6ACDpXao/KERUI-D1-Wireless-Small-Independent-Door-Magnetic-Standalone-Door-Window-Sensor-Alarm-Sucerity-Protection-alarm.jpg_640x640.jpg | AliExpress | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-26.webp | https://m.media-amazon.com/images/I/71birIcbJfL._AC_US1000_.jpg | Amazon | Imagen de producto — ver fuente |
+| /media/accesorios-caravana-27.webp | https://m.media-amazon.com/images/I/51poaEcD92S.jpg | Amazon | Imagen de producto — ver fuente |
+| /media/benelli-trk-800-2026-precio-ficha-tecnica-hero.webp | https://www.motorrad-bilder.at/thumbs/992x558xfarx272a2c00/slideshows/291/020710/TRK_800_2.jpg | Benelli (foto oficial de prensa) vía 1000PS / motorrad-bilder.at | desconocida |
+| /media/benelli-trk-800-2026-precio-ficha-tecnica-oficial.webp | https://www.motorrad-bilder.at/thumbs/992x558xfarx272a2c00/slideshows/291/020710/TRK_800_1.jpg | Benelli (foto oficial de prensa) vía 1000PS / motorrad-bilder.at | desconocida |
+| /media/benelli-trk-800-2026-precio-ficha-tecnica-trasera.webp | https://www.motorrad-bilder.at/thumbs/992x558xfarx272a2c00/slideshows/291/020710/TRK_800_4.jpg | Benelli (foto oficial de prensa) vía 1000PS / motorrad-bilder.at | desconocida |
+| /media/motos/harley-davidson-low-rider-s-2025-ficha-tecnica-precio-1.webp | https://images.ctfassets.net/5vy1mse9fkav/2cTeBwNWmgKqZj1jIsw6fm/e6a88e3c5f7c5df9f1655ba298dc3df3/2025-low-rider-s-gallery-4.jpg | Harley-Davidson (galería oficial 2025) | desconocida |
+| /media/patinetes/smartgyro-rockway-gt-1.webp | https://fichas.escotr.com/media/item/01KR68Q37EE9NR024N1HNXRRDJ-social_og.png | Escotr (ficha Smartgyro Rockway GT) | desconocida |
+| /media/patinetes/smartgyro-rockway-gt-dual-1.webp | https://tecnologiadelvalle.com/6179-large_default/patinete-electrico-smartgyro-rockway-gt-dual.jpg | Tecnología del Valle (ficha Smartgyro Rockway GT Dual) | desconocida |
+| /media/patinetes/vsett-10-plus-r-1.webp | https://cdn.accentuate.io/6832233676951/22408945631487/VsettE-Scooter10plus_2-v1648729202650.jpg?1080x1080 | VSETT Australia (foto oficial 10+, variante 28 LG = 10+ R) | desconocida |
+| /media/patinetes/vsett-11-plus-super-72-1.webp | https://rideelectric.com.au/cdn/shop/files/vsett11-plus-super-72-escooter-01_1080x1080.png?v=1682576497 | Ride Electric (foto Vsett 11+ Super 72V) | desconocida |
+| /media/patinetes/teverun-blade-q-1.webp | https://iscoot.com.au/cdn/shop/files/1_7e683476-56b9-4adc-be30-72c09a0eafe7_1200x1200.png?v=1777624732 | iScoot Australia (ficha Teverun Blade Q) | desconocida |
+| /media/como-recurrir-multa-de-patinete-electrico-vmp-modelo-gratis-hero.webp | https://sta.articulo14.es/main-files/uploads/2026/01/normativa-patinetes-electricos-1200x675.jpg.webp | EFE vía Artículo 14 | desconocida |
+| /media/margenes-error-radares-dgt-hero.webp | https://motorgallego.es/wp-content/uploads/2026/04/radar-dgt-1024x512.jpg | Motor Gallego | desconocida |
+| /media/marcas-viales-circulo-hero.webp | https://www.canariasenmoto.com/noticias/images/noticia_34083.jpg | Canariasenmoto | desconocida |
+| /media/prescripcion-caducidad-multas-hero.webp | https://www.km77.com/revista/wp-content/uploads/2025/11/descubre-si-te-ha-multado-un-radar-antes-de-que-llegue-la-carta-a-tu-casa.png | km77 | desconocida |
+| /media/atropello-jabali-carretera-hero.webp | https://golosua.info/wp-content/uploads/2019/03/otvetstvennost-za-dtp-s-zhivotnymi-2-min.jpg | ГОЛОС-ІНФО | desconocida |
+| /media/coches-autonomos-nivel-3-4-hero.webp | https://cdn.road.cc/wp-content/uploads/2024/02/waymo-jaguar-i-pace-san-francisco-licensed-cc-40-dilu-wikimedia-commons-1024x768.jpg | Daniel Lu (Dilu), Wikimedia Commons | CC BY 4.0 |
+| /media/homologacion-camper-caravanas-hero.webp | https://posventainfo2021.bigpress.net/images/showid2/6787244?w=981&zc=4&zc=5&r=76:51 | ITV Tres Cantos vía posventainfo | desconocida |
+| /media/ruedas-km0-hero.webp | https://m-automocion.com/wp-content/uploads/2025/11/neumaticosdesgastados-1024x576.jpg | M Automoción | desconocida |
+| /media/multas-dgt-hero.webp | https://mptmd.gob.es/content/dam/mpt/delegaciones_gobierno/delegaciones/larioja/actualidad/notas_de_prensa/notas/2026/08/2026-08-11_01/Campana-velocidad-DGT.jpg | Delegación del Gobierno en La Rioja / DGT | prensa oficial |
+| /media/multa-conductor-no-era-yo-hero.webp | https://s3.noticiastrabajo.es/uploads/images/2024/03/carta-dgt-casa.jpg | Noticias Trabajo | desconocida |
+| /media/citroen-ami-cargo-2026-precio-ficha-tecnica-hunt-exterior.webp | https://vanreviewer.co.uk/wp-content/uploads/2022/10/citroen-ami-cargo-loadspace-1024x683.webp | Van Reviewer | desconocida |
+| /media/livan-maple-60s-2024-precio-ficha-tecnica-hunt1.webp | https://upload.wikimedia.org/wikipedia/commons/e/eb/Maple_60S_IMG01.jpg | Quzhouliulian, Wikimedia Commons | CC BY-SA 4.0 |
+| /media/patinetes/inokim-light-2.webp | https://scooter.guide/wp-content/uploads/2021/07/Inokim_light_2_side_view_1500x.png | Scooter Guide | desconocida |
+| /media/nhtsa-luces-cian-vehiculos-autonomos-2026-hero.webp | https://api.media.mercedes-benz.com/jsonapi/image/deliver/8e4491e0-bd03-4c1a-823b-0d3d3de349aa/8_3_1800 | Mercedes-Benz (prensa oficial) | prensa oficial |
+| /media/volkswagen-nivel-3-china-hefei-pruebas-2026-hero.webp | https://myelectricsparks.com/wp-content/uploads/2026/10/23feat3_1200x675.jpg | VW/Reuters vía My Electric Sparks | desconocida |
+| /media/renault-e-space-concept-paris-2026-hero.webp | https://upload.wikimedia.org/wikipedia/commons/5/58/Renault_E-Space_concept_01.jpg | Y.Leclercq, Wikimedia Commons | CC BY-SA 4.0 |
+| /media/jaguar-type-01-electrico-1030-cv-hero.webp | https://upload.wikimedia.org/wikipedia/commons/1/1c/Jaguar_Type_01_Front_at_London_Showroom.jpg | Lcaa9, Wikimedia Commons | CC BY-SA 4.0 |
+| /media/ue-bruselas-cuotas-hibridos-chinos-hero.webp | https://upload.wikimedia.org/wikipedia/commons/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg | EmDee, Wikimedia Commons | CC BY-SA 4.0 |
+| /media/como-recurrir-una-multa-de-trafico-pasos-plazos-hero.webp | https://asesoramiento.legal/storage/images/article/que-hacer-si-te-multan-injustamente-cover.jpg | Asesoramiento Legal | desconocida |
+| /media/moto-guzzi-v9-bobber-2024-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Moto_Guzzi_V9_Bobber.jpg | Corvettec6r | CC BY 4.0 |
+| /media/vespa-gts-310-2025-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Vespa_GTS_310_2025.jpg | AVMOTO | CC BY-SA 4.0 |
+| /media/ducati-monster-2025-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Monster%2B_937_a.jpg | AnotherLocalAuthor | CC0 |
+| /media/ducati-desertx-2025-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Ducati_DesertX_in_Barcelona.jpg | Artem Lepesin | CC BY-SA 4.0 |
+| /media/bmw-r-1300-gs-2024-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:BMW_R1300_GS_Option_719_Tramuntana.jpg | Corvettec6r | CC BY 4.0 |
+| /media/suzuki-v-strom-800de-2024-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Suzuki_V-Strom_800DE_(3).jpg | GIM - Giri in Moto | CC BY 3.0 |
+| /media/suzuki-burgman-400-2025-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Suzuki_Burgman_400_2025.jpg | AVMOTO | CC BY-SA 4.0 |
+| /media/bimota-tesi-h2-2024-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Bimota_Tesi_H2_(2020).jpg | Matthb1395 | CC BY-SA 4.0 |
+| /media/triumph-scrambler-400-x-2025-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Triumph-Scrambler-400X.jpg | Rouv1505 | CC BY-SA 4.0 |
+| /media/triumph-scrambler-400-x-2024-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Triumph-Scrambler-400X.jpg | Rouv1505 | CC BY-SA 4.0 |
+| /media/royal-enfield-himalayan-450-2025-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:Royal-Enfield-Himalayan-450.jpg | Rouv1505 | CC BY-SA 4.0 |
+| /media/bmw-ce-04-2025-ficha-tecnica-precio-commons.webp | https://commons.wikimedia.org/wiki/File:2024-06_BMW_CE_04.jpg | Wikisympathisant | CC BY-SA 4.0 |
+| /media/motos/ktm-1390-super-duke-gt-2025-ficha-tecnica-precio-1.webp | https://www.visordown.com/sites/default/files/2024-11/2025 KTM 1390 SUPER DUKE GT (1).jpg?width=1600 | KTM Sportmotorcycle AG (foto de prensa) vía Visordown | desconocida (prensa oficial KTM) |
+| /media/motos/ktm-1390-super-duke-gt-2025-ficha-tecnica-precio-2.webp | https://www.visordown.com/sites/default/files/2024-11/2025 KTM 1390 SUPER DUKE GT (2).jpg?width=1600 | KTM Sportmotorcycle AG (foto de prensa) vía Visordown | desconocida (prensa oficial KTM) |
+| /media/accesorios-patinete-electrico-hero.webp | https://www.bfgcdn.com/600_600_90/870-2965/m-wave-atlas-k-11-usb-set-fietslampenset.jpg | M-Wave (vía bfgcdn.com) | desconocida |
+| /media/accesorios-patinete-electrico-hero.webp | https://www.bfgcdn.com/600_600_90/870-2965/m-wave-atlas-k-11-usb-set-fietslampenset.jpg | M-Wave (vía bfgcdn.com) | desconocida |

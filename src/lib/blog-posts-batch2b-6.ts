@@ -2,7 +2,7 @@ import type { BlogPost } from "./blog-meta.ts";
 
 export const BATCH2B_6_POSTS: BlogPost[] = [
   {
-    "title": "Volkswagen ID. Tiguan: eléctrico familiar desde 32.400 €",
+    "title": "Volkswagen ID. Tiguan: análisis y opinión honesta",
     "slug": "volkswagen-id-tiguan",
     "excerpt": "El Volkswagen ID. Tiguan parte de 32.400 € con 190 CV y 454 km de autonomía: el SUV eléctrico familiar que jubila a los ID.4 e ID.5.",
     "category": "Novedades Motor",

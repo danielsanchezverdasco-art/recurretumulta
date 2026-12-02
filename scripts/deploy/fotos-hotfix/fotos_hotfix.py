@@ -55,17 +55,24 @@ def src_img(spec):
     if op == "crop":
         w, h = im.size; im = im.crop((int(w * 0.54), int(h * 0.17), int(w * 0.965), int(h * 0.86)))
     return im
-cache = {}
-for k, v in M.items():   # cargar TODOS los orígenes antes de escribir nada
-    if not k.startswith("_") and v != "PLACEHOLDER" and v not in cache: cache[v] = src_img(v)
+for k, v in M.items():   # verificar TODOS los orígenes antes de escribir nada (sin retenerlos en memoria)
+    if not k.startswith("_") and v != "PLACEHOLDER":
+        name = v.partition("|")[0]; p = os.path.join(D, name + ".webp")
+        if not os.path.exists(p) and not (a.bajar_origenes and bajar(name)):
+            sys.exit(f"ABORT: falta la foto real de origen {name}.webp (usa --bajar-origenes)")
 done = []
+por_origen = {}
 for k, v in M.items():
-    if k.startswith("_"): continue
-    for s in VAR:
-        p = os.path.join(D, k + s + ".webp")
-        if not os.path.exists(p): continue
-        w, h = Image.open(p).size
-        (placeholder(w, h) if v == "PLACEHOLDER" else fit(cache[v], w, h)).save(p, "WEBP", quality=82, method=4)
-        done.append("/media/" + k + s + ".webp")
+    if not k.startswith("_"): por_origen.setdefault(v, []).append(k)
+for v, ks in por_origen.items():   # un origen en memoria cada vez: mismo resultado, sin OOM
+    im = None if v == "PLACEHOLDER" else src_img(v)
+    for k in ks:
+        for s in VAR:
+            p = os.path.join(D, k + s + ".webp")
+            if not os.path.exists(p): continue
+            w, h = Image.open(p).size
+            (placeholder(w, h) if v == "PLACEHOLDER" else fit(im, w, h)).save(p, "WEBP", quality=82, method=4)
+            done.append("/media/" + k + s + ".webp")
+    del im
 print("sustituidos", len(done))
 if a.lista_salida: open(a.lista_salida, "w").write("\n".join(sorted(done)) + "\n")

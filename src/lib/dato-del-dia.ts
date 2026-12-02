@@ -28,6 +28,15 @@ export interface DatoDelDia {
 
 export const DATOS_DEL_DIA: DatoDelDia[] = [
   {
+    fecha: "2026-12-02",
+    cifra: "31,5 %",
+    titular: "Casi uno de cada tres turismos vendidos en octubre fue electrificado",
+    contexto:
+      "Los turismos eléctricos e híbridos enchufables sumaron 31.044 ventas en octubre, un 43,1 % por encima del mismo mes de 2025, hasta representar el 31,5 % del mercado. En el acumulado del año ya representan una de cada cuatro ventas de turismos en España.",
+    fuenteNombre: "ANFAC",
+    fuenteUrl: "https://anfac.com/wp-content/uploads/2026/11/NP-Matriculaciones-Octubre-2026-COMPLETA.pdf",
+  },
+  {
     fecha: "2026-10-12",
     cifra: "88,5 g/km",
     titular: "Los coches nuevos vendidos en septiembre emiten un 9 % menos de CO₂",

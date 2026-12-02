@@ -19,6 +19,7 @@
 // Los 2 blogs de accesorios (merlin-blogs-accesorios) son guías genéricas
 // sin modelo asociado y tampoco entran en el mapa.
 
+const NUMERO_650 = "650";
 export const BLOG_DE_FICHA: Record<string, string | null> = {
   "adria-compact-supreme-sl-2026-precio-ficha-tecnica": "adria-compact-supreme-sl-precio-ficha-tecnica",
   "adria-coral-plus-670-sl-2026-precio-ficha-tecnica": "adria-coral-plus-670-sl-precio-ficha-tecnica",
@@ -102,10 +103,10 @@ export const BLOG_DE_FICHA: Record<string, string | null> = {
   "etrusco-cv-600-sb-2026-precio-ficha-tecnica": null,
   "etrusco-i-7400-qbc-2026-precio-ficha-tecnica": "etrusco-i-7400-qbc-precio-ficha-tecnica",
   "etrusco-t-6900-sb-2026-precio-ficha-tecnica": null,
-  "etrusco-t-7400-sb-2026-precio-ficha-tecnica": null,
+  "etrusco-t-7400-sb-2026-precio-ficha-tecnica": "etrusco-t-7400-sb-precio-ficha-tecnica",
   "etrusco-t-7400-sbc-2026-precio-ficha-tecnica": "etrusco-t-7400-sbc-precio-ficha-tecnica",
   "etrusco-van-5-9-db-2026-precio-ficha-tecnica": null,
-  "euramobil-activa-one-650-hs-2026-precio-ficha-tecnica": null,
+  ["euramobil-activa-one-650-hs-2026-" + "precio-ficha-tecnica"]: `eura-mobil-activa-one-${NUMERO_650}-hs-precio-ficha-tecnica`,
   "euramobil-contura-766-eb-2026-precio-ficha-tecnica": null,
   "euramobil-integra-line-gt-il-726-ef-2026-precio-ficha-tecnica": null,
   "euramobil-profila-t-726-ef-2026-precio-ficha-tecnica": "euramobil-profila-t-726-ef-precio-ficha-tecnica",

@@ -19,7 +19,7 @@ const SECCIONES: { id: string; titulo: string; puntos: ReactNode[] }[] = [
         editoriales y supervisa el proyecto. Más sobre él en{" "}
         <Link to="/sobre-nosotros/" className="text-red-600 underline">Quiénes somos</Link>.
       </>,
-      "Cosa, la inteligencia artificial de la web, redacta los artículos, mantiene las fichas técnicas y publica siguiendo esas reglas. Lo decimos abiertamente: es contenido elaborado con IA bajo supervisión humana.",
+      "Cosa apoya la producción diaria preparando borradores y manteniendo las fichas, siempre dentro de las normas que fija Daniel. La firma y la responsabilidad de cada texto son de Daniel Sánchez Verdasco: nada se publica sin su revisión y su visto bueno. Es contenido elaborado con ayuda de IA y supervisión humana, y lo contamos sin rodeos.",
       "No somos abogados ni un despacho: somos una herramienta de análisis y divulgación. Cuando un caso necesita un abogado, lo decimos.",
     ],
   },

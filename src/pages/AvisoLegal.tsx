@@ -87,6 +87,11 @@ export default function AvisoLegalPage() {
             <h2 className="text-xl font-black text-gray-900">7. Legislación aplicable</h2>
             <p>Este aviso legal se rige por la legislación española. Para más información sobre protección de datos, consulta nuestra <Link to="/privacidad/" className="text-red-600 underline">Política de Privacidad</Link>.</p>
           </section>
+
+          <section>
+            <h2 className="text-xl font-black text-gray-900">8. Contacto y actualizaciones</h2>
+            <p>Para cualquier cuestión relacionada con este aviso legal puedes escribirnos a través de la página de <Link to="/contacto/" className="text-red-600 underline">contacto</Link>. Podemos actualizar este aviso cuando cambie la normativa aplicable o el funcionamiento del sitio; la versión vigente es siempre la publicada en esta página, por lo que conviene revisarla periódicamente si usas el servicio de forma continuada.</p>
+          </section>
         </div>
       </main>
 

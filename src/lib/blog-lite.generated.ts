@@ -20,8 +20,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Guías Prácticas",
     "date": "2026-10-19",
     "locale": "all",
-    "heroSrc": "https://whatsupdownunder.com.au/wp-content/uploads/2026/02/starlink-mini-caravan-outfit-hero.webp",
-    "heroAlt": "Starlink Mini instalado en una caravana",
+    "heroSrc": "/media/accesorios-caravana-02.webp",
+    "heroAlt": "Starlink Mini sobre una caravana en ruta",
     "keywords": [
       "accesorios caravana",
       "gadgets autocaravana",
@@ -346,8 +346,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/aito-m7-pro-2024-precio-ficha-tecnica-hero.webp",
+    "heroAlt": "Aito M7 Pro 2024 en montaña",
     "keywords": [
       "Aito M7 Pro",
       "M7 Pro 2024 precio",
@@ -3599,7 +3599,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "benimar-mileo-243-precio-ficha-tecnica",
-    "title": "Benimar Mileo 243: perfilada de 6,99 m y cama trasera fija",
+    "title": "Benimar Mileo 243: análisis y opinión honesta",
     "excerpt": "Sin precio oficial publicado: la Benimar Mileo 243 2026, perfilada española de 6,99 m con cama transversal trasera y cama basculante eléctrica, Fiat Ducato de 140 CV, 4 plazas y permiso B.",
     "category": "Guías Prácticas",
     "date": "2026-10-19",
@@ -3656,7 +3656,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "etrusco-t-7400-sb-precio-ficha-tecnica",
-    "title": "Etrusco T 7400 SB 2026: ficha técnica, camas gemelas de 217 cm y ducha separada",
+    "title": "Etrusco T 7400 SB: análisis y opinión honesta",
     "excerpt": "Sin tarifa oficial en euros: el Etrusco T 7400 SB 2026 es una perfilada italiana de 7,40 m, con camas gemelas de 217 cm, ducha separada, motor Fiat Ducato de 140 CV, con permiso B.",
     "category": "Guías Prácticas",
     "date": "2026-10-19",
@@ -3713,7 +3713,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "pilote-g740fgj-evidence-precio-ficha-tecnica",
-    "title": "Pilote G740FGJ ÉVIDENCE 2026: ficha técnica, serie lista para partir y 160 CV automáticos de serie",
+    "title": "Pilote G740FGJ ÉVIDENCE: análisis y opinión honesta",
     "excerpt": "Sin precio oficial publicado: el Pilote G740FGJ ÉVIDENCE 2026 es una integral francesa de 7,56 m, con litio de 200 Ah y solar de serie, 160 CV automáticos, 4 plazas y permiso B.",
     "category": "Guías Prácticas",
     "date": "2026-10-19",
@@ -3751,7 +3751,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "weinsberg-carabus-grey-edition-fire-600-mq-precio-ficha-tecnica",
-    "title": "Weinsberg CaraBus 600 MQ FIRE: camper de 5,99 m",
+    "title": "Weinsberg CaraBus 600 MQ FIRE: análisis y opinión honesta",
     "excerpt": "CaraBus Grey Edition FIRE 600 MQ: camper de 5,99 m, cama doble trasera y 241 kg de carga útil, sin PVP oficial publicado.",
     "category": "Guías Prácticas",
     "date": "2026-10-19",
@@ -3808,7 +3808,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "chausson-777-titanium-line-precio-ficha-tecnica",
-    "title": "Chausson 777 Titanium Line 2026: el tres ambientes con baño central y camas king-size",
+    "title": "Chausson 777 Titanium Line: análisis y opinión honesta",
     "excerpt": "Precio no publicado oficialmente: análisis del Chausson 777 Titanium Line 2026, perfilada francesa de 7,19 m con camas gemelas king-size, baño central de doble puerta, Ford Transit o Fiat Ducato de 13",
     "category": "Guías Prácticas",
     "date": "2026-10-19",
@@ -3846,7 +3846,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "hymer-b-mc-i-600-precio-ficha-tecnica",
-    "title": "Hymer B-MC I 600 2026: la integral premium sobre Mercedes Sprinter con carnet B",
+    "title": "Hymer B-MC I 600: análisis y opinión honesta",
     "excerpt": "Desde 141.000 € («desde» oficial de la gama B-MC I en Alemania; sin PVP en España): ficha de la Hymer B-MC I 600 2026, integral de 7,19 m con base Mercedes Sprinter de 150 CV, parabrisas panorámico, 4",
     "category": "Guías Prácticas",
     "date": "2026-10-19",
@@ -3865,7 +3865,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "laika-kosmo-l-319-precio-ficha-tecnica",
-    "title": "Laika Kosmo L 319 2026: diseño Giugiaro y camas de 205 cm en 6,95 metros",
+    "title": "Laika Kosmo L 319: análisis y opinión honesta",
     "excerpt": "Desde unos 82.500 € (referencia no oficial facilitada por un concesionario alemán; Laika no publica PVP): ficha de la Laika Kosmo L 319 2026, perfilada italiana de 6,95 m con camas gemelas de 205 cm c",
     "category": "Guías Prácticas",
     "date": "2026-10-19",
@@ -4207,7 +4207,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "mclouis-mc4-231-precio-ficha-tecnica",
-    "title": "McLouis MC4 231 2026: la perfilada compacta de fin de serie, ficha técnica y precio",
+    "title": "McLouis MC4 231: análisis y opinión honesta",
     "excerpt": "Precio no publicado oficialmente: ficha del McLouis MC4 231, perfilada italiana de 5,99 m en fin de serie con carga útil de hasta 742 kg, garaje XXL y datos del catálogo oficial 2022.",
     "category": "Guías Prácticas",
     "date": "2026-10-19",
@@ -4245,7 +4245,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "roller-team-auto-roller-746-precio-ficha-tecnica",
-    "title": "Roller Team Auto-Roller 746 2026: la capuchina británica para seis, ficha técnica y precio",
+    "title": "Roller Team Auto-Roller 746: análisis y opinión honesta",
     "excerpt": "Precio no publicado oficialmente: ficha de la Roller Team Auto-Roller 746 2026, la capuchina británica de 7,24 m con 6 plazas para dormir, salón trasero en U, 10 años de garantía de construcción y car",
     "category": "Guías Prácticas",
     "date": "2026-10-19",
@@ -8677,8 +8677,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-12",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/hongqi-g919-hero.webp",
+    "heroAlt": "Hongqi G919, todoterreno híbrido enchufable de 831 CV",
     "keywords": [
       "hongqi g919 precio",
       "hongqi g919 ficha técnica",
@@ -12206,7 +12206,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "volkswagen-id-tiguan",
-    "title": "Volkswagen ID. Tiguan: eléctrico familiar desde 32.400 €",
+    "title": "Volkswagen ID. Tiguan: análisis y opinión honesta",
     "excerpt": "El Volkswagen ID. Tiguan parte de 32.400 € con 190 CV y 454 km de autonomía: el SUV eléctrico familiar que jubila a los ID.4 e ID.5.",
     "category": "Novedades Motor",
     "date": "2026-10-12",
@@ -14699,6 +14699,24 @@ export const BLOG_LITE: BlogLitePost[] = [
     "readTime": 6
   },
   {
+    "slug": "westfalia-amundsen-2026-analisis-opinion",
+    "title": "Westfalia Amundsen 2026: precio, ficha técnica y opinión",
+    "excerpt": "Análisis de la Westfalia Amundsen 2026: la camper Westfalia sobre base Ford Transit. Ficha técnica y opinión.",
+    "category": "Novedades Motor",
+    "date": "2026-10-19",
+    "locale": "all",
+    "heroSrc": "/media/westfalia-amundsen-2026-oficial-ext.webp",
+    "heroAlt": "Westfalia Amundsen, vista exterior de la camper sobre Ford Transit Custom",
+    "keywords": [
+      "Westfalia Amundsen 2026",
+      "Amundsen precio",
+      "Westfalia Ford",
+      "camper Transit Custom",
+      "Amundsen opiniones"
+    ],
+    "readTime": 4
+  },
+  {
     "slug": "adria-matrix-supreme-670-sl-2026-precio-ficha-tecnica-analisis-opinion",
     "title": "Adria Matrix Supreme 670 SL 2026: 140 CV y 7,5 m de lujo",
     "excerpt": "El Adria Matrix Supreme 670 SL 2026 es el perfilado de 7,5 m con camas gemelas, cama abatible eléctrica y calefacción Alde diésel sobre Fiat Ducato 140 CV.",
@@ -14736,7 +14754,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "pilote-v630j-2026-precio-ficha-tecnica-analisis-opinion",
-    "title": "Pilote V630J 2026: ficha técnica, 140 CV y camas gemelas",
+    "title": "Pilote V630J 2026: análisis y opinión honesta",
     "excerpt": "El Pilote V630J 2026 es el fourgon de 6,36 m con camas gemelas de 77 × 200 cm, motor Fiat Ducato 2.2 de 140 CV y gran soute para dos bicis.",
     "category": "Novedades Motor",
     "date": "2026-10-19",
@@ -14774,7 +14792,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "rapido-v55-2026-precio-ficha-tecnica-analisis-opinion",
-    "title": "Rapido V55 2026: precio desde 63.350 € y ficha técnica",
+    "title": "Rapido V55 2026: análisis y opinión honesta",
     "excerpt": "El Rapido V55 2026 parte de 63.350 € en Francia: camper de 5,99 m con cama transversal, ducha separada y 140 CV sobre Peugeot Boxer. Ficha y análisis.",
     "category": "Novedades Motor",
     "date": "2026-10-19",
@@ -14812,7 +14830,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "font-vendome-mondea-2026-precio-ficha-tecnica-analisis-opinion",
-    "title": "Font Vendôme Mondéa 2026: ficha técnica y camper de 5,99 m",
+    "title": "Font Vendôme Mondéa 2026: análisis y opinión honesta",
     "excerpt": "El Font Vendôme Mondéa 2026 vuelve renovado: cama de techo eléctrica, baño con ducha separada y 140 CV sobre Fiat Ducato en 5,99 metros.",
     "category": "Novedades Motor",
     "date": "2026-10-19",
@@ -14979,22 +14997,6 @@ export const BLOG_LITE: BlogLitePost[] = [
       "Westfalia camper"
     ],
     "readTime": 9
-  },
-  {
-    "slug": "westfalia-amundsen-2026-analisis-opinion",
-    "title": "Westfalia Amundsen 2026: precio, ficha técnica y opinión",
-    "excerpt": "Análisis de la Westfalia Amundsen 2026: la camper Westfalia sobre base Ford Transit. Ficha técnica y opinión.",
-    "category": "Novedades Motor",
-    "date": "2026-10-19",
-    "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
-    "keywords": [
-      "Westfalia Amundsen 2026",
-      "Amundsen precio",
-      "Westfalia Ford"
-    ],
-    "readTime": 1
   },
   {
     "slug": "westfalia-sven-hedin-2026-analisis-opinion",
@@ -15194,519 +15196,6 @@ export const BLOG_LITE: BlogLitePost[] = [
       "mejor furgoneta camper 2026"
     ],
     "readTime": 5
-  },
-  {
-    "slug": "hobby-de-luxe-540-ul-2026-precio-ficha-tecnica",
-    "title": "Hobby De Luxe 540 UL: caravana 4 plazas desde 34.500 €",
-    "excerpt": "Precio y ficha de la Hobby De Luxe 540 UL: la caravana más vendida de Europa, 4 plazas, camas individuales, 1.800 kg de MMA y carnet B desde ~34.500 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/hobby-de-luxe-540-ul-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Hobby De Luxe 540 UL, caravana",
-    "keywords": [
-      "Hobby De Luxe 540 UL",
-      "De Luxe 540 UL precio",
-      "Hobby De Luxe ficha técnica",
-      "caravana 4 plazas Hobby",
-      "caravana más vendida Europa",
-      "Hobby De Luxe vs Excellent"
-    ],
-    "readTime": 4
-  },
-  {
-    "slug": "knaus-sport-500-qdk-2026-precio-ficha-tecnica",
-    "title": "Knaus Sport 500 QDK 2026: precio, ficha técnica y 4 plazas",
-    "excerpt": "Precio y ficha de la Knaus Sport 500 QDK: caravana familiar con litera doble, 4 plazas, 1.800 kg de MMA y carnet B desde ~31.000 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/knaus-sport-500-qdk-2026.webp",
-    "heroAlt": "Knaus Sport 500 QDK, caravana familiar",
-    "keywords": [
-      "Knaus Sport 500 QDK",
-      "Sport 500 QDK precio",
-      "Knaus Sport ficha técnica",
-      "caravana litera doble",
-      "caravana familiar 4 plazas",
-      "Knaus Sport vs Hobby"
-    ],
-    "readTime": 4
-  },
-  {
-    "slug": "adria-aviva-522-pt-2026-precio-ficha-tecnica",
-    "title": "Adria Aviva 522 PT 2026: precio, ficha técnica, 6 plazas",
-    "excerpt": "Precio y ficha de la Adria Aviva 522 PT 2026: caravana familiar de 7,06 m, 6 plazas, cama doble y literas, 1.500 kg de MMA y carnet B desde ~23.500 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/adria-aviva-522-pt-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Adria Aviva 522 PT 2026, caravana familiar",
-    "keywords": [
-      "Adria Aviva 522 PT 2026",
-      "Aviva 522 PT precio",
-      "Adria Aviva ficha técnica",
-      "caravana 6 plazas Adria",
-      "Aviva 522 PT vs Hobby",
-      "caravana familiar barata"
-    ],
-    "readTime": 5
-  },
-  {
-    "slug": "adria-action-361-lh-2026-precio-ficha-tecnica",
-    "title": "Adria Action 361 LH 2026: precio, ficha y caravana icono",
-    "excerpt": "Precio y ficha de la Adria Action 361 LH 2026: la caravana icono de 5,19 m, 2 plazas, 1.400 kg de MMA, baño con ducha y carnet B desde ~23.000 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/adria-action-361-lh-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Adria Action 361 LH 2026, caravana icono",
-    "keywords": [
-      "Adria Action 361 LH 2026",
-      "Action 361 LH precio",
-      "Adria Action ficha técnica",
-      "caravana icono Adria",
-      "Action 361 LH vs 391",
-      "caravana ligera 2 plazas"
-    ],
-    "readTime": 5
-  },
-  {
-    "slug": "burstner-premio-life-480-ts-2026-precio-ficha-tecnica",
-    "title": "Caravana con cama king de 200 cm: precio y ficha técnica",
-    "excerpt": "Precio y ficha de la Bürstner Premio Life 480 TS 2026: caravana con cama king de 200x160 cm, 3 plazas, carnet B y precio orientativo desde ~22.000 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/burstner-premio-life-480-ts-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Bürstner Premio Life 480 TS 2026, caravana",
-    "keywords": [
-      "Bürstner Premio Life 480 TS 2026",
-      "Premio Life 480 TS precio",
-      "Bürstner Premio Life ficha técnica",
-      "caravana cama king size",
-      "caravana 3 plazas carnet B",
-      "caravana barata Bürstner"
-    ],
-    "readTime": 6
-  },
-  {
-    "slug": "dethleffs-camper-560-fmk-2026-precio-ficha-tecnica",
-    "title": "Dethleffs Camper 560 FMK 2026: precio, ficha y 6 plazas",
-    "excerpt": "Precio y ficha de la Dethleffs Camper 560 FMK 2026: la familiar alemana con hasta 6 plazas, literas traseras, 2.000 kg de MMA y 2,50 m de ancho desde 36.790 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/dethleffs-camper-560-fmk-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Dethleffs Camper 560 FMK, caravana familiar",
-    "keywords": [
-      "Dethleffs Camper 560 FMK",
-      "Camper 560 FMK precio",
-      "Dethleffs Camper ficha técnica",
-      "caravana 6 plazas familiar",
-      "Dethleffs Camper 2026",
-      "caravana literas 2026"
-    ],
-    "readTime": 5
-  },
-  {
-    "slug": "hobby-excellent-540-wlu-2026-precio-ficha-tecnica",
-    "title": "Hobby Excellent 540 WLU 2026: camas, baño y precio",
-    "excerpt": "Precio y ficha de la Hobby Excellent 540 WLU 2026: camas individuales, baño trasero con ducha, Truma Combi 6 y 2.000 kg de MMA desde ~30.900 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/hobby-excellent-540-wlu-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Hobby Excellent 540 WLU, caravana",
-    "keywords": [
-      "Hobby Excellent 540 WLU",
-      "Excellent 540 WLU precio",
-      "Hobby Excellent ficha técnica",
-      "caravana camas individuales",
-      "Hobby Excellent vs De Luxe",
-      "caravana 4 plazas premium"
-    ],
-    "readTime": 5
-  },
-  {
-    "slug": "fendt-bianco-activ-550-sd-2026-precio-ficha-tecnica",
-    "title": "Fendt Bianco Activ 550 SD 2026: precio, ficha y 4 plazas",
-    "excerpt": "Precio y ficha de la Fendt Bianco Activ 550 SD 2026: ducha separada, baño trasero, cama francesa, Truma Combi 6 y 2.000 kg de MMA desde ~32.500 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/fendt-bianco-activ-550-sd-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Fendt Bianco Activ 550 SD, caravana",
-    "keywords": [
-      "Fendt Bianco Activ 550 SD",
-      "Bianco Activ 550 SD precio",
-      "Fendt Bianco ficha técnica",
-      "caravana ducha separada",
-      "Fendt Bianco Activ 2026",
-      "caravana premium 4 plazas"
-    ],
-    "readTime": 5
-  },
-  {
-    "slug": "eriba-touring-542-2026-precio-ficha-tecnica",
-    "title": "Eriba Touring 542 2026: techo elevable y solo 1.006 kg",
-    "excerpt": "Precio y ficha de la Eriba Touring 542 2026: el icono con techo elevable, 5,99 m, 1.006 kg, 3 plazas y carnet B desde ~21.290 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/eriba-touring-542-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Eriba Touring 542, caravana compacta",
-    "keywords": [
-      "Eriba Touring 542",
-      "Touring 542 precio",
-      "Eriba Touring ficha técnica",
-      "caravana techo elevable",
-      "Eriba Touring 2026",
-      "caravana compacta 3 plazas"
-    ],
-    "readTime": 5
-  },
-  {
-    "slug": "knaus-sport-450-fu-2026-precio-ficha-tecnica",
-    "title": "Knaus Sport 450 FU 2026: precio, ficha técnica, 4 plazas",
-    "excerpt": "Precio y ficha de la Knaus Sport 450 FU 2026: cama francesa, 4 plazas en 6,72 m, 1.800 kg de MMA y techo anti-granizo desde ~25.000 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/knaus-sport-450-fu-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Knaus Sport 450 FU, caravana compacta",
-    "keywords": [
-      "Knaus Sport 450 FU",
-      "Sport 450 FU precio",
-      "Knaus Sport ficha técnica",
-      "caravana compacta 4 plazas",
-      "Knaus Sport 450 FU 2026",
-      "caravana barata alemana"
-    ],
-    "readTime": 5
-  },
-  {
-    "slug": "hobby-prestige-560-ul-2026-precio-ficha-tecnica",
-    "title": "Hobby Prestige 560 UL 2026: precio, ficha y camas gemelas",
-    "excerpt": "Precio y ficha de la Hobby Prestige 560 UL 2026: caravana de 7,57 m con camas individuales, Truma Combi 6 y baño trasero desde ~32.000 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/hobby-prestige-560-ul-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Hobby Prestige 560 UL 2026, caravana",
-    "keywords": [
-      "Hobby Prestige 560 UL 2026",
-      "Prestige 560 UL precio",
-      "Hobby Prestige 560 ficha técnica",
-      "caravana camas individuales",
-      "Hobby Prestige 560 plazas",
-      "caravana 7,57 metros"
-    ],
-    "readTime": 4
-  },
-  {
-    "slug": "weinsberg-caraone-550-qdk-2026-precio-ficha-tecnica",
-    "title": "Weinsberg CaraOne 550 QDK 2026: precio, ficha y 5 plazas",
-    "excerpt": "Precio y ficha de la Weinsberg CaraOne 550 QDK 2026: caravana familiar de 7,59 m con 5 plazas, literas y cama transversal desde ~27.570 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-17",
-    "locale": "all",
-    "heroSrc": "/media/weinsberg-caraone-550-qdk-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Weinsberg CaraOne 550 QDK 2026, caravana familiar",
-    "keywords": [
-      "Weinsberg CaraOne 550 QDK 2026",
-      "CaraOne 550 QDK precio",
-      "Weinsberg CaraOne ficha técnica",
-      "caravana 5 plazas literas",
-      "CaraOne 550 QDK plazas",
-      "caravana familiar barata"
-    ],
-    "readTime": 4
-  },
-  {
-    "slug": "dethleffs-beduin-scandinavia-550-bet-2026-precio-ficha-tecnica",
-    "title": "Dethleffs Beduin Scandinavia 550 BET: precio y ficha",
-    "excerpt": "Precio y ficha del Dethleffs Beduin Scandinavia 550 BET 2026: caravana premium de 8,06 m con calefacción Alde, 3 plazas y 1.800 kg de MMA desde 43.199 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/dethleffs-beduin-scandinavia-550-bet-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Dethleffs Beduin Scandinavia 550 BET 2026, caravana premium",
-    "keywords": [
-      "Dethleffs Beduin Scandinavia 550 BET",
-      "Beduin 550 BET precio",
-      "Dethleffs Beduin ficha técnica",
-      "caravana con calefacción Alde",
-      "Beduin Scandinavia 2026",
-      "caravana premium invierno"
-    ],
-    "readTime": 5
-  },
-  {
-    "slug": "dethleffs-nomad-560-fmk-2026-precio-ficha-tecnica",
-    "title": "Dethleffs Nomad 560 FMK 2026: precio, 6 plazas y ficha",
-    "excerpt": "Precio y ficha del Dethleffs Nomad 560 FMK 2026: caravana familiar de 8,18 m, 6 plazas, 2,50 m de ancho y 1.700 kg de MMA con carnet B desde 34.199 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/dethleffs-nomad-560-fmk-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Dethleffs Nomad 560 FMK 2026, caravana familiar",
-    "keywords": [
-      "Dethleffs Nomad 560 FMK",
-      "Nomad 560 FMK precio",
-      "Dethleffs Nomad ficha técnica",
-      "caravana 6 plazas Dethleffs",
-      "Nomad 560 FMK plazas",
-      "caravana familiar grande"
-    ],
-    "readTime": 4
-  },
-  {
-    "slug": "burstner-averso-535-tl-2026-precio-ficha-tecnica",
-    "title": "Bürstner Averso 535 TL 2026: precio y ficha técnica",
-    "excerpt": "Precio y ficha del Bürstner Averso 535 TL 2026: caravana de 7,63 m con cama transversal, 4 plazas, baño con ducha y 1.600 kg de MMA desde 30.210 CHF.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/burstner-averso-535-tl-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Bürstner Averso 535 TL 2026, caravana",
-    "keywords": [
-      "Bürstner Averso 535 TL",
-      "Averso 535 TL precio",
-      "Bürstner Averso ficha técnica",
-      "caravana cama transversal",
-      "Averso 535 TL plazas",
-      "caravana 4 plazas ducha"
-    ],
-    "readTime": 4
-  },
-  {
-    "slug": "eriba-touring-530-2026-precio-ficha-tecnica",
-    "title": "Eriba Touring 530 2026: precio, techo elevable y ficha",
-    "excerpt": "Precio y ficha de la Eriba Touring 530 2026: la caravana icono con techo elevable, 5,99 m, 3 plazas, 1.300 kg de MMA y 2,27 m de alto desde 27.220 CHF.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/eriba-touring-530-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Eriba Touring 530 2026, caravana con techo elevable",
-    "keywords": [
-      "Eriba Touring 530",
-      "Touring 530 precio",
-      "Eriba Touring ficha técnica",
-      "caravana techo elevable",
-      "Touring 530 plazas",
-      "caravana compacta icono"
-    ],
-    "readTime": 4
-  },
-  {
-    "slug": "dethleffs-cgo-495-qsk-2026-precio-ficha-tecnica",
-    "title": "Dethleffs c'go 495 QSK 2026: precio y ficha familiar",
-    "excerpt": "Precio y ficha del Dethleffs c'go 495 QSK 2026: caravana familiar de 7,14 m, 6 plazas con literas, 1.360 kg de MMA ampliables y Truma desde 23.999 €.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/dethleffs-cgo-495-qsk-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Dethleffs c'go 495 QSK 2026, caravana familiar",
-    "keywords": [
-      "Dethleffs c'go 495 QSK",
-      "c'go 495 QSK precio",
-      "Dethleffs c'go ficha técnica",
-      "caravana 6 plazas barata",
-      "c'go 495 QSK plazas",
-      "caravana familiar Dethleffs"
-    ],
-    "readTime": 4
-  },
-  {
-    "slug": "weinsberg-caraone-390-qd-2026-precio-ficha-tecnica",
-    "title": "Weinsberg CaraOne 390 QD: 4 plazas por 16.650 €",
-    "excerpt": "Precio y ficha de la Weinsberg CaraOne 390 QD: 16.650 € oficiales, 4 plazas, 1.200 kg de MMA, carnet B y 257 kg de carga útil.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/weinsberg-caraone-390-qd-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Weinsberg CaraOne 390 QD, caravana",
-    "keywords": [
-      "Weinsberg CaraOne 390 QD",
-      "CaraOne 390 QD precio",
-      "Weinsberg CaraOne ficha técnica",
-      "caravana 4 plazas barata",
-      "caravana carnet B",
-      "Weinsberg CaraOne 390 QD opiniones"
-    ],
-    "readTime": 3
-  },
-  {
-    "slug": "weinsberg-caraone-400-lk-2026-precio-ficha-tecnica",
-    "title": "Weinsberg CaraOne 400 LK: precio, literas y ficha técnica",
-    "excerpt": "Precio y ficha de la Weinsberg CaraOne 400 LK: 16.790 € oficiales, literas para niños, 4-5 plazas, 1.200 kg de MMA y carnet B.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/weinsberg-caraone-400-lk-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Weinsberg CaraOne 400 LK, caravana",
-    "keywords": [
-      "Weinsberg CaraOne 400 LK",
-      "CaraOne 400 LK precio",
-      "caravana con literas barata",
-      "Weinsberg CaraOne ficha técnica",
-      "caravana familiar carnet B",
-      "CaraOne 400 LK opiniones"
-    ],
-    "readTime": 3
-  },
-  {
-    "slug": "weinsberg-caraone-450-fu-2026-precio-ficha-tecnica",
-    "title": "Weinsberg CaraOne 450 FU: precio y ficha técnica 2026",
-    "excerpt": "Precio y ficha de la Weinsberg CaraOne 450 FU: 20.290 € oficiales, salón en U, 4 plazas, 1.350 kg de MMA y 297 kg de carga útil.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/weinsberg-caraone-450-fu-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Weinsberg CaraOne 450 FU, caravana",
-    "keywords": [
-      "Weinsberg CaraOne 450 FU",
-      "CaraOne 450 FU precio",
-      "caravana salón en U",
-      "Weinsberg CaraOne ficha técnica",
-      "caravana 4 plazas 2026",
-      "CaraOne 450 FU opiniones"
-    ],
-    "readTime": 3
-  },
-  {
-    "slug": "weinsberg-caraone-480-eu-2026-precio-ficha-tecnica",
-    "title": "Weinsberg CaraOne 480 EU: precio, 21.450 € y ficha técnica",
-    "excerpt": "Precio y ficha de la Weinsberg CaraOne 480 EU: 21.450 € oficiales, cama isla, 4 plazas, 1.350 kg de MMA y carnet B.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/weinsberg-caraone-480-eu-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Weinsberg CaraOne 480 EU, caravana",
-    "keywords": [
-      "Weinsberg CaraOne 480 EU",
-      "CaraOne 480 EU precio",
-      "caravana cama isla barata",
-      "Weinsberg CaraOne ficha técnica",
-      "caravana 4 plazas cama isla",
-      "CaraOne 480 EU opiniones"
-    ],
-    "readTime": 3
-  },
-  {
-    "slug": "dethleffs-cjoy-480-qlk-2026-precio-ficha-tecnica",
-    "title": "Dethleffs c'joy 480 QLK: 21.999 €, 5-6 plazas y literas",
-    "excerpt": "Precio y ficha del Dethleffs c'joy 480 QLK: 21.999 € oficiales, 5-6 plazas con literas, 1.300 kg de MMA y 232 kg de carga útil.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/dethleffs-cjoy-480-qlk-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Dethleffs c'joy 480 QLK, caravana",
-    "keywords": [
-      "Dethleffs c'joy 480 QLK",
-      "c'joy 480 QLK precio",
-      "Dethleffs c'joy ficha técnica",
-      "caravana 6 plazas barata",
-      "caravana familiar 2026",
-      "c'joy 480 QLK opiniones"
-    ],
-    "readTime": 2
-  },
-  {
-    "slug": "dethleffs-cjoy-420-qsh-2026-precio-ficha-tecnica",
-    "title": "Dethleffs c'joy 420 QSH: 18.999 € y solo 927 kg",
-    "excerpt": "Dethleffs c'joy 420 QSH 2026: 18.999 € oficiales, 3 plazas, 1.100 kg de MMA, carnet B y solo 927 kg en orden de marcha.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/dethleffs-cjoy-420-qsh-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Dethleffs c'joy 420 QSH, caravana",
-    "keywords": [
-      "Dethleffs c'joy 420 QSH",
-      "c'joy 420 QSH precio",
-      "Dethleffs c'joy ficha técnica",
-      "caravana ligera 2026",
-      "caravana 3 plazas",
-      "c'joy 420 QSH opiniones"
-    ],
-    "readTime": 2
-  },
-  {
-    "slug": "dethleffs-cjoy-460-le-2026-precio-ficha-tecnica",
-    "title": "Dethleffs c'joy 460 LE: 20.999 € y 247 kg útiles",
-    "excerpt": "Dethleffs c'joy 460 LE 2026: 20.999 € oficiales, 3 plazas, 1.200 kg de MMA, carnet B y 247 kg de carga útil.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/dethleffs-cjoy-460-le-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Dethleffs c'joy 460 LE, caravana",
-    "keywords": [
-      "Dethleffs c'joy 460 LE",
-      "c'joy 460 LE precio",
-      "Dethleffs c'joy ficha técnica",
-      "caravana pareja 2026",
-      "caravana 3 plazas Dethleffs",
-      "c'joy 460 LE opiniones"
-    ],
-    "readTime": 2
-  },
-  {
-    "slug": "burstner-premio-plus-510-tk-2026-precio-ficha-tecnica",
-    "title": "Bürstner Premio Plus 510 TK: 7 plazas desde 29.360 €",
-    "excerpt": "Precio y ficha del Bürstner Premio Plus 510 TK: 29.360 € oficiales, 7 plazas con cama abatible, 1.500 kg de MMA y nevera de 142 l.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/burstner-premio-plus-510-tk-2026-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Bürstner Premio Plus 510 TK, caravana",
-    "keywords": [
-      "Bürstner Premio Plus 510 TK",
-      "Premio Plus 510 TK precio",
-      "Bürstner Premio Plus ficha técnica",
-      "caravana 7 plazas",
-      "caravana cama abatible",
-      "Premio Plus 510 TK opiniones"
-    ],
-    "readTime": 3
-  },
-  {
-    "slug": "burstner-premio-life-415-tk-2026-precio-ficha-tecnica",
-    "title": "Bürstner Premio Life 415 TK: precio y ficha técnica",
-    "excerpt": "Precio y ficha del Bürstner Premio Life 415 TK: 20.070 € oficiales, 4-5 plazas con literas, 1.100 kg de MMA y carnet B.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/burstner-premio-life-415-tk-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Bürstner Premio Life 415 TK, caravana",
-    "keywords": [
-      "Bürstner Premio Life 415 TK",
-      "Premio Life 415 TK precio",
-      "Bürstner Premio Life ficha técnica",
-      "caravana literas Bürstner",
-      "caravana 5 plazas barata",
-      "Premio Life 415 TK opiniones"
-    ],
-    "readTime": 2
-  },
-  {
-    "slug": "eriba-feeling-425-2026-precio-ficha-tecnica",
-    "title": "Eriba Feeling 425: precio, techo elevable y ficha técnica",
-    "excerpt": "Precio y ficha del Eriba Feeling 425: ~28.390 €, techo elevable, 3-5 plazas, 1.200 kg de MMA y carnet B.",
-    "category": "Novedades Motor",
-    "date": "2026-10-18",
-    "locale": "all",
-    "heroSrc": "/media/eriba-feeling-425-2026-precio-ficha-tecnica.webp",
-    "heroAlt": "Eriba Feeling 425 con el techo elevable abierto",
-    "keywords": [
-      "Eriba Feeling 425",
-      "Feeling 425 precio",
-      "Eriba Feeling ficha técnica",
-      "caravana techo elevable",
-      "Eriba Feeling 425 opiniones",
-      "caravana compacta premium"
-    ],
-    "readTime": 2
   },
   {
     "slug": "changan-e06-2026-precio-ficha-tecnica",
@@ -25194,8 +24683,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Guías Prácticas",
     "date": "2026-10-25",
     "locale": "es",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/como-recurrir-una-multa-de-trafico-pasos-plazos-hero.webp",
+    "heroAlt": "Cómo recurrir una multa de tráfico paso a paso (foto: Asesoramiento Legal)",
     "keywords": [
       "recurrir multa tráfico",
       "plazos alegaciones multa",
@@ -26132,7 +25621,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   {
     "slug": "byd-atto-2-vs-jaecoo-5-cual-comprar",
     "title": "BYD Atto 2 vs Jaecoo 5 2026",
-    "excerpt": "Dos SUV chinos por menos de 23.000 €: el BYD Atto 2 eléctrico desde 18.739 € financiado y el Jaecoo 5 con tres motorizaciones a elegir. Comparamos",
+    "excerpt": "El BYD Atto 2 eléctrico desde 29.990 € contra el Jaecoo 5 desde 26.871 €: precio, autonomía y maletero comparados.",
     "category": "Novedades Motor",
     "date": "2026-10-02",
     "locale": "all",
@@ -26237,7 +25726,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   {
     "slug": "dacia-bigster-hybrid-vs-jaecoo-5-cual-comprar",
     "title": "Dacia Bigster Hybrid vs Jaecoo 5 2026",
-    "excerpt": "El Dacia Bigster Hybrid 155 (desde 29.390 €, etiqueta ECO) contra el Jaecoo 5 (desde 19.990 € financiado, con versiones C, ECO y CERO). El duelo de los",
+    "excerpt": "El Dacia Bigster Hybrid 155 (desde 29.390 €, etiqueta ECO) contra el Jaecoo 5 (desde 26.871 € de tarifa, con versiones C, ECO y CERO). El duelo de los",
     "category": "Novedades Motor",
     "date": "2026-10-02",
     "locale": "all",
@@ -26253,7 +25742,7 @@ export const BLOG_LITE: BlogLitePost[] = [
       "Jaecoo 5 híbrido",
       "qué SUV barato comprar"
     ],
-    "readTime": 6
+    "readTime": 7
   },
   {
     "slug": "mg4-electric-vs-byd-dolphin-2025-cual-comprar",
@@ -26760,8 +26249,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-28",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/nhtsa-luces-cian-vehiculos-autonomos-2026-hero.webp",
+    "heroAlt": "Ilustración de un coche autónomo de noche con tiras de luz cian encendidas",
     "keywords": [
       "luces cian coches autónomos",
       "NHTSA luces cian",
@@ -26779,8 +26268,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-28",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/volkswagen-nivel-3-china-hefei-pruebas-2026-hero.webp",
+    "heroAlt": "Ilustración de un coche eléctrico de pruebas con sensores circulando solo por una avenida de una ciudad china al atardecer",
     "keywords": [
       "Volkswagen nivel 3 China",
       "conducción autónoma nivel 3",
@@ -30760,8 +30249,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/jaecoo-8-shs-2026-precio-ficha-tecnica-hero.webp",
+    "heroAlt": "Jaecoo 8 SHS negro de noche en la marina de Barcelona con yates de fondo",
     "keywords": [
       "Jaecoo 8 SHS precio",
       "Jaecoo 8 híbrido enchufable",
@@ -32975,8 +32464,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/li-auto-l7-2025-precio-ficha-tecnica-hero.webp",
+    "heroAlt": "Li Auto L7 circulando por una carretera de montaña al atardecer",
     "keywords": [
       "Li Auto L7",
       "Li Auto L7 precio",
@@ -33051,8 +32540,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "/media/li-auto-i6-2025-precio-ficha-tecnica-oficial.webp",
-    "heroAlt": "Li Auto i6, SUV eléctrico que llegará a Europa como Li 6",
+    "heroSrc": "/media/li-auto-i6-2025-precio-ficha-tecnica-hero.webp",
+    "heroAlt": "Li Auto i6 circulando por una carretera de costa al atardecer",
     "keywords": [
       "Li Auto i6",
       "Li Auto i6 precio",
@@ -33431,8 +32920,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/livan-maple-60s-2024-precio-ficha-tecnica-hunt1.webp",
+    "heroAlt": "Livan Maple 60S (foto: Quzhouliulian, Wikimedia Commons)",
     "keywords": [
       "Livan Maple 60S",
       "Maple 60S eléctrico",
@@ -43648,8 +43137,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Modelos desconocidos",
     "date": "2026-10-09",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/hongqi-g919-hero.webp",
+    "heroAlt": "Todoterreno de lujo chino con enorme parrilla cromada vertical y franja roja en el capó en dunas del desierto al atardecer",
     "keywords": [
       "Hongqi G919",
       "G919 precio",
@@ -43911,8 +43400,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-07",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/renault-e-space-concept-paris-2026-hero.webp",
+    "heroAlt": "Concept car monovolumen eléctrico futurista en el escenario del Salón de París con focos azules",
     "keywords": [
       "Renault E-Space",
       "E-Space Concept",
@@ -43965,8 +43454,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-08",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/ue-bruselas-cuotas-hibridos-chinos-hero.webp",
+    "heroAlt": "Buque portacoches descargando SUVs en un puerto europeo al atardecer, imagen editorial",
     "keywords": [
       "aranceles híbridos chinos",
       "UE cuotas coches chinos",
@@ -44001,8 +43490,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-08",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/jaguar-type-01-electrico-1030-cv-hero.webp",
+    "heroAlt": "Gran turismo eléctrico de lujo color champán en una avenida de Nueva York de noche, imagen editorial",
     "keywords": [
       "Jaguar Type 01 precio",
       "Jaguar Type 01 autonomía",
@@ -45391,24 +44880,21 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "honda-pcx125-2025-ficha-tecnica-precio",
-    "title": "Honda PCX125 2025: precio y ficha técnica",
-    "excerpt": "La Honda PCX125 2025 desde 3.199 €: 12,5 CV, 98 km/h, 2,1 l/100 km, ficha técnica, etiqueta DGT y vídeo.",
+    "title": "PCX125 2025: 3.499 €, 12,3 CV, 385 km y versión DX nueva",
+    "excerpt": "La Honda PCX125 2025 desde 3.499 €: motor eSP+ de 12,3 CV, 385 km de autonomía y versión DX con pantalla TFT y RoadSync. Precio, ficha y opinión.",
     "category": "Novedades Motor",
-    "date": "2026-10-05",
+    "date": "2026-11-05",
     "locale": "all",
     "heroSrc": "/media/motos/honda-pcx125-2025-ficha-tecnica-precio-1.webp",
     "heroAlt": "Honda PCX125 2025 azul en tres cuartos",
     "keywords": [
-      "honda pcx125 precio",
+      "honda pcx125 2025 precio",
       "pcx125 2025 ficha técnica",
-      "honda pcx125 opiniones",
-      "scooter 125 barato 2025 comparativa",
-      "pcx125 vs nmax 125",
-      "honda pcx125 12 cv precio españa",
-      "scooter 125 consumo bajo",
-      "pcx125 prueba"
+      "honda pcx125 dx precio",
+      "pcx125 2025 opiniones",
+      "scooter 125 honda 2025"
     ],
-    "readTime": 2
+    "readTime": 11
   },
   {
     "slug": "honda-vision-110-2025-ficha-tecnica-precio",
@@ -48246,7 +47732,7 @@ export const BLOG_LITE: BlogLitePost[] = [
       "xsr900 gp kit racer",
       "sport heritage yamaha"
     ],
-    "readTime": 3
+    "readTime": 4
   },
   {
     "slug": "kawasaki-z900-se-2025-ficha-tecnica-precio",
@@ -50578,8 +50064,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-07",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/motos/ktm-990-duke-2025-ficha-tecnica-precio-hero.webp",
+    "heroAlt": "KTM 990 Duke 2025 con faro de escalpelo",
     "keywords": [
       "ktm 990 duke 2025 precio",
       "990 duke 2025 ficha técnica",
@@ -50725,8 +50211,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-07",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/motos/ktm-990-duke-r-2026-ficha-tecnica-precio-hero.webp",
+    "heroAlt": "KTM 990 Duke R 2026 en curvas",
     "keywords": [
       "ktm 990 duke r 2026 precio",
       "990 duke r ficha técnica",
@@ -50746,8 +50232,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-07",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/motos/ktm-390-duke-2026-ficha-tecnica-precio-hero.webp",
+    "heroAlt": "KTM 390 Duke 2026 naranja en carretera",
     "keywords": [
       "ktm 390 duke 2026 precio",
       "390 duke 2026 ficha técnica",
@@ -52600,8 +52086,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/keeway-vieste-300-xdv-2024-ficha-tecnica-precio-1.webp",
+    "heroAlt": "Keeway Vieste 300 XDV 2024 en color gris, vista tres cuartos del scooter adventure",
     "keywords": [
       "keeway vieste 300 precio",
       "vieste 300 xdv 2024 ficha",
@@ -53250,8 +52736,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/motos/harley-davidson-low-rider-s-2025-ficha-tecnica-precio-1.webp",
+    "heroAlt": "Harley-Davidson Low Rider S negra en carretera de montaña",
     "keywords": [
       "harley davidson low rider s 2025 precio",
       "low rider s ficha técnica",
@@ -55532,8 +55018,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/trs-one-r-250-2025-ficha-tecnica-precio-1.webp",
+    "heroAlt": "TRS One R 250 2025 en una trialera",
     "keywords": [
       "trs one r 250 2025 precio",
       "trs one r 250 ficha técnica",
@@ -55574,8 +55060,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/trs-xtrack-250-2025-ficha-tecnica-precio-1.webp",
+    "heroAlt": "TRS Xtrack 250 2025 de excursión por pistas",
     "keywords": [
       "trs xtrack 250 2025 precio",
       "trs xtrack ficha técnica",
@@ -55595,8 +55081,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/trs-one-r-electric-start-300-2025-ficha-tecnica-precio-1.webp",
+    "heroAlt": "TRS One R Electric Start 300 2025 en zona de trial",
     "keywords": [
       "trs one r arranque eléctrico precio",
       "trs electric start 300",
@@ -55616,8 +55102,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/vertigo-nitro-rs3-300-2026-ficha-tecnica-precio-1.webp",
+    "heroAlt": "Vertigo Nitro RS3 300 2026 en una zona técnica",
     "keywords": [
       "vertigo nitro rs3 300 2026 precio",
       "vertigo nitro ficha técnica",
@@ -55637,8 +55123,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/vertigo-nitro-rs3-250-2026-ficha-tecnica-precio-1.webp",
+    "heroAlt": "Vertigo Nitro RS3 250 2026 en trial",
     "keywords": [
       "vertigo nitro rs3 250 2026 precio",
       "vertigo nitro 250 ficha",
@@ -55658,8 +55144,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/vertigo-combat-camo-300-2025-ficha-tecnica-precio-1.webp",
+    "heroAlt": "Vertigo Combat Camo 300 2025 en acción",
     "keywords": [
       "vertigo combat camo 300 precio",
       "vertigo combat ficha técnica",
@@ -55679,8 +55165,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/vertigo-nitro-dl12-300-2026-ficha-tecnica-precio-1.webp",
+    "heroAlt": "Vertigo Nitro DL12 300 2026 en zona extrema",
     "keywords": [
       "vertigo nitro dl12 300 precio",
       "dougie lampkin vertigo",
@@ -56006,7 +55492,7 @@ export const BLOG_LITE: BlogLitePost[] = [
       "adv350 vs forza 350",
       "scooter 350 honda"
     ],
-    "readTime": 2
+    "readTime": 3
   },
   {
     "slug": "honda-rebel-1100-2025-ficha-tecnica-precio",
@@ -57044,8 +56530,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/ktm-1390-super-duke-gt-2025-ficha-tecnica-precio-1.webp",
+    "heroAlt": "KTM 1390 Super Duke GT 2025 naranja en autopista",
     "keywords": [
       "ktm 1390 super duke gt 2025",
       "ktm 1390 super duke gt ficha técnica",
@@ -66593,8 +66079,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/smartgyro-rockway-gt-1.webp",
+    "heroAlt": "Smartgyro Rockway GT en ciudad",
     "keywords": [
       "smartgyro rockway gt precio",
       "rockway gt ficha técnica",
@@ -66614,8 +66100,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/smartgyro-rockway-gt-dual-1.webp",
+    "heroAlt": "Smartgyro Rockway GT Dual en ruta",
     "keywords": [
       "smartgyro rockway gt dual",
       "rockway gt dual precio",
@@ -67076,8 +66562,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/vsett-8-plus-oficial.webp",
+    "heroAlt": "Vsett 8 Plus (foto: Vsett Shop Europe (foto de producto del distribuidor))",
     "keywords": [
       "vsett 8 plus",
       "vsett 8+ ficha técnica",
@@ -67097,8 +66583,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/vsett-9-oficial.webp",
+    "heroAlt": "Vsett 9 (foto: Vsett Shop Europe (foto de producto del distribuidor))",
     "keywords": [
       "vsett 9",
       "vsett 9 ficha técnica",
@@ -67139,8 +66625,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/vsett-10-plus-apex-oficial.webp",
+    "heroAlt": "Vsett 10+ Apex (foto: Vsett Shop Europe (foto de producto del distribuidor))",
     "keywords": [
       "vsett 10 plus apex",
       "vsett 10+ apex ficha",
@@ -67160,8 +66646,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/vsett-10-plus-r-1.webp",
+    "heroAlt": "Vsett 10+ R en ruta larga",
     "keywords": [
       "vsett 10 plus r",
       "vsett 10+ r ficha",
@@ -67202,8 +66688,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/vsett-11-plus-oficial.webp",
+    "heroAlt": "Vsett 11+ (foto: Vsett (foto de producto del distribuidor))",
     "keywords": [
       "vsett 11 plus",
       "vsett 11+ ficha",
@@ -67223,8 +66709,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/vsett-11-plus-super-72-1.webp",
+    "heroAlt": "Vsett 11+ Super 72V, el más extremo",
     "keywords": [
       "vsett 11 super 72v",
       "vsett 11+ super 72v precio",
@@ -67497,8 +66983,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/teverun-blade-q-1.webp",
+    "heroAlt": "Teverun Blade Q, vista lateral del patinete compacto",
     "keywords": [
       "teverun blade q",
       "teverun blade q precio",
@@ -67842,8 +67328,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/iscooter-i8-oficial.webp",
+    "heroAlt": "iScooter i8 (foto: iScooter (foto de producto oficial))",
     "keywords": [
       "iscooter i8",
       "iscooter i8 precio",
@@ -70041,8 +69527,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/hiley-tiger-10-pro-oficial.webp",
+    "heroAlt": "Hiley Tiger 10 Pro (foto: Hiley Rider (foto de producto oficial))",
     "keywords": [
       "hiley tiger 10 pro",
       "tiger 10 pro ficha",
@@ -71035,8 +70521,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/pure-air-6-ultra-oficial.webp",
+    "heroAlt": "Pure Air 6 Ultra (foto: Pure Electric (foto de producto oficial))",
     "keywords": [
       "pure air 6 ultra precio",
       "pure air 6 ultra ficha técnica",
@@ -72390,8 +71876,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/gotrax-g-pro-oficial.webp",
+    "heroAlt": "Gotrax G Pro (foto: GOTRAX (foto de producto oficial))",
     "keywords": [
       "Gotrax G Pro",
       "patinete 3 ruedas",
@@ -72599,8 +72085,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/patinetes/zero-9-oficial.webp",
+    "heroAlt": "Zero 9 (foto: Zero Electric Scooter (foto de producto oficial))",
     "keywords": [
       "Zero 9",
       "patinete 624Wh",
@@ -73686,8 +73172,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/porsche-panamera-4-e-hybrid-2026-precio-ficha-tecnica-hero.webp",
+    "heroAlt": "Porsche Panamera 4 E-Hybrid 2026 cargando",
     "keywords": [
       "porsche panamera 4 e-hybrid",
       "precio panamera híbrido",
@@ -73724,8 +73210,8 @@ export const BLOG_LITE: BlogLitePost[] = [
     "category": "Novedades Motor",
     "date": "2026-10-05",
     "locale": "all",
-    "heroSrc": "",
-    "heroAlt": "",
+    "heroSrc": "/media/porsche-macan-4-electric-2026-precio-ficha-tecnica-hero.webp",
+    "heroAlt": "Porsche Macan 4 Electric 2026 en carretera",
     "keywords": [
       "porsche macan 4 electric",
       "precio macan eléctrico",
@@ -73905,7 +73391,7 @@ export const BLOG_LITE: BlogLitePost[] = [
       "XSR900 A2",
       "moto retro Yamaha"
     ],
-    "readTime": 5
+    "readTime": 6
   },
   {
     "slug": "honda-forza-350-2024-ficha-tecnica-precio",
@@ -73923,7 +73409,7 @@ export const BLOG_LITE: BlogLitePost[] = [
       "scooter 350 Honda",
       "Forza 350 vs XMAX 300"
     ],
-    "readTime": 4
+    "readTime": 5
   },
   {
     "slug": "yamaha-yzf-r1-2024-ficha-tecnica-precio",
@@ -73961,7 +73447,7 @@ export const BLOG_LITE: BlogLitePost[] = [
       "ADV350 vs Forza 350",
       "scooter aventura"
     ],
-    "readTime": 4
+    "readTime": 5
   },
   {
     "slug": "honda-cbr650r-2024-ficha-tecnica-precio",
@@ -73980,7 +73466,7 @@ export const BLOG_LITE: BlogLitePost[] = [
       "deportiva A2 95 CV",
       "CBR650R vs R7"
     ],
-    "readTime": 4
+    "readTime": 5
   },
   {
     "slug": "yamaha-mt-10-2024-ficha-tecnica-precio",
@@ -74130,7 +73616,7 @@ export const BLOG_LITE: BlogLitePost[] = [
       "sport touring Yamaha",
       "Tracer 9 120 CV"
     ],
-    "readTime": 5
+    "readTime": 6
   },
   {
     "slug": "yamaha-mt-09-2024-ficha-tecnica-precio",
@@ -74324,7 +73810,7 @@ export const BLOG_LITE: BlogLitePost[] = [
   },
   {
     "slug": "can-am-pulse-ficha-tecnica-precio",
-    "title": "Can-Am Pulse: 47 CV eléctricos por 13.199 €",
+    "title": "Can-Am Pulse: análisis y opinión honesta",
     "excerpt": "Can-Am Pulse: la naked eléctrica canadiense con 47 CV, 160 km de autonomía y 3,8 s de 0 a 100, desde 13.199 €. Análisis completo.",
     "category": "Novedades Motor",
     "date": "2026-10-17",
@@ -78603,6 +78089,996 @@ export const BLOG_LITE: BlogLitePost[] = [
       "renault austral 2024 ficha",
       "austral 158 cv",
       "suv medio híbrido ligero"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "adria-twin-600-spb-2026-precio-ficha-tecnica",
+    "title": "Adria Twin 600 SPB 2026: cama transversal y baño giratorio en 6 metros",
+    "excerpt": "Cama transversal fija de 196 x 145 cm, baño usable y 3.500 kg de MMA para el carnet B: la Twin 600 SPB 2026 resume la camper de pareja de Adria en 5,99 m. Su tarifa española no consta publicada.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/adria-twin-600-spb-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Adria Twin 600 SPB, vista exterior de la camper",
+    "keywords": [
+      "Adria Twin 600 SPB",
+      "Twin 600 SPB precio",
+      "Adria Twin ficha técnica",
+      "camper 6 metros carnet B",
+      "Adria Twin SPB opiniones"
+    ],
+    "readTime": 4
+  },
+  {
+    "slug": "possl-summit-600-2026-precio-ficha-tecnica",
+    "title": "Pössl Summit 600 2026: la camper alemana de 6 metros para dos",
+    "excerpt": "Baño giratorio Schwenkbad, cama transversal para dos y 3.500 kg de MMA: la Summit 600 2026 es la camper alemana de Pössl en 5,99 m sobre Jumper 2.2 de 140 CV. No consta precio oficial español.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/possl-summit-600-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Pössl Summit 600, vista exterior",
+    "keywords": [
+      "Pössl Summit 600",
+      "Summit 600 precio",
+      "Pössl ficha técnica",
+      "camper alemana 6 metros",
+      "Pössl Summit opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "roller-team-livingstone-5-2026-precio-ficha-tecnica",
+    "title": "Roller Team Livingstone 5 2026: cuatro camas en 5,99 metros",
+    "excerpt": "La litera doble trasera da cuatro camas en 5,99 m: la Livingstone 5 2026 monta Jumper 2.2 de 140 CV, Combi 4 diésel y frigorífico de 84 l, con 3.500 kg de MMA para el carnet B. No consta tarifa oficia",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/roller-team-livingstone-5-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Roller Team Livingstone 5, vista exterior",
+    "keywords": [
+      "Roller Team Livingstone 5",
+      "Livingstone 5 precio",
+      "Roller Team ficha técnica",
+      "camper 4 plazas 6 metros",
+      "Livingstone 5 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "camperiz-dacia-dokker-2026-precio-ficha-tecnica",
+    "title": "Camperiz Dacia Dokker: la camper low-cost con módulos extraíbles",
+    "excerpt": "Módulos laterales que entran y salen, 5 plazas homologadas como turismo y base descatalogada: la Dokker de Camperiz (4,36 m) es la camper low-cost original. Isotherm de 30 l y acumulador AGM de 95 Ah;",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/camperiz-dacia-dokker-2026-precio-ficha-tecnica.webp",
+    "heroAlt": "Camperiz Dacia Dokker, exterior de la furgoneta camperizada",
+    "keywords": [
+      "Camperiz Dacia Dokker",
+      "Dokker camper precio",
+      "camperización Dokker",
+      "camper low cost",
+      "Camperiz opiniones"
+    ],
+    "readTime": 4
+  },
+  {
+    "slug": "camperiz-peugeot-rifter-2026-precio-ficha-tecnica",
+    "title": "Camperiz Peugeot Rifter: camper el finde, coche familiar entre semana",
+    "excerpt": "La Rifter de 4,40 m se vuelve camper sin perder las 5 plazas de turismo: electricidad Victron con carga reforzada, 170 l de almacenaje y frigorífico de compresor de 15 l. El precio de la conversión no",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/camperiz-peugeot-rifter-2026-precio-ficha-tecnica.webp",
+    "heroAlt": "Camperiz Peugeot Rifter, exterior",
+    "keywords": [
+      "Camperiz Peugeot Rifter",
+      "Rifter camper precio",
+      "camperización Rifter",
+      "camper 5 plazas",
+      "Camperiz Rifter opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "renault-kangoo-camper-2026-precio-ficha-tecnica",
+    "title": "Renault Kangoo camper 2026: kits de cama sin homologación en 4,49 m",
+    "excerpt": "La Renault Kangoo camper 2026 parte de la Kangoo diésel de 115 CV y 4,49 m: kits de cama que no exigen homologación, maletero diáfano para camperizar y 5 plazas con etiqueta C. La reforma integral, en",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/renault-kangoo-camper-2026-precio-ficha-tecnica.webp",
+    "heroAlt": "Renault Kangoo camper, exterior",
+    "keywords": [
+      "Renault Kangoo camper",
+      "Kangoo camperizada precio",
+      "kit cama Kangoo",
+      "camperizar Kangoo homologación",
+      "Kangoo camper opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "peugeot-traveller-camper-2026-precio-ficha-tecnica",
+    "title": "Peugeot Traveller camper 2026: techo elevable y menos de 2 metros de alto",
+    "excerpt": "Camperizada por Tinkervan, carrocero oficial de Peugeot, la Traveller camper 2026 mide 4,98 m y menos de 2 m de alto para entrar en cualquier parking, con módulos extraíbles y techo elevable opcional ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/peugeot-traveller-camper-2026-precio-ficha-tecnica.webp",
+    "heroAlt": "Peugeot Traveller camper, exterior",
+    "keywords": [
+      "Peugeot Traveller camper",
+      "Traveller camperizada precio",
+      "Tinkervan Traveller",
+      "camper techo elevable",
+      "Traveller camper opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "benelli-tornado-400-2025-ficha-tecnica-precio",
+    "title": "Benelli Tornado 400 2025: la deportiva A2 del basculante monobrazo",
+    "excerpt": "La Benelli Tornado 400 2025 es una deportiva A2 de 172 kg con basculante monobrazo, horquilla invertida de 37 mm y TFT de 5 pulgadas. Benelli maneja dos motores según mercado: 399 cc con 43,5 CV y 449",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/benelli-tornado-400-2025-ficha-tecnica-precio-1.webp",
+    "heroAlt": "Benelli Tornado 400, vista lateral de la deportiva",
+    "keywords": [
+      "Benelli Tornado 400",
+      "Tornado 400 precio",
+      "Benelli Tornado ficha técnica",
+      "deportiva A2",
+      "Tornado 400 opiniones"
+    ],
+    "readTime": 4
+  },
+  {
+    "slug": "sherco-st-300-2024-ficha-tecnica-precio",
+    "title": "Sherco ST 300 2024: trial de competición de 68 kg por 8.500 €",
+    "excerpt": "La Sherco ST 300 2024 es una trial de competición de 68 kg con un 2T de 294 cc de origen mundialista, amortiguador Reiger y horquilla Tech de 39 mm. Cuesta 8.500 € y está pensada para zonas de trial, ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/motos/sherco-st-300-2024-ficha-tecnica-precio.webp",
+    "heroAlt": "Sherco ST 300, moto de trial",
+    "keywords": [
+      "Sherco ST 300",
+      "ST 300 precio",
+      "Sherco trial ficha técnica",
+      "moto trial 300",
+      "Sherco ST opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "woxter-smartgyro-xtreme-pro",
+    "title": "Woxter SmartGyro Xtreme Pro: el patinete descatalogado y su certificado DGT",
+    "excerpt": "Descatalogado y de acceso: el Xtreme Pro de Woxter SmartGyro pesa 15,1 kg, corre a 25 km/h y declara 25 km de autonomía (17 km reales según la ficha), con batería de 360 Wh y freno de disco. Su ficha ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/patinetes/woxter-smartgyro-xtreme-pro.webp",
+    "heroAlt": "Woxter SmartGyro Xtreme Pro, patinete eléctrico urbano",
+    "keywords": [
+      "Woxter SmartGyro Xtreme Pro",
+      "Xtreme Pro patinete precio",
+      "SmartGyro certificado DGT",
+      "patinete VMP homologado",
+      "Xtreme Pro opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "adria-matrix-plus-670-sl-2026-precio-ficha-tecnica",
+    "title": "Adria Matrix Plus 670 SL 2026: seis camas y doble suelo en 7,48 m",
+    "excerpt": "Seis plazas de noche en 7,48 m: la Matrix Plus 670 SL combina gemelas traseras, basculante eléctrica y doble suelo calefactado, con el Ducato de 140 CV y permiso B. Bélgica publica tarifa desde 92.490",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/adria-matrix-plus-670-sl-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Adria Matrix Plus 670 SL, vista exterior de la perfilada",
+    "keywords": [
+      "Adria Matrix Plus 670 SL",
+      "Matrix 670 SL precio",
+      "Adria Matrix ficha técnica",
+      "perfilada 6 plazas dormir",
+      "Matrix Plus opiniones"
+    ],
+    "readTime": 4
+  },
+  {
+    "slug": "adria-supersonic-780-sl-2026-precio-ficha-tecnica",
+    "title": "Adria Supersonic 780 SL 2026: la integral premiada sobre Sprinter",
+    "excerpt": "La Supersonic 780 SL, integral de 7,80 m sobre Mercedes Sprinter de 150 CV, llega avalada por dos Golden Motorhome, un Red Dot y el German Design Award. Gemelas de 198 x 81 cm y baño tipo spa con cale",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/adria-supersonic-780-sl-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Adria Supersonic 780 SL, vista exterior de la integral",
+    "keywords": [
+      "Adria Supersonic 780 SL",
+      "Supersonic 780 precio",
+      "Adria Supersonic ficha técnica",
+      "integral Mercedes Sprinter",
+      "Supersonic opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "autostar-passion-p-730-lc-2026-precio-ficha-tecnica",
+    "title": "Autostar Passion P730LC Lift: cama central XXL con garaje regulable",
+    "excerpt": "Cama central de 150 x 198 cm con somier regulable en 25 cm, salón para seis comensales y garaje apto para bicicletas: la Passion P730LC Lift es una perfilada de 7,39 m hoy descatalogada. Su precio de ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/autostar-passion-p-730-lc-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Autostar Passion P730LC Lift, vista exterior",
+    "keywords": [
+      "Autostar Passion P730LC",
+      "P730LC Lift precio",
+      "Autostar ficha técnica",
+      "perfilada cama central",
+      "Autostar Passion opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "benimar-mileo-263-2026-precio-ficha-tecnica",
+    "title": "Benimar Mileo 263 2026: camas gemelas y calefacción de gasoil",
+    "excerpt": "La Mileo 263, de 7,39 m sobre Ducato de 140 CV, incorpora cama eléctrica de techo y Truma Combi de gasoil de 4.000 W, y sus gemelas traseras se unen formando una doble de 170 x 210 cm. Benimar no publ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/benimar-mileo-263-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Benimar Mileo 263, vista exterior de la perfilada",
+    "keywords": [
+      "Benimar Mileo 263",
+      "Mileo 263 precio",
+      "Benimar Mileo ficha técnica",
+      "perfilada camas gemelas",
+      "Mileo 263 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "burstner-lineo-t-690-g-2026-precio-ficha-tecnica",
+    "title": "Bürstner Lineo T 690 G 2026: perfilada estrecha sobre Ford Transit",
+    "excerpt": "Primera Bürstner sobre Ford Transit, la Lineo T 690 G mide apenas 2,20 m de ancho —con baño Vario para dos— y 6,99 m de largo, con gemelas traseras. Alemania publica PVP oficial de 69.210 €; España no",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/burstner-lineo-t-690-g-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Bürstner Lineo T 690 G, vista exterior",
+    "keywords": [
+      "Bürstner Lineo T 690 G",
+      "Lineo T 690 precio",
+      "Bürstner Lineo ficha técnica",
+      "perfilada Ford Transit",
+      "Lineo T opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "burstner-lyseo-td-744-2026-precio-ficha-tecnica",
+    "title": "Bürstner Lyseo TD 744 2026: el salón trasero que se vuelve dormitorio",
+    "excerpt": "La Lyseo TD 744 cambia el dormitorio fijo por un salón en L trasero: sobre él baja una basculante eléctrica de 199 x 140 cm y el doble suelo va calefactado. Duerme hasta a cinco en 7,36 m, con Ducato ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/burstner-lyseo-td-744-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Bürstner Lyseo TD 744, vista exterior de la perfilada",
+    "keywords": [
+      "Bürstner Lyseo TD 744",
+      "Lyseo TD 744 precio",
+      "Bürstner Lyseo ficha técnica",
+      "perfilada salón trasero",
+      "Lyseo TD opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "carado-a-361-pro-2026-precio-ficha-tecnica",
+    "title": "Carado A 361 PRO 2026: seis plazas de viaje en 6,61 metros",
+    "excerpt": "Capuchina de 6,61 m con seis plazas de viaje y seis camas: cama de alcoba de 210 x 160 cm, literas traseras y dinette convertible sobre Ducato de 140 CV. Su tarifa oficial parte de 65.499 € con acabad",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/carado-a-361-pro-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Carado A 361 PRO, vista exterior de la capuchina",
+    "keywords": [
+      "Carado A 361 PRO",
+      "A 361 PRO precio",
+      "Carado ficha técnica",
+      "capuchina 6 plazas",
+      "Carado A 361 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "carado-t-447-2026-precio-ficha-tecnica",
+    "title": "Carado T 447 2026: la perfilada de camas gemelas más asequible",
+    "excerpt": "Camas gemelas de 210 x 80 cm sobre garaje de doble acceso en 7,41 m: la T 447 monta Jumper de 140 CV, viaja con cuatro plazas y parte de 62.599 € en tarifa oficial, con respaldo del grupo Erwin Hymer.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/carado-t-447-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Carado T 447, vista exterior de la perfilada",
+    "keywords": [
+      "Carado T 447",
+      "T 447 precio",
+      "Carado T 447 ficha técnica",
+      "perfilada camas gemelas barata",
+      "Carado T 447 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "carthago-c2-tourer-i-145-rb-le-2026-precio-ficha-tecnica",
+    "title": "Carthago C2-tourer I 145 RB-LE 2026: integral estrecha de 2,17 m",
+    "excerpt": "Con solo 2,17 m de ancho, la C2-tourer I 145 RB-LE mete tecnología de liner en 7,21 m sobre Sprinter de 170 CV: camas longitudinales de 200/190 x 85 cm y doble suelo calefactado. Carthago no publica t",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/carthago-c2-tourer-i-145-rb-le-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Carthago C2-tourer I 145 RB-LE, vista exterior",
+    "keywords": [
+      "Carthago C2-tourer I 145",
+      "C2-tourer precio",
+      "Carthago ficha técnica",
+      "integral estrecha Sprinter",
+      "Carthago C2 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "challenger-287-2026-precio-ficha-tecnica",
+    "title": "Challenger 287 2026: camas gemelas en menos de siete metros",
+    "excerpt": "Challenger estrena en 2026 una perfilada de 6,99 m con gemelas de 90 x 195 y 90 x 199 cm sobre un gran garaje. El Ford Transit de 130 CV mueve cinco plazas de viaje; Francia publica precio oficial de ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/challenger-287-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Challenger 287, vista exterior de la perfilada",
+    "keywords": [
+      "Challenger 287",
+      "Challenger 287 precio",
+      "Challenger ficha técnica",
+      "perfilada camas gemelas 6,99",
+      "Challenger 287 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "challenger-380-2026-precio-ficha-tecnica",
+    "title": "Challenger 380 2026: salón XXL y seis camas para familias",
+    "excerpt": "La Challenger 380 reúne seis plazas nocturnas repartidas en 7,19 m gracias a su salón con banquetas enfrentadas, sus literas traseras modulables y la basculante eléctrica. La mueve un Ford Transit de ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/challenger-380-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Challenger 380, vista exterior de la perfilada",
+    "keywords": [
+      "Challenger 380",
+      "Challenger 380 precio",
+      "Challenger 380 ficha técnica",
+      "perfilada 6 plazas dormir",
+      "Challenger 380 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "chausson-640-first-line-2026-precio-ficha-tecnica",
+    "title": "Chausson 640 First Line 2026: baño trasero completo en 6,99 m",
+    "excerpt": "La 640 First Line duerme a cuatro en 6,99 m con Transit de 130 CV: baño trasero de ancho completo con ducha separada, salón Smart Lounge con ISOFIX y basculante de 160 x 190 cm. Parte de 65.490 €.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/chausson-640-first-line-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Chausson 640 First Line, vista exterior",
+    "keywords": [
+      "Chausson 640 First Line",
+      "Chausson 640 precio",
+      "Chausson ficha técnica",
+      "perfilada baño trasero",
+      "Chausson 640 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "chausson-650-first-line-2026-precio-ficha-tecnica",
+    "title": "Chausson 650 First Line 2026: camas gemelas en solo 6,39 m",
+    "excerpt": "Con 6,39 m, es la perfilada más compacta de la gama First Line: gemelas de 199 x 90 cm, frigorífico por compresor de 150 l y Transit de 130 CV con 385 Nm. Cuesta 66.490 € de referencia.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/chausson-650-first-line-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Chausson 650 First Line, vista exterior",
+    "keywords": [
+      "Chausson 650 First Line",
+      "Chausson 650 precio",
+      "Chausson 650 ficha técnica",
+      "perfilada compacta camas gemelas",
+      "Chausson 650 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "chausson-720-first-line-2026-precio-ficha-tecnica",
+    "title": "Chausson 720 First Line 2026: la familiar que duerme a seis",
+    "excerpt": "Única de su gama que duerme a seis, la 720 First Line suma en 7,19 m litera trasera, basculante eléctrica y cama de dinette, además de salón Smart Lounge con ISOFIX. La mueve un Transit de 130 CV y pa",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/chausson-720-first-line-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Chausson 720 First Line, vista exterior",
+    "keywords": [
+      "Chausson 720 First Line",
+      "Chausson 720 precio",
+      "Chausson 720 ficha técnica",
+      "perfilada 6 plazas dormir",
+      "Chausson 720 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "dethleffs-alpa-i-7820-2-2026-precio-ficha-tecnica",
+    "title": "Dethleffs Alpa I 7820-2 2026: integral de tres ejes y 5,4 toneladas",
+    "excerpt": "8,55 m, tres ejes y 5.400 kg de MMA: la Alpa I 7820-2 es la integral de gran turismo de Dethleffs, con Ducato Maxi AL-KO de 180 CV y automático de ocho velocidades para cuatro plazas. Su tarifa aleman",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/dethleffs-alpa-i-7820-2-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Dethleffs Alpa I 7820-2, vista exterior de la integral",
+    "keywords": [
+      "Dethleffs Alpa I 7820-2",
+      "Alpa 7820 precio",
+      "Dethleffs Alpa ficha técnica",
+      "integral tres ejes",
+      "Dethleffs Alpa opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "etrusco-t-6900-sb-2026-precio-ficha-tecnica",
+    "title": "Etrusco T 6900 SB 2026: camas separadas sin llegar a siete metros",
+    "excerpt": "Perfilada de 6,95 m con dos lechos individuales al fondo y bodega pasante: la T 6900 SB viaja con cuatro ocupantes y duerme hasta cinco con el abatible opcional. Tarifa alemana desde 68.999 €; en Espa",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/etrusco-t-6900-sb-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Etrusco T 6900 SB, vista exterior de la perfilada",
+    "keywords": [
+      "Etrusco T 6900 SB",
+      "T 6900 SB precio",
+      "Etrusco ficha técnica",
+      "perfilada camas gemelas",
+      "Etrusco T 6900 opiniones"
+    ],
+    "readTime": 4
+  },
+  {
+    "slug": "etrusco-van-5-9-db-2026-precio-ficha-tecnica",
+    "title": "Etrusco V 5.9 DB: la camper estrecha de 5,95 m y 950 kg de carga útil",
+    "excerpt": "Camper de apenas 2,14 m de ancho y 5,95 m de largo, con cama transversal, baño con ducha y 950 kg de carga útil declarada. La última tarifa localizada, de 2022, marca 54.100 €; el modelo está descatal",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/etrusco-van-5-9-db-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Etrusco V 5.9 DB, exterior de la camper",
+    "keywords": [
+      "Etrusco V 5.9 DB",
+      "V 5.9 DB precio",
+      "Etrusco camper ficha",
+      "camper 5,95 metros",
+      "Etrusco van opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "euramobil-activa-one-650-hs-2026-precio-ficha-tecnica",
+    "title": "Eura Mobil Activa One 650 HS 2026: capuchina de invierno con doble suelo",
+    "excerpt": "Capuchina de 6,50 m con doble suelo calefactado de 37 cm, cama de alcoba y salón trasero en U. Viajan y duermen cuatro personas con el permiso B; un concesionario alemán sitúa la entrada en unos 80.50",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/euramobil-activa-one-650-hs-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Eura Mobil Activa One 650 HS, vista exterior",
+    "keywords": [
+      "Eura Mobil Activa One 650 HS",
+      "Activa One precio",
+      "Eura Mobil ficha técnica",
+      "capuchina invierno",
+      "Activa One opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "euramobil-contura-766-eb-2026-precio-ficha-tecnica",
+    "title": "Eura Mobil Contura 766 EB 2026: perfilada premium sobre Sprinter",
+    "excerpt": "Con base Mercedes Sprinter de 170 CV, esta perfilada de 7,84 m suma camas individuales y doble suelo calefactado. Sus 4.500 kg de MMA exigen carnet C1; Eura Mobil no publica tarifa para España.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/euramobil-contura-766-eb-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Eura Mobil Contura 766 EB, vista exterior",
+    "keywords": [
+      "Eura Mobil Contura 766 EB",
+      "Contura 766 precio",
+      "Eura Mobil Contura ficha",
+      "perfilada Mercedes Sprinter",
+      "Contura opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "giottiline-compact-cx60-2026-precio-ficha-tecnica",
+    "title": "Giottiline Compact CX60 2026: célula de perfilada en 5,99 metros",
+    "excerpt": "Con 5,99 m y cama transversal fija sobre garaje, esta perfilada compacta duerme a tres personas y mide 2,15 m de ancho. El listino oficial italiano parte de 71.400 €; España carece de PVP publicado.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/giottiline-compact-cx60-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Giottiline Compact CX60, vista exterior",
+    "keywords": [
+      "Giottiline Compact CX60",
+      "CX60 precio",
+      "Giottiline ficha técnica",
+      "perfilada compacta 6 metros",
+      "Compact CX60 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "giottiline-therry-34-2026-precio-ficha-tecnica",
+    "title": "Giottiline Therry T34 2026: cama central en menos de siete metros",
+    "excerpt": "Cama central posterior de 188 x 150 cm y baño en dos ambientes separados definen a esta perfilada de 6,99 m. Monta un Boxer de 130 CV; la marca no publica tarifa oficial para España.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/giottiline-therry-34-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Giottiline Therry T34, vista exterior",
+    "keywords": [
+      "Giottiline Therry T34",
+      "Therry T34 precio",
+      "Giottiline Therry ficha",
+      "perfilada cama central",
+      "Therry 34 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "giottiline-toscan-69gc-2026-precio-ficha-tecnica",
+    "title": "Giottiline Toscan 69GC 2026: gemelas y baño pasante en 6,99 m",
+    "excerpt": "Perfilada de 6,99 m con camas gemelas unificables, dinette en L para cinco y garaje apto para scooter. Motor 2.2 de 140 CV y tarifa italiana desde 71.400 €; sin PVP español.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/giottiline-toscan-69gc-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Giottiline Toscan 69GC, vista exterior",
+    "keywords": [
+      "Giottiline Toscan 69GC",
+      "Toscan 69GC precio",
+      "Giottiline Toscan ficha",
+      "perfilada 6,99 metros",
+      "Toscan 69GC opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "hymer-b-class-masterline-i-780-2026-precio-ficha-tecnica",
+    "title": "Hymer B-Class MasterLine I 780 2026: integral premium desde 166.700 €",
+    "excerpt": "Integral de 7,89 m sobre Sprinter de 150 CV con chasis SLC, calefacción ALDE y cuatro camas reales. Tarifa oficial española desde 166.700 € para la gama I.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/hymer-b-class-masterline-i-780-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Hymer B-Class MasterLine I 780, vista exterior",
+    "keywords": [
+      "Hymer B-Class MasterLine I 780",
+      "MasterLine I 780 precio",
+      "Hymer ficha técnica",
+      "integral premium Mercedes",
+      "Hymer I 780 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "knaus-sky-ti-650-mf-2026-precio-ficha-tecnica",
+    "title": "Knaus Sky TI 650 MF 2026: cama francesa y salón ancho en 6,95 m",
+    "excerpt": "Perfilada ancha de 6,95 m con cama francesa trasera, basculante para la tercera plaza y Ducato de 120 CV. Tarifa alemana desde 81.000 €; sin PVP español publicado.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/knaus-sky-ti-650-mf-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Knaus Sky TI 650 MF, vista exterior",
+    "keywords": [
+      "Knaus Sky TI 650 MF",
+      "Sky TI 650 MF precio",
+      "Knaus ficha técnica",
+      "perfilada cama francesa",
+      "Sky TI opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "knaus-van-ti-650-meg-2026-precio-ficha-tecnica",
+    "title": "Knaus Van TI 650 MEG 2026: estrecha por fuera, completa por dentro",
+    "excerpt": "Perfilada estrecha de 6,96 m y 2,20 m de ancho con camas gemelas, garaje calefactado y Truma Combi 6D de gasóleo. Unidad Vansation documentada en 77.890 € en Alemania; sin PVP español.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/knaus-van-ti-650-meg-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Knaus Van TI 650 MEG, vista exterior",
+    "keywords": [
+      "Knaus Van TI 650 MEG",
+      "Van TI 650 MEG precio",
+      "Knaus Van TI ficha",
+      "perfilada estrecha",
+      "Vansation opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "laika-kosmo-h-1409-2026-precio-ficha-tecnica",
+    "title": "Laika Kosmo H 1409 2026: integral de diseño con chasis Heavy",
+    "excerpt": "Integral de 7,40 m con frontal monobloque, camas gemelas y basculante para cuatro plazas de noche. Ducato de 140 CV y precio de catálogo francés de 99.415 €; sin PVP español.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/laika-kosmo-h-1409-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Laika Kosmo H 1409, vista exterior",
+    "keywords": [
+      "Laika Kosmo H 1409",
+      "Kosmo H 1409 precio",
+      "Laika ficha técnica",
+      "integral 7,40 metros",
+      "Kosmo H opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "mclouis-mc4-slim-337-2026-precio-ficha-tecnica",
+    "title": "McLouis Mc4 Slim 337 2026: perfilada urbana de 6,39 m sobre Transit",
+    "excerpt": "Basculante doble eléctrica, SYNC 4 de 12 pulgadas y solar de 200 W en una perfilada de 6,39 m y 2,15 m de ancho. La mueve un Transit de 130 CV; el listino italiano marca 64.750 €.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/mclouis-mc4-slim-337-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "McLouis Mc4 Slim 337, vista exterior",
+    "keywords": [
+      "McLouis Mc4 Slim 337",
+      "Mc4 Slim 337 precio",
+      "McLouis ficha técnica",
+      "perfilada estrecha Ford",
+      "Mc4 Slim opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "mobilvetta-kea-p-86-2026-precio-ficha-tecnica",
+    "title": "Mobilvetta Kea P 86 2026: gemelas grandes y frigo de 145 litros",
+    "excerpt": "Perfilada de 7,47 m con camas gemelas de hasta 205 x 80 cm, garaje amplio y frigorífico de 145 l. Motor 2.2 de 140 CV y listino italiano de 92.220 €.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/mobilvetta-kea-p-86-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Mobilvetta Kea P 86, vista exterior",
+    "keywords": [
+      "Mobilvetta Kea P 86",
+      "Kea P 86 precio",
+      "Mobilvetta ficha técnica",
+      "perfilada camas gemelas",
+      "Kea P 86 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "morelo-palace-88-lb-2026-precio-ficha-tecnica",
+    "title": "Morelo Palace 88 LB 2026: liner de 8,99 m desde 293.900 €",
+    "excerpt": "Integral liner de 8,99 m sobre Iveco Daily de 175 CV y 430 Nm, con camas longitudinales para dos y 1.810 kg de carga útil oficial. Tarifa alemana desde 293.900 €; plazas de viaje no publicadas.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/morelo-palace-88-lb-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Morelo Palace 88 LB, vista exterior",
+    "keywords": [
+      "Morelo Palace 88 LB",
+      "Palace 88 LB precio",
+      "Morelo ficha técnica",
+      "liner lujo Iveco Daily",
+      "Morelo Palace opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "niesmannbischoff-flair-920-2026-precio-ficha-tecnica",
+    "title": "Niesmann+Bischoff Flair 920 2026: liner premiado de 9,27 metros",
+    "excerpt": "Liner insignia de 9,27 m sobre Iveco Daily de 207 CV con tracción trasera, camas gemelas y calefacción Alde. La marca no publica tarifa; viajan dos ocupantes de serie.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/niesmannbischoff-flair-920-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Niesmann+Bischoff Flair 920, vista exterior",
+    "keywords": [
+      "Niesmann Bischoff Flair 920",
+      "Flair 920 precio",
+      "Niesmann ficha técnica",
+      "liner 9,27 metros",
+      "Flair 920 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "rapido-666f-2026-precio-ficha-tecnica",
+    "title": "Rapido 666F 2026: camas gemelas y edición 65 ans en 7,49 metros",
+    "excerpt": "Perfilada de 7,49 m con camas gemelas regulables, garaje calefactado y paquete 65 ans con litio y solar: la Rapido 666F 2026 viaja con cuatro plazas y carnet B. La marca no publica tarifa para España.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/rapido-666f-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Rapido 666F, vista exterior de la perfilada",
+    "keywords": [
+      "Rapido 666F",
+      "666F precio",
+      "Rapido 666F ficha técnica",
+      "perfilada camas gemelas",
+      "Rapido 65 ans opiniones"
+    ],
+    "readTime": 4
+  },
+  {
+    "slug": "rimor-sarus-12-plus-2026-precio-ficha-tecnica",
+    "title": "Rimor Sarus 12 Plus 2026: seis plazas en solo 6,42 metros",
+    "excerpt": "En 6,42 m, la Sarus 12 Plus 2026 homologa seis plazas de viaje y, con cama francesa trasera y basculante eléctrica, seis de pernocta. Un distribuidor oficial la anuncia desde 70.697 € sobre un Ducato ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/rimor-sarus-12-plus-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Rimor Sarus 12 Plus, vista exterior",
+    "keywords": [
+      "Rimor Sarus 12 Plus",
+      "Sarus 12 Plus precio",
+      "Rimor ficha técnica",
+      "autocaravana 6 plazas compacta",
+      "Sarus 12 Plus opiniones"
+    ],
+    "readTime": 4
+  },
+  {
+    "slug": "rimor-sarus-95-plus-2026-precio-ficha-tecnica",
+    "title": "Rimor Sarus 95 Plus 2026: gemelas traseras y basculante en 7,29 m",
+    "excerpt": "Cinco plazas en 7,29 m con gemelas traseras, basculante eléctrica y frigorífico de 140 litros: así se presenta la Sarus 95 Plus 2026. El Ducato 2.2 de 140 CV mueve esta Sarus de gemelas traseras y fri",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/rimor-sarus-95-plus-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Rimor Sarus 95 Plus, vista exterior",
+    "keywords": [
+      "Rimor Sarus 95 Plus",
+      "Sarus 95 Plus precio",
+      "Rimor Sarus ficha técnica",
+      "perfilada camas gemelas",
+      "Sarus 95 Plus opiniones"
+    ],
+    "readTime": 4
+  },
+  {
+    "slug": "roller-team-kronos-265-tl-2026-precio-ficha-tecnica",
+    "title": "Roller Team Kronos 265 TL 2026: cama isla de 190x150 en perfilada",
+    "excerpt": "Con un Ford Transit 2.0 de 165 CV y cambio automático, la Kronos 265 TL 2026 duerme a cinco en 7,45 m con carnet B: cama isla trasera de 190x150 cm y ducha separada. Unidad nueva en España por 71.000 ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/roller-team-kronos-265-tl-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Roller Team Kronos 265 TL, vista exterior",
+    "keywords": [
+      "Roller Team Kronos 265 TL",
+      "Kronos 265 TL precio",
+      "Roller Team ficha técnica",
+      "perfilada cama isla",
+      "Kronos 265 TL opiniones"
+    ],
+    "readTime": 4
+  },
+  {
+    "slug": "roller-team-zefiro-285-tl-2026-precio-ficha-tecnica",
+    "title": "Roller Team Zefiro 285 TL 2026: cinco plazas en 6,99 metros",
+    "excerpt": "La Zefiro 285 TL 2026 duerme a cinco en 6,99 m con gemelas traseras, garaje XL de 300 kg y baño vario. La marca no publica tarifa en España para esta Zefiro sostenida por un Ford 2.0 automático de 165",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/roller-team-zefiro-285-tl-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Roller Team Zefiro 285 TL, vista exterior",
+    "keywords": [
+      "Roller Team Zefiro 285 TL",
+      "Zefiro 285 TL precio",
+      "Roller Team Zefiro ficha técnica",
+      "perfilada 5 plazas 7 metros",
+      "Zefiro 285 TL opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "sunlight-t-67-2026-precio-ficha-tecnica",
+    "title": "Sunlight T 67 2026: la perfilada Adventure Edition de 7,37 m",
+    "excerpt": "Cuatro plazas en 7,37 m: la Sunlight T 67 2026 combina gemelas convertibles, cama abatible y paquete Adventure Edition con frigorífico de 156 litros. El Ducato 2.2 de 140 CV la mueve; Alemania publica",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/sunlight-t-67-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Sunlight T 67, vista exterior",
+    "keywords": [
+      "Sunlight T 67",
+      "T 67 precio",
+      "Sunlight ficha técnica",
+      "perfilada Adventure Edition",
+      "Sunlight T 67 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "xgo-dynamic-35-2026-precio-ficha-tecnica",
+    "title": "XGO Dynamic 35 2026: capuchina de seis plazas por 61.840 €",
+    "excerpt": "La capuchina XGO Dynamic 35 2026 homologa seis plazas de viaje y seis de noche en 6,99 m, con cama transversal fija y capuchina amplia. El listino oficial italiano de 61.840 € corresponde a una capuch",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/xgo-dynamic-35-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "XGO Dynamic 35, vista exterior de la capuchina",
+    "keywords": [
+      "XGO Dynamic 35",
+      "Dynamic 35 precio",
+      "XGO ficha técnica",
+      "capuchina 6 plazas",
+      "XGO Dynamic opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "xgo-dynamic-95-2026-precio-ficha-tecnica",
+    "title": "XGO Dynamic 95 2026: gemelas traseras en capuchina de 7,29 m",
+    "excerpt": "La Dynamic 95 2026 es la única capuchina XGO con gemelas traseras convertibles en doble de 1900x2200 y duerme a cinco en 7,29 m. Con gemelas traseras convertibles, su Ducato 2.2 rinde 140 CV; el listi",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/xgo-dynamic-95-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "XGO Dynamic 95, vista exterior",
+    "keywords": [
+      "XGO Dynamic 95",
+      "Dynamic 95 precio",
+      "XGO Dynamic ficha técnica",
+      "capuchina camas gemelas",
+      "XGO 95 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "burstner-campeo-c-600-2026-precio-ficha-tecnica",
+    "title": "Bürstner Campeo C 600 2026: techo elevable y cinco plazas en 5,99 m",
+    "excerpt": "La Campeo C 600 2026 pasa de dos a cinco plazas sin crecer de 5,99 m gracias a su techo elevable con cama de 209x143 cm y a la transversal trasera. Francia publica tarifa desde 61.480 € para esta camp",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/burstner-campeo-c-600-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Bürstner Campeo C 600, vista exterior",
+    "keywords": [
+      "Bürstner Campeo C 600",
+      "Campeo C 600 precio",
+      "Bürstner camper ficha técnica",
+      "camper techo elevable",
+      "Campeo C 600 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "dethleffs-globetrail-600-dr-performance-2026-precio-ficha-tecnica",
+    "title": "Dethleffs Globetrail 600 DR Performance 2026: base Crafter premium",
+    "excerpt": "La Globetrail Performance 600 DR 2026 es la camper rutera de Dethleffs en 5,98 m, con cama fija de 200x140 cm y un VW Crafter 2.0 TDI automático de 163 CV. Alemania publica tarifa de 86.499 €.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/dethleffs-globetrail-600-dr-performance-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Dethleffs Globetrail 600 DR Performance, vista exterior",
+    "keywords": [
+      "Dethleffs Globetrail 600 DR",
+      "Globetrail Performance precio",
+      "Dethleffs camper ficha técnica",
+      "camper VW Crafter",
+      "Globetrail 600 DR opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "etrusco-cv-600-sb-2026-precio-ficha-tecnica",
+    "title": "Etrusco CV 600 SB 2026: camas individuales de 191 cm en 5,99 m",
+    "excerpt": "La Etrusco CV 600 SB 2026 reinventa la camper de 5,99 m con dos camas individuales que llegan a 191 cm y somier abatible para bicis de pie. Su Ducato 2.2 de 140 CV mueve las dos camas individuales de ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/etrusco-cv-600-sb-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Etrusco CV 600 SB, vista exterior",
+    "keywords": [
+      "Etrusco CV 600 SB",
+      "CV 600 SB precio",
+      "Etrusco camper ficha técnica",
+      "camper camas individuales",
+      "Etrusco CV 600 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "knaus-boxstar-600-mq-2026-precio-ficha-tecnica",
+    "title": "Knaus BoxStar 600 MQ 2026: butacas TÜV y cocina de tres fuegos",
+    "excerpt": "Butacas traseras individuales homologadas, cocina de tres fuegos y Truma Combi 6 diésel: la BoxStar 600 MQ 2026 es la camper premium de Knaus en 5,99 m. UVP alemán documentado de 87.758 €.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/knaus-boxstar-600-mq-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Knaus BoxStar 600 MQ, vista exterior",
+    "keywords": [
+      "Knaus BoxStar 600 MQ",
+      "BoxStar 600 MQ precio",
+      "Knaus camper ficha técnica",
+      "camper premium 6 metros",
+      "BoxStar 600 MQ opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "possl-summit-shine-600-r-2026-precio-ficha-tecnica",
+    "title": "Pössl Summit Shine 600 R 2026: acabado Shine en menos de 6 metros",
+    "excerpt": "Cama transversal trasera, garaje modulable y acabado Shine con LED ambiental: la Summit Shine 600 R 2026 ofrece cuatro plazas de viaje en 5,99 m sobre base Stellantis de 140 CV. Sin precio oficial pub",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/possl-summit-shine-600-r-2026-precio-ficha-tecnica-oficial.webp",
+    "heroAlt": "Pössl Summit Shine 600 R, vista exterior",
+    "keywords": [
+      "Pössl Summit Shine 600 R",
+      "Summit Shine 600 R precio",
+      "Pössl camper ficha técnica",
+      "camper alemana 6 metros",
+      "Summit Shine opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "rapido-v62-2026-precio-ficha-tecnica",
+    "title": "Rapido V62 2026: cama a la francesa y baño grande en 6,36 m",
+    "excerpt": "Reintroducida en 2026 con edición 65 aniversario: la V62 combina cama a la francesa de 125x198 cm y baño trasero amplio en 6,36 m sobre Peugeot Boxer 2.2 de 140 CV. Sin precio publicado por modelo.",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/rapido-v62-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Rapido V62, vista exterior",
+    "keywords": [
+      "Rapido V62",
+      "V62 precio",
+      "Rapido camper ficha técnica",
+      "camper cama francesa",
+      "Rapido V62 opiniones"
+    ],
+    "readTime": 3
+  },
+  {
+    "slug": "sunlight-cliff-602-2026-precio-ficha-tecnica",
+    "title": "Sunlight Cliff 602 2026: gemelas y baño Vario en 5,99 metros",
+    "excerpt": "La Cliff 602 2026 reinventa la camper de Sunlight en 5,99 m con gemelas traseras, baño Vario y frigorífico de 156 litros. Con tarifa alemana desde 61.848,62 €, esta Cliff de baño Vario se apoya en el ",
+    "category": "Novedades Motor",
+    "date": "2026-12-01",
+    "locale": "all",
+    "heroSrc": "/media/sunlight-cliff-602-2026-precio-ficha-tecnica-ext.webp",
+    "heroAlt": "Sunlight Cliff 602, vista exterior",
+    "keywords": [
+      "Sunlight Cliff 602",
+      "Cliff 602 precio",
+      "Sunlight camper ficha técnica",
+      "camper camas gemelas",
+      "Cliff 602 opiniones"
     ],
     "readTime": 3
   },

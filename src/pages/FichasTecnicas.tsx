@@ -20,7 +20,6 @@ import {
   PATINETES_FICHAS,
   CAMPERS_FICHAS,
   AUTOCARAVANAS_FICHAS,
-  CARAVANAS_FICHAS,
   CONTEOS_FICHAS,
   type FichaRv,
   type TabFichas,
@@ -32,7 +31,6 @@ const FECHAS = FICHAS_FECHAS as Record<string, string>;
 const tsFicha = (id: string) => (FECHAS[id] ? Date.parse(FECHAS[id]) : 0);
 import type { MotoComparador } from "@/lib/comparador-motos-data.ts";
 import type { PatineteComparador } from "@/lib/comparador-patinetes-data.ts";
-import type { Caravana } from "@/lib/caravanas/tipos.ts";
 import type { Autocaravana } from "@/lib/autocaravanas-tipos.ts";
 import { normalizarEtiquetaDgt } from "@/components/EtiquetaDGT.tsx";
 
@@ -91,7 +89,7 @@ function etiquetaCanon(v: string | null | undefined): string | null {
 
 // ── Normalización: los cinco catálogos a una tarjeta común ────────────────────
 type FichaCard = {
-  kind: "coche" | "moto" | "patinete" | "autocaravana" | "camper" | "caravana";
+  kind: "coche" | "moto" | "patinete" | "autocaravana" | "camper";
   id: string;
   marca: string;
   modelo: string;
@@ -281,37 +279,6 @@ function autocaravanaACard(a: Autocaravana): FichaCard {
 // (El dedupe de ids repetidos —p. ej. buerstner-campeo-c-600, que viene en
 // dos arrays CAMPERS_*— se hace ahora en src/lib/fichas-categorias.ts, para
 // que contador = tarjetas reales.)
-function caravanaACard(a: Caravana): FichaCard {
-  return {
-    kind: "caravana",
-    id: a.id,
-    marca: marcaCanon(a.marca),
-    modelo: a.modelo,
-    nombreBusqueda: `${marcaCanon(a.marca)} ${a.modelo}`,
-    ruta: `/caravanas/${a.id}/`,
-    foto: a.imagenOficial || a.imagen || null,
-    fotoAlt: `${a.marca} ${a.modelo}`,
-    precio: a.precioDesde,
-    precioAprox: esPrecioAprox(a),
-    badge: "Caravana",
-    etiquetaDgt: null, // las caravanas no llevan etiqueta DGT (remolque sin motor)
-    specs: [
-      { v: fmtLargo(a.largoMm), l: "largo" },
-      { v: a.plazas != null ? String(a.plazas) : "—", l: "plazas dormir" },
-      { v: a.carnetNecesario ?? "—", l: "carnet" },
-    ],
-    detalles: [
-      { l: "MMA", v: fmtNum(a.mmaKg, "kg") },
-      { l: "Carga útil", v: fmtNum(a.cargaUtilKg ?? null, "kg") },
-      { l: "Peso", v: fmtNum(a.pesoKg, "kg") },
-      { l: "Ancho", v: fmtLargo(a.anchoMm) },
-      { l: "Alto", v: fmtLargo(a.altoMm) },
-    ],
-    autonomiaKm: null,
-    certificadoDgt: null,
-  };
-}
-
 const rvACard = (r: FichaRv, kind: "camper" | "autocaravana"): FichaCard =>
   r.origen === "coches"
     ? cocheACard(r.ficha, kind)
@@ -325,7 +292,6 @@ const TODAS: FichaCard[] = [
   ...PATINETES_FICHAS.map(patineteACard),
   ...AUTOCARAVANAS_FICHAS.map((r) => rvACard(r, "autocaravana")),
   ...CAMPERS_FICHAS.map((r) => rvACard(r, "camper")),
-  ...CARAVANAS_FICHAS.map(caravanaACard),
 ];
 
 type Tab = TabFichas;
@@ -335,7 +301,6 @@ const TABS: Array<{ id: Tab; label: string; plural: string }> = [
   { id: "patinete", label: "Patinetes", plural: "patinetes" },
   { id: "autocaravana", label: "Autocaravanas", plural: "autocaravanas" },
   { id: "camper", label: "Campers", plural: "campers" },
-  { id: "caravana", label: "Caravanas", plural: "caravanas" },
 ];
 // Solo se muestran las pestañas cuyo dataset real tiene fichas: el contador
 // sale de CONTEOS_FICHAS (calculado de los arrays de datos, nunca literales).
@@ -502,9 +467,9 @@ const jsonLd = {
     {
       "@type": "CollectionPage",
       "@id": "https://recurretumulta.online/fichas-tecnicas#pagina",
-      name: "Fichas técnicas de coches, motos, patinetes, autocaravanas, campers y caravanas 2026",
+      name: "Fichas técnicas de coches, motos, patinetes, autocaravanas y campers 2026",
       description:
-        "Índice de fichas técnicas con buscador y filtros: precio, potencia, autonomía y etiqueta DGT de cientos de modelos 2024-2026, entre coches, motos, patinetes, autocaravanas, campers y caravanas.",
+        "Índice de fichas técnicas con buscador y filtros: precio, potencia, autonomía y etiqueta DGT de cientos de modelos 2024-2026, entre coches, motos, patinetes, autocaravanas y campers.",
       url: "https://recurretumulta.online/fichas-tecnicas",
       inLanguage: "es-ES",
     },
@@ -529,9 +494,9 @@ const jsonLd = {
 
 export default function FichasTecnicasPage() {
   useSeo({
-    title: "Fichas técnicas: coches, motos, patinetes, autocaravanas, campers y caravanas",
+    title: "Fichas técnicas: coches, motos, patinetes, autocaravanas y campers",
     description:
-      "Todas las fichas técnicas en un solo lugar: coches, motos, patinetes, autocaravanas, campers y caravanas. Busca por marca y modelo, filtra por precio, autonomía y etiqueta DGT, y abre la ficha completa con datos verificados.",
+      "Todas las fichas técnicas en un solo lugar: coches, motos, patinetes, autocaravanas y campers. Busca por marca y modelo, filtra por precio, autonomía y etiqueta DGT, y abre la ficha completa con datos verificados.",
     canonical: "/fichas-tecnicas",
     schema: jsonLd,
   });
@@ -653,7 +618,12 @@ export default function FichasTecnicasPage() {
             {TODAS.length} fichas técnicas con datos verificados: precio, potencia, autonomía,
             etiqueta DGT y opiniones reales de propietarios. Busca por marca y modelo, filtra
             por lo que te importa y abre la ficha completa. Sin humo: si un dato no está
-            publicado por una fuente fiable, lo verás como «—» en vez de inventado.
+            publicado por una fuente fiable, lo verás como «—» en vez de inventado. ¿Prefieres
+            ir por fabricante?{" "}
+            <Link to="/explorar-por-marca/" className="font-semibold text-white underline underline-offset-2">
+              Explora las fichas por marca
+            </Link>
+            .
           </p>
           <p
             className="text-xs text-white/60 pt-1"
@@ -701,7 +671,7 @@ export default function FichasTecnicasPage() {
             type="search"
             value={q}
             onChange={(e) => { setQ(e.target.value); setVisibleCount(PAGE_SIZE); }}
-            placeholder={`Busca marca o modelo… (ej. ${tab === "coche" ? "BYD, Tucson" : tab === "moto" ? "Silence, NIU" : tab === "patinete" ? "Xiaomi, Segway" : tab === "autocaravana" ? "Adria, Hymer" : tab === "caravana" ? "Adria, Hobby" : "California, Nugget"})`}
+            placeholder={`Busca marca o modelo… (ej. ${tab === "coche" ? "BYD, Tucson" : tab === "moto" ? "Silence, NIU" : tab === "patinete" ? "Xiaomi, Segway" : tab === "autocaravana" ? "Adria, Hymer" : "California, Nugget"})`}
             aria-label="Buscar por marca o modelo"
             className="w-full rounded-xl border border-gray-300 bg-white py-2.5 pl-10 pr-4 text-sm shadow-sm focus:border-[#cd001d] focus:outline-none focus:ring-2 focus:ring-[#cd001d]/20"
           />
@@ -850,9 +820,9 @@ export default function FichasTecnicasPage() {
           </>
         )}
 
-        {/* ── Verticales de vivienda: autocaravanas, campers y caravanas ── */}
+        {/* ── Verticales de vivienda: autocaravanas y campers ── */}
         <section className="mx-auto mt-12 max-w-3xl rounded-2xl border border-gray-200 bg-white p-5">
-          <h2 className="text-lg font-extrabold text-gray-900 text-center">Autocaravanas, campers y caravanas</h2>
+          <h2 className="text-lg font-extrabold text-gray-900 text-center">Autocaravanas y campers</h2>
           <p className="mt-1 text-sm text-gray-600 text-center">
             La vivienda sobre ruedas tiene su propia sección: fichas con precios, medidas, plazas y fotos de cada modelo.
           </p>
@@ -860,7 +830,6 @@ export default function FichasTecnicasPage() {
             {([
               ["autocaravana", "/autocaravanas/", "Autocaravanas"],
               ["camper", "/campers/", "Campers"],
-              ["caravana", "/caravanas/", "Caravanas"],
             ] as const).map(([kind, href, nombre]) => (
               <Link
                 key={kind}

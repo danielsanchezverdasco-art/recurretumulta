@@ -383,9 +383,9 @@ export default function EmpresasPage() {
                     ? <ChevronUp className="w-4 h-4 text-gray-400 shrink-0" />
                     : <ChevronDown className="w-4 h-4 text-gray-400 shrink-0" />}
                 </button>
-                {openFaq === i && (
-                  <div className="px-5 pb-4 text-sm text-gray-600">{faq.a}</div>
-                )}
+                {/* 28/11/2026 (AdSense): la respuesta va siempre en el DOM (oculta con CSS
+                    hasta abrir) para que el FAQ schema coincida con el HTML servido. */}
+                <div className={`px-5 pb-4 text-sm text-gray-600 ${openFaq === i ? "" : "hidden"}`}>{faq.a}</div>
               </Card>
             ))}
           </div>

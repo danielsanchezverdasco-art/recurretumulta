@@ -15,6 +15,8 @@ import { fijoId } from "./components/caza-monos/CazaMonosContext.tsx";
 // Caza de monos (05/10/2026): el JS del juego va en chunk diferido para no tocar
 // el LCP (exigencia de Daniel). El provider (contexto) sí es estático y ligero.
 const MonoEnRuta = lazy(() => import("./components/caza-monos/MonoEnRuta.tsx"));
+// Adsterra global (popunder/social bar): chunk diferido; sin códigos no carga scripts.
+const AdsterraGlobalFormats = lazy(() => import("./components/ads/AdsterraGlobalFormats.tsx"));
 const TutorialCaza = lazy(() => import("./components/caza-monos/TutorialCaza.tsx"));
 const HitosCaza = lazy(() => import("./components/caza-monos/HitosCaza.tsx"));
 // Carga diferida también para la portada (05/10/2026, rendimiento): Index
@@ -68,11 +70,8 @@ const PatinetesFichaPage = lazy(() => import("./pages/PatinetesFicha.tsx"));
 // engordar el chunk inicial.
 const AutocaravanasIndexPage = lazy(() => import("./pages/AutocaravanasIndex.tsx"));
 const AutocaravanasFichaPage = lazy(() => import("./pages/AutocaravanasFicha.tsx"));
-// 20/10/2026 (merlin-caravanas-rutas-v4): índice y fichas de caravanas
-// (/caravanas/ y /caravanas/<slug>/). Las 72 fichas existían en datos
-// (comparador-caravanas-*.ts) pero ninguna ruta las servía: 404.
-const CaravanasIndexPage = lazy(() => import("./pages/CaravanasIndex.tsx"));
-const CaravanasFichaPage = lazy(() => import("./pages/CaravanasFicha.tsx"));
+// 30/11/2026: caravanas remolcables retiradas por orden de Daniel
+// («Retira también las ya publicadas»); quedan autocaravanas y campers.
 // 19/10/2026 (campers 7/9): índice y fichas de campers (/campers/ y /campers/<slug>/).
 const CampersIndexPage = lazy(() => import("./pages/CampersIndex.tsx"));
 const CampersFichaPage = lazy(() => import("./pages/CampersFicha.tsx"));
@@ -199,9 +198,7 @@ function ContentRoutes() {
       {/* 19/10/2026 (campers 7/9): campers, junto a las autocaravanas */}
       <Route path="campers" element={<CampersIndexPage />} />
       <Route path="campers/:slug" element={<CampersFichaPage />} />
-      {/* 20/10/2026 (merlin-caravanas-rutas-v4): caravanas, junto a las campers */}
-      <Route path="caravanas" element={<CaravanasIndexPage />} />
-      <Route path="caravanas/:slug" element={<CaravanasFichaPage />} />
+      {/* 30/11/2026: rutas de caravanas retiradas; /caravanas/* responde 410 en _redirects */}
       <Route path="radares" element={<RadaresIndexPage />} />
       <Route path="rankings" element={<RankingsIndexPage />} />
       <Route path="rankings/:slug" element={<RankingsPage />} />
@@ -306,6 +303,9 @@ export default function App() {
               <FadedRoutes />
             </Suspense>
             <WhatsAppBubble />
+            <Suspense fallback={null}>
+              <AdsterraGlobalFormats />
+            </Suspense>
             {/* Mini-tutorial al cazar el primer mono (una sola vez) + hitos.
                 Chunk diferido con fallback null: no bloquea el LCP. */}
             <Suspense fallback={null}>

@@ -23,7 +23,7 @@ function desescaparComillas(s) {
   return out;
 }
 
-import { readFileSync as _rf } from "node:fs";
+import { readFileSync as _rf, existsSync as _ex } from "node:fs";
 // 31/10/2026: las fotos que no existen / son el placeholder no pueden ser la portada (src/lib/fotos-malas.generated.ts).
 const MALAS = new Set((_rf(new URL("../src/lib/fotos-malas.generated.ts", import.meta.url), "utf8").match(/= ("(?:[^"\\]|\\.)*");/) ? JSON.parse(_rf(new URL("../src/lib/fotos-malas.generated.ts", import.meta.url), "utf8").match(/= ("(?:[^"\\]|\\.)*");/)[1]) : "").split("\n"));
 function postHeroImage(content) {
@@ -32,7 +32,14 @@ function postHeroImage(content) {
     const srcM = tag.match(/src=("[^"]*"|'[^']*'|[^\s>]+)/i);
     if (!srcM) continue;
     const src = srcM[1].replace(/^["']|["']$/g, "");
+    // 26/11/2026: tampoco vale una ruta /media/ sin fichero en public/media
+    // ni en dist/media (la tarjeta caía al logo); se sigue buscando foto real.
     if (!src || MALAS.has(src)) continue;
+    if (src.startsWith("/media/")) {
+      const card = src.replace(/\.webp$/, "-card.webp");
+      const existe = [src, card].some((s) => _ex(join(__dirname, "..", "public", s)) || _ex(join(__dirname, "..", "dist", s)));
+      if (!existe) continue;
+    }
     const altM = tag.match(/alt=("[^"]*"|'[^']*'|[^>]+)/i);
     const alt = altM
       ? altM[1].replace(/^["']|["']$/g, "").replace(/\s*\/?$/, "").trim()
@@ -106,7 +113,10 @@ function extractPostsFromFile(filePath) {
 }
 
 // Recorrer todos los ficheros blog-posts-*.ts y blog-data.ts
-const files = readdirSync(SRC).filter((f) => f.startsWith("blog-posts-") && f.endsWith(".ts"));
+// 30/11/2026: caravanas remolcables retiradas; sus blogs no se agregan.
+const files = readdirSync(SRC).filter(
+  (f) => f.startsWith("blog-posts-") && !f.startsWith("blog-posts-caravanas-") && f.endsWith(".ts")
+);
 const seen = new Set();
 const all = [];
 for (const f of files.sort()) {

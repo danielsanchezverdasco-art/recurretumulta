@@ -4,7 +4,7 @@ import type { BlogPost } from "./blog-meta.ts";
 // V55 desde 63.350 € (tarifa Francia) y D55 desde 69.850 € (tarifa Bélgica).
 export const CAMPERS_POSTS_EU2_C: BlogPost[] = [
   {
-    "title": "Rapido V55 2026: precio desde 63.350 € y ficha técnica",
+    "title": "Rapido V55 2026: análisis y opinión honesta",
     "slug": "rapido-v55-2026-precio-ficha-tecnica-analisis-opinion",
     "excerpt": "El Rapido V55 2026 parte de 63.350 € en Francia: camper de 5,99 m con cama transversal, ducha separada y 140 CV sobre Peugeot Boxer. Ficha y análisis.",
     "category": "Novedades Motor",

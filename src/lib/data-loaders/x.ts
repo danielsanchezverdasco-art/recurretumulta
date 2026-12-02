@@ -4,7 +4,9 @@ export const LOADERS: Record<string, Record<string, () => Promise<unknown>>> = {
   blog: {
     "xev-yoyo-2025-precio-ficha-tecnica": () => import("../blog-posts-batch2b-4.ts"),
     "xev-yoyo-pro-2026-precio-ficha-tecnica": () => import("../blog-posts-lote2.ts"),
+    "xgo-dynamic-35-2026-precio-ficha-tecnica": () => import("../blog-posts-retenidos-cd.ts"),
     "xgo-dynamic-35-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-lote125-g02.ts"),
+    "xgo-dynamic-95-2026-precio-ficha-tecnica": () => import("../blog-posts-retenidos-cd.ts"),
     "xgo-dynamic-95-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-lote125-g03.ts"),
     "xgo-x-van-102-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-lote4.ts"),
     "xgo-x-van-104-2026-precio-ficha-tecnica": () => import("../blog-posts-autocaravanas-merlin4.ts"),

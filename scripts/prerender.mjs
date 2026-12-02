@@ -262,9 +262,14 @@ async function main() {
       // ficha destacada / modelo + historia + EuroNCAP). Sin esto se capturaría
       // el esqueleto de carga.
       const needsReady = /^\/(blog|coches|motos|patinetes)\//.test(route);
+      // 1/12/2026 (cierre SEO): la home se capturaba con solo el H1 del shell
+      // (40 palabras): el wait se resolvía en la primera mutación de React
+      // antes de que el chunk lazy pintara el contenido. En "/" se exige
+      // además texto real en #root antes de capturar.
+      const isHome = route === "/";
       try {
         await page.waitForFunction(
-          ({ exp, waitReady }) => {
+          ({ exp, waitReady, home }) => {
             const c = document.querySelector('link[rel="canonical"]');
             if (!c || c.getAttribute("href") !== exp) return false;
             // 06/10/2026: el canonical solo NO basta. El HTML servido por el
@@ -280,9 +285,14 @@ async function main() {
             if (document.querySelector("[data-pageloader]")) return false;
             if (document.querySelector("[data-editorial-cargando]")) return false; // 31/10/2026: shard del análisis editorial
             if (waitReady && document.body.dataset.pageReady !== "1") return false;
+            // 1/12/2026: en la home, contenido real pintado (no solo el H1).
+            if (home) {
+              const r = document.getElementById("root");
+              if (!r || (r.innerText || "").trim().length < 1500) return false;
+            }
             return true;
           },
-          { exp: expectedCanon, waitReady: needsReady },
+          { exp: expectedCanon, waitReady: needsReady, home: isHome },
           { timeout: 30000 }
         );
       } catch {

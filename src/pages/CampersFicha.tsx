@@ -253,7 +253,7 @@ function Ficha({ auto }: { auto: Autocaravana }) {
         description: auto.descripcion
           ? auto.descripcion.replace(/\s+/g, " ").slice(0, 300)
           : `Ficha técnica de la ${nombre}: MMA, carnet necesario, plazas para dormir y de viaje, dimensiones y precio.`,
-        ...(auto.precioDesde != null && {
+        ...(auto.precioDesde != null && !precioAprox && {
           offers: {
             "@type": "Offer",
             priceCurrency: "EUR",

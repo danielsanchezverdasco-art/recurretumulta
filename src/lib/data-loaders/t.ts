@@ -342,13 +342,6 @@ export const LOADERS: Record<string, Record<string, () => Promise<unknown>>> = {
     "turboant-x7-max": () => import("../comparador-patinetes-exp-p4.ts"),
     "turboant-x7-pro": () => import("../comparador-patinetes-base.ts"),
   },
-  caravana: {
-    "tabbert-cazadora-460-e-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-tabbert.ts"),
-    "tabbert-da-vinci-495-he-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-tabbert.ts"),
-    "tabbert-pantiga-490-e-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-tabbert.ts"),
-    "tabbert-senara-490-td-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-tabbert.ts"),
-    "tabbert-senara-550-dmk-2026-precio-ficha-tecnica": () => import("../comparador-caravanas-tabbert.ts"),
-  },
   historia: {
     "talaria-sting-r-mx4-2025-ficha-tecnica-precio": () => import("../historia-lote9.ts"),
     "talaria-sting-rmx5-pro-2025-ficha-tecnica-precio": () => import("../historia-lote9.ts"),

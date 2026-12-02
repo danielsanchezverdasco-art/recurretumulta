@@ -94,7 +94,7 @@ export default function FichaDestacada({ coche }: { coche: CocheComparador }) {
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              to={`/comparador-coches/?a=${coche.id}`}
+              to={`/comparador-coches/#a=${coche.id}`}
               className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-red-200 px-4 py-2.5 text-sm font-bold text-red-700 transition hover:border-red-400 hover:bg-red-50"
             >
               <ArrowLeftRight className="h-4 w-4" />

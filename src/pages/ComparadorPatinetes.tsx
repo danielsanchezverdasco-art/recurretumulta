@@ -1,5 +1,6 @@
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { useComparadorPreseleccion } from "@/hooks/use-comparador-preseleccion.ts";
 import {
   Battery,
   Check,
@@ -463,7 +464,8 @@ export default function ComparadorPatinetesPage() {
     });
 
   /* ── Selección para el duelo (máx 3) ── */
-  const [sel, setSel] = useState<string[]>([]);
+  // Cada ficha enlaza aquí con su patinete ya elegido para el cara a cara.
+  const [sel, setSel] = useComparadorPreseleccion(PATINETES_COMPARADOR.map((p) => p.id));
   const [dueloAbierto, setDueloAbierto] = useState(false);
   const [registroIA, setRegistroIA] = useState<Record<string, PatineteComparador>>({});
   const patineteDe = (id: string): PatineteComparador | undefined =>

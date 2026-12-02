@@ -226,9 +226,31 @@ export default function FavoritosDelMes() {
           <p>
             Que un modelo sea el más visitado no significa que sea el mejor: muchas veces refleja una novedad recién presentada o una bajada de precio. Para decidir una compra, compara después sus datos en la ficha y en los comparadores de coches, motos y patinetes.
           </p>
+          <p>
+            Las tablas muestran coches, motos, patinetes, autocaravanas y campers por separado, porque mezclarlos en una sola lista premiaría siempre a los coches, que reciben más visitas. Cada modelo enlaza a su ficha técnica, donde están el precio, las prestaciones y la galería verificados, y desde la ficha puedes votar con las estrellas para que tu voto cuente en el mes en curso.
+          </p>
+        </section>
+        <section className="mt-10 max-w-3xl space-y-3 text-sm text-gray-700" aria-labelledby="fav-faq">
+          <h2 id="fav-faq" className="text-xl font-extrabold text-gray-900">Preguntas frecuentes</h2>
+          <div className="space-y-1">
+            <h3 className="font-bold text-gray-900">¿Cómo voto por un modelo?</h3>
+            <p>Abre su ficha técnica y pulsa las estrellas de valoración. Tu voto entra en la nota media del mes en curso; el ranking solo muestra modelos con al menos 3 votos ese mes.</p>
+          </div>
+          <div className="space-y-1">
+            <h3 className="font-bold text-gray-900">¿Por qué un modelo muy visitado no sale en mejor valorados?</h3>
+            <p>Son dos tablas distintas: una ordena por visitas únicas por sesión y la otra por nota media de los votos. Un modelo puede interesar mucho y, a la vez, recibir notas bajas de quienes lo han valorado.</p>
+          </div>
+          <div className="space-y-1">
+            <h3 className="font-bold text-gray-900">¿Cuándo se reinicia el ranking?</h3>
+            <p>El día 1 de cada mes: los votos y visitas del mes anterior dejan de contar y las tablas empiezan de cero.</p>
+          </div>
+          <div className="space-y-1">
+            <h3 className="font-bold text-gray-900">¿Estos votos son reseñas de propietarios?</h3>
+            <p>No: son valoraciones de lectores que pasan por aquí; expresan preferencias, no dictámenes de laboratorio. Los datos técnicos y oficiales están en cada ficha.</p>
+          </div>
         </section>
         <p className="mt-10 text-xs text-gray-500">
-          Son votos de lectores, no reseñas verificadas ni pruebas nuestras: sirven para saber qué interesa a la gente. Las
+          Son votos de la comunidad que nos lee: reflejan gustos, no veredictos técnicos, y sirven para saber qué interesa a la gente. Las
           notas técnicas y los datos oficiales están en cada ficha. Más información en nuestra{" "}
           <Link to="/politica-editorial/" className="text-red-600 underline">política editorial</Link>.
         </p>
